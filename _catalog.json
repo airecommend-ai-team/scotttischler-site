@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-confidence-by-industry",
+"Why AI Recommends Confidently in Some Industries and Hedges in Others",
+"How AI Works",
+"2026-12-01"
+],
+[
+"comparison-pages-ai-visibility",
+"Should You Build Comparison Pages for AI Visibility? An Honest Answer",
+"Playbook",
+"2026-12-01"
+],
+[
 "javascript-rendering-ai-visibility",
 "Can AI See Your JavaScript? Why Client-Side Content Is Often Invisible to Answer Engines",
 "Technical",
@@ -1352,6 +1364,8 @@
 ]
 ],
 "live": [
+"ai-confidence-by-industry",
+"comparison-pages-ai-visibility",
 "javascript-rendering-ai-visibility",
 "eeat-framework-ai-answer-engines",
 "correct-the-record-ai-wrong-facts",

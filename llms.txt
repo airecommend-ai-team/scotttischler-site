@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [Why AI Recommends Confidently in Some Industries and Hedges in Others](https://scotttischler.com/articles/ai-confidence-by-industry.html): AI names specific businesses freely in some categories and refuses in others. The three dials that decide, and what they mean for your visibility bar.
+- [Should You Build Comparison Pages for AI Visibility? An Honest Answer](https://scotttischler.com/articles/comparison-pages-ai-visibility.html): Comparison pages can earn AI citations — but not the self-serving 'us vs them, we win' kind. What actually gets pulled into X-vs-Y and 'alternatives' answers.
 - [Can AI See Your JavaScript? Why Client-Side Content Is Often Invisible to Answer Engines](https://scotttischler.com/articles/javascript-rendering-ai-visibility.html): If your page content only appears after JavaScript runs, AI crawlers may never see it. How to tell whether you're invisible, and how to fix it.
 - [What E-E-A-T Really Means for AI Answer Engines (And Where Google's Framework Breaks Down)](https://scotttischler.com/articles/eeat-framework-ai-answer-engines.html): E-E-A-T is a Google rater framework, not a dial AI pulls. Here's what experience, expertise, authority and trust translate to when AI decides who to cite.
 - [Correct the Record: How to Fix a Wrong Fact AI States About You](https://scotttischler.com/articles/correct-the-record-ai-wrong-facts.html): AI stated something false about your business? You can't edit the model. Here's the real playbook: find the sources, overwrite them, and wait for the re-read.
