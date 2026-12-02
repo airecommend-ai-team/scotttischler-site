@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"business-directory-listings-ai-visibility",
+"Do Business Directory Listings Still Help AI Find and Recommend You?",
+"Entity Authority",
+"2026-12-02"
+],
+[
+"website-redesign-ai-visibility",
+"What a Website Redesign Does to Your AI Visibility \u2014 and How to Keep the Citations You've Earned",
+"Technical",
+"2026-12-02"
+],
+[
 "ai-confidence-by-industry",
 "Why AI Recommends Confidently in Some Industries and Hedges in Others",
 "How AI Works",
@@ -1364,6 +1376,8 @@
 ]
 ],
 "live": [
+"business-directory-listings-ai-visibility",
+"website-redesign-ai-visibility",
 "ai-confidence-by-industry",
 "comparison-pages-ai-visibility",
 "javascript-rendering-ai-visibility",
