@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"microsoft-copilot-ai-visibility",
+"The AI Surface Everyone Ignores: Getting Recommended by Microsoft Copilot",
+"AI & Search",
+"2026-12-03"
+],
+[
+"aeo-cost-and-roi",
+"What AEO Actually Costs \u2014 and How to Know If It's Paying Off",
+"Strategy",
+"2026-12-03"
+],
+[
 "business-directory-listings-ai-visibility",
 "Do Business Directory Listings Still Help AI Find and Recommend You?",
 "Entity Authority",
@@ -1376,6 +1388,8 @@
 ]
 ],
 "live": [
+"microsoft-copilot-ai-visibility",
+"aeo-cost-and-roi",
 "business-directory-listings-ai-visibility",
 "website-redesign-ai-visibility",
 "ai-confidence-by-industry",

@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [The AI Surface Everyone Ignores: Getting Recommended by Microsoft Copilot](https://scotttischler.com/articles/microsoft-copilot-ai-visibility.html): Everyone optimizes for ChatGPT and Google AI and forgets Copilot — the assistant on every Windows taskbar and inside Microsoft 365. How to show up there.
+- [What AEO Actually Costs — and How to Know If It's Paying Off](https://scotttischler.com/articles/aeo-cost-and-roi.html): A straight answer on what AI visibility work really costs, why the payoff is lumpy and lagged, and how to judge ROI without fooling yourself or waiting forever.
 - [Do Business Directory Listings Still Help AI Find and Recommend You?](https://scotttischler.com/articles/business-directory-listings-ai-visibility.html): A few directories still help AI trust and recommend you. Most do nothing now, and stale ones quietly hurt. Here's which to keep and which to drop.
 - [What a Website Redesign Does to Your AI Visibility — and How to Keep the Citations You've Earned](https://scotttischler.com/articles/website-redesign-ai-visibility.html): A redesign can quietly erase months of AI visibility if you break URLs, cut content, or drop structure. Here's what actually breaks — and how to protect it.
 - [Why AI Recommends Confidently in Some Industries and Hedges in Others](https://scotttischler.com/articles/ai-confidence-by-industry.html): AI names specific businesses freely in some categories and refuses in others. The three dials that decide, and what they mean for your visibility bar.
