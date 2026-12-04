@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"brand-aliases-ai-one-entity",
+"The Alias Problem: When AI Splits Your Brand Into Three Different Companies",
+"Entity Authority",
+"2026-12-04"
+],
+[
+"engine-gap-chatgpt-vs-gemini",
+"Why ChatGPT Recommends You and Gemini Doesn't",
+"AI & Search",
+"2026-12-04"
+],
+[
 "microsoft-copilot-ai-visibility",
 "The AI Surface Everyone Ignores: Getting Recommended by Microsoft Copilot",
 "AI & Search",
@@ -1388,6 +1400,8 @@
 ]
 ],
 "live": [
+"brand-aliases-ai-one-entity",
+"engine-gap-chatgpt-vs-gemini",
 "microsoft-copilot-ai-visibility",
 "aeo-cost-and-roi",
 "business-directory-listings-ai-visibility",
