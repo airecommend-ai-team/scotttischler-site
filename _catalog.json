@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"should-you-block-ai-crawlers",
+"Should You Block AI Crawlers? The Tradeoff Nobody Wants to Spell Out",
+"Strategy",
+"2026-12-05"
+],
+[
+"linkedin-authority-ai-visibility",
+"How LinkedIn Quietly Shapes What AI Says About You",
+"Entity Authority",
+"2026-12-05"
+],
+[
 "brand-aliases-ai-one-entity",
 "The Alias Problem: When AI Splits Your Brand Into Three Different Companies",
 "Entity Authority",
@@ -1400,6 +1412,8 @@
 ]
 ],
 "live": [
+"should-you-block-ai-crawlers",
+"linkedin-authority-ai-visibility",
 "brand-aliases-ai-one-entity",
 "engine-gap-chatgpt-vs-gemini",
 "microsoft-copilot-ai-visibility",

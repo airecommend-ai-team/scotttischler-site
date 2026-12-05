@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>Should You Block AI Crawlers? The Tradeoff Nobody Wants to Spell Out</title>
+      <link>https://scotttischler.com/articles/should-you-block-ai-crawlers.html</link>
+      <guid>https://scotttischler.com/articles/should-you-block-ai-crawlers.html</guid>
+      <category>Strategy</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Blocking GPTBot and Google-Extended feels like protecting your content. For most businesses it quietly removes you from the AI answers your customers are about to get. I walk through the real tradeoff, what the big publishers blocking crawlers are actually protecting, and the practical stance I&#x27;d take.</description>
+    </item>
+    <item>
+      <title>How LinkedIn Quietly Shapes What AI Says About You</title>
+      <link>https://scotttischler.com/articles/linkedin-authority-ai-visibility.html</link>
+      <guid>https://scotttischler.com/articles/linkedin-authority-ai-visibility.html</guid>
+      <category>Entity Authority</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>For founders, executives and B2B companies, LinkedIn is one of the highest-trust entity sources AI engines lean on to decide who you are. A thin, stale or inconsistent profile quietly caps what an AI will say about you before you ever get the chance to make your case. Here&#x27;s what AI actually pulls from LinkedIn, why it carries so much weight, and how to make yours an asset the models can use.</description>
+    </item>
+    <item>
       <title>The Alias Problem: When AI Splits Your Brand Into Three Different Companies</title>
       <link>https://scotttischler.com/articles/brand-aliases-ai-one-entity.html</link>
       <guid>https://scotttischler.com/articles/brand-aliases-ai-one-entity.html</guid>
