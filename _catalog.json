@@ -1,6 +1,30 @@
 {
 "catalog": [
 [
+"ai-chatbot-scheduling-bot-small-business",
+"The AI Chatbot and Scheduling Bot: What a Small Business Actually Gets",
+"Programs",
+"2026-12-06"
+],
+[
+"ai-voice-agent-receptionist-small-business",
+"The AI Voice Receptionist: Answering Every Call Without Hiring Someone",
+"Programs",
+"2026-12-06"
+],
+[
+"two-articles-a-day-aeo-content-engine",
+"Two Articles a Day: How an AEO Content Engine Builds AI Visibility",
+"Programs",
+"2026-12-06"
+],
+[
+"whos-there-consent-based-visitor-identification",
+"Who's There: Seeing Who Visits Your Site, With Their Consent",
+"Programs",
+"2026-12-06"
+],
+[
 "source-hierarchy-ai-trusts-most",
 "The Source Hierarchy: Which Mentions AI Trusts Most When It Decides Who to Recommend",
 "How AI Works",
@@ -1424,6 +1448,10 @@
 ]
 ],
 "live": [
+"ai-chatbot-scheduling-bot-small-business",
+"ai-voice-agent-receptionist-small-business",
+"two-articles-a-day-aeo-content-engine",
+"whos-there-consent-based-visitor-identification",
 "source-hierarchy-ai-trusts-most",
 "how-ai-reads-your-faq-page",
 "should-you-block-ai-crawlers",
