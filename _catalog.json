@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"source-hierarchy-ai-trusts-most",
+"The Source Hierarchy: Which Mentions AI Trusts Most When It Decides Who to Recommend",
+"How AI Works",
+"2026-12-06"
+],
+[
+"how-ai-reads-your-faq-page",
+"How AI Reads Your FAQ Page \u2014 and Why Most FAQs Never Get Cited",
+"Playbook",
+"2026-12-06"
+],
+[
 "should-you-block-ai-crawlers",
 "Should You Block AI Crawlers? The Tradeoff Nobody Wants to Spell Out",
 "Strategy",
@@ -1412,6 +1424,8 @@
 ]
 ],
 "live": [
+"source-hierarchy-ai-trusts-most",
+"how-ai-reads-your-faq-page",
 "should-you-block-ai-crawlers",
 "linkedin-authority-ai-visibility",
 "brand-aliases-ai-one-entity",

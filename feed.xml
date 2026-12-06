@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>The Source Hierarchy: Which Mentions AI Trusts Most When It Decides Who to Recommend</title>
+      <link>https://scotttischler.com/articles/source-hierarchy-ai-trusts-most.html</link>
+      <guid>https://scotttischler.com/articles/source-hierarchy-ai-trusts-most.html</guid>
+      <category>How AI Works</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Does a directory listing help? A podcast? A press release? Almost everything helps a little, but the gap between the top and bottom of the trust ladder is enormous. I lay out the hierarchy AI uses to weight sources — and how to read your own position on it.</description>
+    </item>
+    <item>
+      <title>How AI Reads Your FAQ Page — and Why Most FAQs Never Get Cited</title>
+      <link>https://scotttischler.com/articles/how-ai-reads-your-faq-page.html</link>
+      <guid>https://scotttischler.com/articles/how-ai-reads-your-faq-page.html</guid>
+      <category>Playbook</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <description>The FAQ format is one of the most extractable things you can publish, which is why it&#x27;s frustrating how few actually get cited. The reasons are almost always the same three fixable mistakes. I walk through how AI reads an FAQ page and how to write one that earns the quote.</description>
+    </item>
+    <item>
       <title>Should You Block AI Crawlers? The Tradeoff Nobody Wants to Spell Out</title>
       <link>https://scotttischler.com/articles/should-you-block-ai-crawlers.html</link>
       <guid>https://scotttischler.com/articles/should-you-block-ai-crawlers.html</guid>

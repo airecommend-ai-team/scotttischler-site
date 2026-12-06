@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [The Source Hierarchy: Which Mentions AI Trusts Most When It Decides Who to Recommend](https://scotttischler.com/articles/source-hierarchy-ai-trusts-most.html): Not all mentions count equally. AI weights independent sources above your own site above anonymous content. Here's the ladder, and how to climb it.
+- [How AI Reads Your FAQ Page — and Why Most FAQs Never Get Cited](https://scotttischler.com/articles/how-ai-reads-your-faq-page.html): FAQ pages are built for answer engines, yet most never get cited. Three fixable reasons why — and how to write one AI will actually quote.
 - [Should You Block AI Crawlers? The Tradeoff Nobody Wants to Spell Out](https://scotttischler.com/articles/should-you-block-ai-crawlers.html): Blocking GPTBot and Google-Extended feels safe. For most businesses it quietly removes you from the answers your buyers are about to get.
 - [How LinkedIn Quietly Shapes What AI Says About You](https://scotttischler.com/articles/linkedin-authority-ai-visibility.html): For founders, executives and B2B companies, LinkedIn is one of the highest-trust entity sources AI leans on — a thin profile caps what AI says about you.
 - [The Alias Problem: When AI Splits Your Brand Into Three Different Companies](https://scotttischler.com/articles/brand-aliases-ai-one-entity.html): If AI treats your acronym, your old name, and your legal name as separate businesses, your authority gets split three ways. Here's how to merge them back.
