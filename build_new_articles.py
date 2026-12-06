@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Generate new article HTML (web + print) matching the existing scotttischler.com template."""
+from cta_block import CTA_HTML
 import os, json, html as ihtml
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -113,7 +114,7 @@ footer a{{color:var(--soft)}}
 <div class="takeaways"><h3>Key takeaways</h3><ul>{tk}</ul></div>
 <div class="faq"><h2>Frequently asked questions</h2>{fq}</div>
 <div class="authorbox"><img src="data:image/jpeg;base64,{PORTRAIT}" alt="Scott Tischler"><div><h3>About the author</h3><p>Scott Tischler is the Founder &amp; Chairman of AIrecommend.ai and a practitioner-authority on AI search and Answer Engine Optimization. With 20+ years in marketing technology — including American Express, MetLife, and UBS — and executive and professional study at Wharton, Harvard, and Oxford, he helps businesses become the ones AI recommends.</p></div></div>
-<div class="cta"><h3>Want to be the business AI recommends?</h3><p>See how AIrecommend.ai builds the entity authority answer engines reward.</p><a class="btn solid" href="https://airecommend.ai" target="_blank" rel="noopener">Explore AIrecommend.ai</a></div>
+{CTA_HTML}
 </article></div>
 <footer><div class="in"><div>© 2026 Scott Tischler. All rights reserved.</div><div><a href="../index.html">Home</a> · <a href="index.html">Articles</a> · <a href="/privacy.html">Privacy</a> · <a href="mailto:scott@airecommend.ai">Contact</a></div></div></footer>
 <script defer src="/track.js"></script>

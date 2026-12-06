@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Leads</title>
+<style>body{font-family:system-ui,sans-serif;background:#0c0f15;color:#e9edf5;margin:0;padding:20px}h1{font-size:22px}h2{font-size:16px;margin-top:28px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid #263041;padding:8px;text-align:left;vertical-align:top}th{color:#86b3ff}a{color:#86b3ff}input,button{padding:10px;border-radius:8px;border:1px solid #334;background:#12151c;color:#fff}.m{max-width:360px;white-space:pre-wrap}</style></head>
+<body><h1>Leads</h1><div id="gate"><input id="k" type="password" placeholder="Access key"> <button onclick="go()">Open</button></div><div id="out"></div>
+<script>
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+async function go(){var k=document.getElementById('k').value||localStorage.getItem('lk')||'';
+ var r=await fetch('/api/leads',{headers:{'x-admin-key':k}}); if(!r.ok){document.getElementById('out').textContent='Wrong key.';return}
+ localStorage.setItem('lk',k); document.getElementById('gate').style.display='none'; var d=await r.json();
+ var h='<h2>'+d.leads.length+' leads</h2><table><tr><th>When (UTC)</th><th>Source</th><th>Name</th><th>Email</th><th>Company</th><th>Phone</th><th>Message</th><th>Page</th></tr>';
+ d.leads.forEach(function(l){h+='<tr><td>'+esc(l.created_at)+'</td><td>'+esc(l.source)+'</td><td>'+esc(l.name)+'</td><td><a href="mailto:'+esc(l.email)+'">'+esc(l.email)+'</a></td><td>'+esc(l.company)+'</td><td>'+esc(l.phone)+'</td><td class="m">'+esc((l.subject?l.subject+': ':'')+l.message)+'</td><td>'+esc(l.page)+'</td></tr>'});
+ h+='</table><h2>Top pages, last 30 days (consented visitors)</h2><table><tr><th>Page</th><th>Views</th></tr>';
+ d.views.forEach(function(v){h+='<tr><td>'+esc(v.page)+'</td><td>'+v.views+'</td></tr>'});
+ h+='</table><h2>Call-to-action clicks, last 30 days</h2><table><tr><th>Page</th><th>Clicks</th></tr>';
+ d.clicks.forEach(function(v){h+='<tr><td>'+esc(v.page)+'</td><td>'+v.clicks+'</td></tr>'});
+ document.getElementById('out').innerHTML=h+'</table>'}
+if(localStorage.getItem('lk'))go();
+</script></body></html>

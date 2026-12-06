@@ -25,7 +25,21 @@
     return s;
   }
 
+  // First-party, anonymous, consent-gated: counts pageviews and CTA clicks (no cookies, no IP stored).
+  function beacon(type, page) {
+    try {
+      var body = JSON.stringify({ type: type, page: page || location.pathname, referrer: document.referrer || "" });
+      if (navigator.sendBeacon) navigator.sendBeacon("/api/event", new Blob([body], { type: "application/json" }));
+      else fetch("/api/event", { method: "POST", headers: { "Content-Type": "application/json" }, body: body, keepalive: true });
+    } catch (e) {}
+  }
+
   function enableTracking() {
+    beacon("pageview");
+    document.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("[data-cta]");
+      if (a) beacon("cta_click", location.pathname + "#" + a.getAttribute("data-cta"));
+    });
     // Google Analytics 4 / Google Ads (gtag)
     var gaId = CONFIG.ga4 || CONFIG.googleAds;
     if (gaId) {
