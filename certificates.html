@@ -67,6 +67,8 @@
   .mq-viewport:hover .mq-track{ animation-play-state:paused; }
   .mq-track li{ padding:0 34px; white-space:nowrap; position:relative; }
   .mq-track li::after{ content:""; position:absolute; right:-2px; top:50%; width:4px; height:4px; margin-top:-2px; border-radius:50%; background:var(--accent); opacity:.5; }
+  .mq-track li{ display:flex; align-items:center; gap:14px; }
+  .mq-logo{ height:44px; width:auto; border-radius:6px; display:block; }
   .mq-track li span{ font-family:var(--serif); font-size:clamp(17px,2.2vw,24px); letter-spacing:.01em; color:var(--ink-soft); }
   @keyframes mq{ from{ transform:translateX(0); } to{ transform:translateX(-100%); } }
   @media (prefers-reduced-motion:reduce){ .mq-track{ animation:none; } .mq-viewport{ overflow-x:auto; } }
@@ -117,8 +119,8 @@
 <section class="marquee" aria-label="Schools and programs studied with">
   <div class="wrap"><div class="mq-label">Studied with</div></div>
   <div class="mq-viewport">
-    <ul class="mq-track"><li><span>Harvard Business School Online</span></li><li><span>University of Oxford · Saïd Business School</span></li><li><span>The Wharton School</span></li><li><span>Stanford University</span></li><li><span>UC Davis</span></li><li><span>Concord Law School</span></li></ul>
-    <ul class="mq-track" aria-hidden="true"><li><span>Harvard Business School Online</span></li><li><span>University of Oxford · Saïd Business School</span></li><li><span>The Wharton School</span></li><li><span>Stanford University</span></li><li><span>UC Davis</span></li><li><span>Concord Law School</span></li></ul>
+    <ul class="mq-track"><li><img class="mq-logo" src="certificates/logos/hbs-online.jpg" alt="" loading="lazy"><span>Harvard Business School Online</span></li><li><span>University of Oxford · Saïd Business School</span></li><li><img class="mq-logo" src="certificates/logos/wharton-online.jpg" alt="" loading="lazy"><span>The Wharton School</span></li><li><span>Stanford University</span></li><li><img class="mq-logo" src="certificates/logos/uc-davis.png" alt="" loading="lazy"><span>UC Davis</span></li><li><span>Concord Law School</span></li></ul>
+    <ul class="mq-track" aria-hidden="true"><li><img class="mq-logo" src="certificates/logos/hbs-online.jpg" alt="" loading="lazy"><span>Harvard Business School Online</span></li><li><span>University of Oxford · Saïd Business School</span></li><li><img class="mq-logo" src="certificates/logos/wharton-online.jpg" alt="" loading="lazy"><span>The Wharton School</span></li><li><span>Stanford University</span></li><li><img class="mq-logo" src="certificates/logos/uc-davis.png" alt="" loading="lazy"><span>UC Davis</span></li><li><span>Concord Law School</span></li></ul>
   </div>
 </section>
 
