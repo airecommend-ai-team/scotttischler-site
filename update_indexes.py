@@ -34,12 +34,12 @@ print("hub: inserted", len(NEW), "cards")
 sm = open("sitemap.xml").read()
 blocks = ""
 for a in NEW:
-    blocks += (f'  <url>\n    <loc>https://scotttischler.com/articles/{a["slug"]}.html</loc>\n'
+    blocks += (f'  <url>\n    <loc>https://scotttischler.dev/articles/{a["slug"]}.html</loc>\n'
                f'    <lastmod>{a["date"]}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n')
-    blocks += (f'  <url>\n    <loc>https://scotttischler.com/articles/pdf/{a["slug"]}.pdf</loc>\n'
+    blocks += (f'  <url>\n    <loc>https://scotttischler.dev/articles/pdf/{a["slug"]}.pdf</loc>\n'
                f'    <lastmod>{a["date"]}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>\n')
 # insert right after the /articles/ hub url block (before first real article)
-marker = '<loc>https://scotttischler.com/articles/</loc>'
+marker = '<loc>https://scotttischler.dev/articles/</loc>'
 idx = sm.find(marker)
 close = sm.find('</url>', idx) + len('</url>') + 1
 sm = sm[:close] + "\n" + blocks + sm[close:]
@@ -51,8 +51,8 @@ fd = open("feed.xml").read()
 items = ""
 for a in NEW:
     items += (f'    <item>\n      <title>{html.escape(a["title"])}</title>\n'
-              f'      <link>https://scotttischler.com/articles/{a["slug"]}.html</link>\n'
-              f'      <guid>https://scotttischler.com/articles/{a["slug"]}.html</guid>\n'
+              f'      <link>https://scotttischler.dev/articles/{a["slug"]}.html</link>\n'
+              f'      <guid>https://scotttischler.dev/articles/{a["slug"]}.html</guid>\n'
               f'      <category>{html.escape(a["cat"])}</category>\n'
               f'      <dc:creator>Scott Tischler</dc:creator>\n'
               f'      <pubDate>{a["rfc"]}</pubDate>\n'

@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Scott Tischler — The AEO Library</title>
-    <link>https://scotttischler.com/articles/</link>
-    <atom:link href="https://scotttischler.com/feed.xml" rel="self" type="application/rss+xml" />
+    <link>https://scotttischler.dev/articles/</link>
+    <atom:link href="https://scotttischler.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Expert guides on Answer Engine Optimization, AI search, and entity authority by Scott Tischler, Founder &amp; Chairman of AIrecommend.ai.</description>
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
       <title>The AI Chatbot and Scheduling Bot: What a Small Business Actually Gets</title>
-      <link>https://scotttischler.com/articles/ai-chatbot-scheduling-bot-small-business.html</link>
-      <guid>https://scotttischler.com/articles/ai-chatbot-scheduling-bot-small-business.html</guid>
+      <link>https://scotttischler.dev/articles/ai-chatbot-scheduling-bot-small-business.html</link>
+      <guid>https://scotttischler.dev/articles/ai-chatbot-scheduling-bot-small-business.html</guid>
       <category>Programs</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
@@ -18,8 +18,8 @@
     </item>
     <item>
       <title>The AI Voice Receptionist: Answering Every Call Without Hiring Someone</title>
-      <link>https://scotttischler.com/articles/ai-voice-agent-receptionist-small-business.html</link>
-      <guid>https://scotttischler.com/articles/ai-voice-agent-receptionist-small-business.html</guid>
+      <link>https://scotttischler.dev/articles/ai-voice-agent-receptionist-small-business.html</link>
+      <guid>https://scotttischler.dev/articles/ai-voice-agent-receptionist-small-business.html</guid>
       <category>Programs</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>Two Articles a Day: How an AEO Content Engine Builds AI Visibility</title>
-      <link>https://scotttischler.com/articles/two-articles-a-day-aeo-content-engine.html</link>
-      <guid>https://scotttischler.com/articles/two-articles-a-day-aeo-content-engine.html</guid>
+      <link>https://scotttischler.dev/articles/two-articles-a-day-aeo-content-engine.html</link>
+      <guid>https://scotttischler.dev/articles/two-articles-a-day-aeo-content-engine.html</guid>
       <category>Programs</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
@@ -36,8 +36,8 @@
     </item>
     <item>
       <title>Who&#x27;s There: Seeing Who Visits Your Site, With Their Consent</title>
-      <link>https://scotttischler.com/articles/whos-there-consent-based-visitor-identification.html</link>
-      <guid>https://scotttischler.com/articles/whos-there-consent-based-visitor-identification.html</guid>
+      <link>https://scotttischler.dev/articles/whos-there-consent-based-visitor-identification.html</link>
+      <guid>https://scotttischler.dev/articles/whos-there-consent-based-visitor-identification.html</guid>
       <category>Programs</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
@@ -45,8 +45,8 @@
     </item>
     <item>
       <title>The Source Hierarchy: Which Mentions AI Trusts Most When It Decides Who to Recommend</title>
-      <link>https://scotttischler.com/articles/source-hierarchy-ai-trusts-most.html</link>
-      <guid>https://scotttischler.com/articles/source-hierarchy-ai-trusts-most.html</guid>
+      <link>https://scotttischler.dev/articles/source-hierarchy-ai-trusts-most.html</link>
+      <guid>https://scotttischler.dev/articles/source-hierarchy-ai-trusts-most.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
@@ -54,8 +54,8 @@
     </item>
     <item>
       <title>How AI Reads Your FAQ Page — and Why Most FAQs Never Get Cited</title>
-      <link>https://scotttischler.com/articles/how-ai-reads-your-faq-page.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-reads-your-faq-page.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-reads-your-faq-page.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-reads-your-faq-page.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
@@ -63,8 +63,8 @@
     </item>
     <item>
       <title>Should You Block AI Crawlers? The Tradeoff Nobody Wants to Spell Out</title>
-      <link>https://scotttischler.com/articles/should-you-block-ai-crawlers.html</link>
-      <guid>https://scotttischler.com/articles/should-you-block-ai-crawlers.html</guid>
+      <link>https://scotttischler.dev/articles/should-you-block-ai-crawlers.html</link>
+      <guid>https://scotttischler.dev/articles/should-you-block-ai-crawlers.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
@@ -72,8 +72,8 @@
     </item>
     <item>
       <title>How LinkedIn Quietly Shapes What AI Says About You</title>
-      <link>https://scotttischler.com/articles/linkedin-authority-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/linkedin-authority-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/linkedin-authority-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/linkedin-authority-ai-visibility.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
@@ -81,8 +81,8 @@
     </item>
     <item>
       <title>The Alias Problem: When AI Splits Your Brand Into Three Different Companies</title>
-      <link>https://scotttischler.com/articles/brand-aliases-ai-one-entity.html</link>
-      <guid>https://scotttischler.com/articles/brand-aliases-ai-one-entity.html</guid>
+      <link>https://scotttischler.dev/articles/brand-aliases-ai-one-entity.html</link>
+      <guid>https://scotttischler.dev/articles/brand-aliases-ai-one-entity.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
@@ -90,8 +90,8 @@
     </item>
     <item>
       <title>Why ChatGPT Recommends You and Gemini Doesn&#x27;t</title>
-      <link>https://scotttischler.com/articles/engine-gap-chatgpt-vs-gemini.html</link>
-      <guid>https://scotttischler.com/articles/engine-gap-chatgpt-vs-gemini.html</guid>
+      <link>https://scotttischler.dev/articles/engine-gap-chatgpt-vs-gemini.html</link>
+      <guid>https://scotttischler.dev/articles/engine-gap-chatgpt-vs-gemini.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
@@ -99,8 +99,8 @@
     </item>
     <item>
       <title>The AI Surface Everyone Ignores: Getting Recommended by Microsoft Copilot</title>
-      <link>https://scotttischler.com/articles/microsoft-copilot-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/microsoft-copilot-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/microsoft-copilot-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/microsoft-copilot-ai-visibility.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
@@ -108,8 +108,8 @@
     </item>
     <item>
       <title>What AEO Actually Costs — and How to Know If It&#x27;s Paying Off</title>
-      <link>https://scotttischler.com/articles/aeo-cost-and-roi.html</link>
-      <guid>https://scotttischler.com/articles/aeo-cost-and-roi.html</guid>
+      <link>https://scotttischler.dev/articles/aeo-cost-and-roi.html</link>
+      <guid>https://scotttischler.dev/articles/aeo-cost-and-roi.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
@@ -117,8 +117,8 @@
     </item>
     <item>
       <title>Do Business Directory Listings Still Help AI Find and Recommend You?</title>
-      <link>https://scotttischler.com/articles/business-directory-listings-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/business-directory-listings-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/business-directory-listings-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/business-directory-listings-ai-visibility.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
@@ -126,8 +126,8 @@
     </item>
     <item>
       <title>What a Website Redesign Does to Your AI Visibility — and How to Keep the Citations You&#x27;ve Earned</title>
-      <link>https://scotttischler.com/articles/website-redesign-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/website-redesign-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/website-redesign-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/website-redesign-ai-visibility.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
@@ -135,8 +135,8 @@
     </item>
     <item>
       <title>Why AI Recommends Confidently in Some Industries and Hedges in Others</title>
-      <link>https://scotttischler.com/articles/ai-confidence-by-industry.html</link>
-      <guid>https://scotttischler.com/articles/ai-confidence-by-industry.html</guid>
+      <link>https://scotttischler.dev/articles/ai-confidence-by-industry.html</link>
+      <guid>https://scotttischler.dev/articles/ai-confidence-by-industry.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
@@ -144,8 +144,8 @@
     </item>
     <item>
       <title>Should You Build Comparison Pages for AI Visibility? An Honest Answer</title>
-      <link>https://scotttischler.com/articles/comparison-pages-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/comparison-pages-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/comparison-pages-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/comparison-pages-ai-visibility.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
@@ -153,8 +153,8 @@
     </item>
     <item>
       <title>Can AI See Your JavaScript? Why Client-Side Content Is Often Invisible to Answer Engines</title>
-      <link>https://scotttischler.com/articles/javascript-rendering-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/javascript-rendering-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/javascript-rendering-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/javascript-rendering-ai-visibility.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
@@ -162,8 +162,8 @@
     </item>
     <item>
       <title>What E-E-A-T Really Means for AI Answer Engines (And Where Google&#x27;s Framework Breaks Down)</title>
-      <link>https://scotttischler.com/articles/eeat-framework-ai-answer-engines.html</link>
-      <guid>https://scotttischler.com/articles/eeat-framework-ai-answer-engines.html</guid>
+      <link>https://scotttischler.dev/articles/eeat-framework-ai-answer-engines.html</link>
+      <guid>https://scotttischler.dev/articles/eeat-framework-ai-answer-engines.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
@@ -171,8 +171,8 @@
     </item>
     <item>
       <title>Correct the Record: How to Fix a Wrong Fact AI States About You</title>
-      <link>https://scotttischler.com/articles/correct-the-record-ai-wrong-facts.html</link>
-      <guid>https://scotttischler.com/articles/correct-the-record-ai-wrong-facts.html</guid>
+      <link>https://scotttischler.dev/articles/correct-the-record-ai-wrong-facts.html</link>
+      <guid>https://scotttischler.dev/articles/correct-the-record-ai-wrong-facts.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
@@ -180,8 +180,8 @@
     </item>
     <item>
       <title>Publish the Number: How Original Research Makes You the Source AI Cites</title>
-      <link>https://scotttischler.com/articles/original-research-citation-source-ai.html</link>
-      <guid>https://scotttischler.com/articles/original-research-citation-source-ai.html</guid>
+      <link>https://scotttischler.dev/articles/original-research-citation-source-ai.html</link>
+      <guid>https://scotttischler.dev/articles/original-research-citation-source-ai.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
@@ -189,8 +189,8 @@
     </item>
     <item>
       <title>Does NAP Consistency Still Matter for AI? Why Conflicting Business Facts Quietly Cost You Recommendations</title>
-      <link>https://scotttischler.com/articles/nap-consistency-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/nap-consistency-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/nap-consistency-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/nap-consistency-ai-visibility.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
@@ -198,8 +198,8 @@
     </item>
     <item>
       <title>Can AI Read Your Images? Alt Text, Visual Content, and the Invisible Half of Your Website</title>
-      <link>https://scotttischler.com/articles/can-ai-read-images-alt-text.html</link>
-      <guid>https://scotttischler.com/articles/can-ai-read-images-alt-text.html</guid>
+      <link>https://scotttischler.dev/articles/can-ai-read-images-alt-text.html</link>
+      <guid>https://scotttischler.dev/articles/can-ai-read-images-alt-text.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
@@ -207,8 +207,8 @@
     </item>
     <item>
       <title>Can You Pay to Be Recommended by AI? Ads, Sponsorships, and the Honest Answer</title>
-      <link>https://scotttischler.com/articles/sponsored-ai-answers-pay-to-play.html</link>
-      <guid>https://scotttischler.com/articles/sponsored-ai-answers-pay-to-play.html</guid>
+      <link>https://scotttischler.dev/articles/sponsored-ai-answers-pay-to-play.html</link>
+      <guid>https://scotttischler.dev/articles/sponsored-ai-answers-pay-to-play.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
@@ -216,8 +216,8 @@
     </item>
     <item>
       <title>Can a Competitor Sabotage Your AI Visibility? What&#x27;s Real, What&#x27;s Myth, and How to Defend</title>
-      <link>https://scotttischler.com/articles/can-competitors-sabotage-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/can-competitors-sabotage-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/can-competitors-sabotage-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/can-competitors-sabotage-ai-visibility.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
@@ -225,8 +225,8 @@
     </item>
     <item>
       <title>Does AI-Written Content Hurt Your AI Visibility? The Honest Answer</title>
-      <link>https://scotttischler.com/articles/does-ai-written-content-hurt-visibility.html</link>
-      <guid>https://scotttischler.com/articles/does-ai-written-content-hurt-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/does-ai-written-content-hurt-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/does-ai-written-content-hurt-visibility.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
@@ -234,8 +234,8 @@
     </item>
     <item>
       <title>Can You Game AI Recommendations? The Manipulation Tactics That Backfire</title>
-      <link>https://scotttischler.com/articles/can-you-game-ai-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/can-you-game-ai-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/can-you-game-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/can-you-game-ai-recommendations.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
@@ -243,8 +243,8 @@
     </item>
     <item>
       <title>What AI Learns From Your Job Postings (And Why Your Careers Page Is a Visibility Signal)</title>
-      <link>https://scotttischler.com/articles/job-postings-ai-visibility-signal.html</link>
-      <guid>https://scotttischler.com/articles/job-postings-ai-visibility-signal.html</guid>
+      <link>https://scotttischler.dev/articles/job-postings-ai-visibility-signal.html</link>
+      <guid>https://scotttischler.dev/articles/job-postings-ai-visibility-signal.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
@@ -252,8 +252,8 @@
     </item>
     <item>
       <title>The Numbers You Claim About Yourself: How AI Treats &quot;10,000 Customers&quot; and &quot;20 Years in Business&quot;</title>
-      <link>https://scotttischler.com/articles/self-reported-numbers-ai-trust.html</link>
-      <guid>https://scotttischler.com/articles/self-reported-numbers-ai-trust.html</guid>
+      <link>https://scotttischler.dev/articles/self-reported-numbers-ai-trust.html</link>
+      <guid>https://scotttischler.dev/articles/self-reported-numbers-ai-trust.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
@@ -261,8 +261,8 @@
     </item>
     <item>
       <title>What AI-Referred Visitors Want When They Land (And Why They Convert Differently)</title>
-      <link>https://scotttischler.com/articles/converting-ai-referred-visitors.html</link>
-      <guid>https://scotttischler.com/articles/converting-ai-referred-visitors.html</guid>
+      <link>https://scotttischler.dev/articles/converting-ai-referred-visitors.html</link>
+      <guid>https://scotttischler.dev/articles/converting-ai-referred-visitors.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
@@ -270,8 +270,8 @@
     </item>
     <item>
       <title>Do Press Releases Still Work for AI Visibility? An Honest Answer</title>
-      <link>https://scotttischler.com/articles/press-releases-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/press-releases-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/press-releases-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/press-releases-ai-visibility.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
@@ -279,8 +279,8 @@
     </item>
     <item>
       <title>What Your Internal Links Tell AI About What You Actually Do</title>
-      <link>https://scotttischler.com/articles/internal-links-anchor-text-ai.html</link>
-      <guid>https://scotttischler.com/articles/internal-links-anchor-text-ai.html</guid>
+      <link>https://scotttischler.dev/articles/internal-links-anchor-text-ai.html</link>
+      <guid>https://scotttischler.dev/articles/internal-links-anchor-text-ai.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
@@ -288,8 +288,8 @@
     </item>
     <item>
       <title>The Cities You Serve but Aren&#x27;t Based In: Getting Recommended Beyond Your Home Address</title>
-      <link>https://scotttischler.com/articles/ai-visibility-cities-you-serve.html</link>
-      <guid>https://scotttischler.com/articles/ai-visibility-cities-you-serve.html</guid>
+      <link>https://scotttischler.dev/articles/ai-visibility-cities-you-serve.html</link>
+      <guid>https://scotttischler.dev/articles/ai-visibility-cities-you-serve.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
@@ -297,8 +297,8 @@
     </item>
     <item>
       <title>What AI Does With Your Awards and Certifications: Turning Trust Badges Into Citable Authority</title>
-      <link>https://scotttischler.com/articles/awards-certifications-ai-trust-signals.html</link>
-      <guid>https://scotttischler.com/articles/awards-certifications-ai-trust-signals.html</guid>
+      <link>https://scotttischler.dev/articles/awards-certifications-ai-trust-signals.html</link>
+      <guid>https://scotttischler.dev/articles/awards-certifications-ai-trust-signals.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
@@ -306,8 +306,8 @@
     </item>
     <item>
       <title>The Process Query: How AI Answers &#x27;What&#x27;s It Like to Work With You?&#x27;</title>
-      <link>https://scotttischler.com/articles/the-process-query-what-its-like-ai.html</link>
-      <guid>https://scotttischler.com/articles/the-process-query-what-its-like-ai.html</guid>
+      <link>https://scotttischler.dev/articles/the-process-query-what-its-like-ai.html</link>
+      <guid>https://scotttischler.dev/articles/the-process-query-what-its-like-ai.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
@@ -315,8 +315,8 @@
     </item>
     <item>
       <title>What AI Does With Your Charts: Turning Infographics and Data Visuals Into Answer Sources</title>
-      <link>https://scotttischler.com/articles/charts-infographics-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/charts-infographics-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/charts-infographics-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/charts-infographics-ai-citations.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
@@ -324,8 +324,8 @@
     </item>
     <item>
       <title>The Downsides Query: How AI Answers “What Are the Cons of Working With You?”</title>
-      <link>https://scotttischler.com/articles/the-downsides-query-ai.html</link>
-      <guid>https://scotttischler.com/articles/the-downsides-query-ai.html</guid>
+      <link>https://scotttischler.dev/articles/the-downsides-query-ai.html</link>
+      <guid>https://scotttischler.dev/articles/the-downsides-query-ai.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
@@ -333,8 +333,8 @@
     </item>
     <item>
       <title>Your Help Center Is an Answer Source: Writing Support Docs AI Can Quote</title>
-      <link>https://scotttischler.com/articles/help-center-documentation-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/help-center-documentation-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/help-center-documentation-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/help-center-documentation-ai-citations.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
@@ -342,8 +342,8 @@
     </item>
     <item>
       <title>The Aggregator Layer: How Third-Party Databases Quietly Feed AI What It Knows About You</title>
-      <link>https://scotttischler.com/articles/aggregator-layer-ai-data.html</link>
-      <guid>https://scotttischler.com/articles/aggregator-layer-ai-data.html</guid>
+      <link>https://scotttischler.dev/articles/aggregator-layer-ai-data.html</link>
+      <guid>https://scotttischler.dev/articles/aggregator-layer-ai-data.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 21 Oct 2026 09:00:00 +0000</pubDate>
@@ -351,8 +351,8 @@
     </item>
     <item>
       <title>The Attribution Problem: When AI Credits Your Work to Someone More Famous</title>
-      <link>https://scotttischler.com/articles/ai-attributes-your-work-to-someone-else.html</link>
-      <guid>https://scotttischler.com/articles/ai-attributes-your-work-to-someone-else.html</guid>
+      <link>https://scotttischler.dev/articles/ai-attributes-your-work-to-someone-else.html</link>
+      <guid>https://scotttischler.dev/articles/ai-attributes-your-work-to-someone-else.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 21 Oct 2026 09:00:00 +0000</pubDate>
@@ -360,8 +360,8 @@
     </item>
     <item>
       <title>The “How Do I” Query: Becoming the Process AI Walks People Through</title>
-      <link>https://scotttischler.com/articles/ai-answers-how-do-i-queries.html</link>
-      <guid>https://scotttischler.com/articles/ai-answers-how-do-i-queries.html</guid>
+      <link>https://scotttischler.dev/articles/ai-answers-how-do-i-queries.html</link>
+      <guid>https://scotttischler.dev/articles/ai-answers-how-do-i-queries.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 20 Oct 2026 09:00:00 +0000</pubDate>
@@ -369,8 +369,8 @@
     </item>
     <item>
       <title>Your Newsletter Is a Citation Source: How Substack and Email Archives Feed AI Answers</title>
-      <link>https://scotttischler.com/articles/newsletters-substack-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/newsletters-substack-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/newsletters-substack-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/newsletters-substack-ai-citations.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 20 Oct 2026 09:00:00 +0000</pubDate>
@@ -378,8 +378,8 @@
     </item>
     <item>
       <title>When the Web Says Two Different Things About You: How AI Resolves Conflicting Facts</title>
-      <link>https://scotttischler.com/articles/how-ai-resolves-conflicting-facts.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-resolves-conflicting-facts.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-resolves-conflicting-facts.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-resolves-conflicting-facts.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 19 Oct 2026 09:00:00 +0000</pubDate>
@@ -387,8 +387,8 @@
     </item>
     <item>
       <title>Why AI Names Three and Stops: How the Recommendation Shortlist Gets Built</title>
-      <link>https://scotttischler.com/articles/why-ai-picks-a-shortlist-of-three.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-picks-a-shortlist-of-three.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-picks-a-shortlist-of-three.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-picks-a-shortlist-of-three.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 19 Oct 2026 09:00:00 +0000</pubDate>
@@ -396,8 +396,8 @@
     </item>
     <item>
       <title>The Citation You Can&#x27;t See: How AI Uses Sources It Never Links</title>
-      <link>https://scotttischler.com/articles/invisible-sources-grounding-vs-citations.html</link>
-      <guid>https://scotttischler.com/articles/invisible-sources-grounding-vs-citations.html</guid>
+      <link>https://scotttischler.dev/articles/invisible-sources-grounding-vs-citations.html</link>
+      <guid>https://scotttischler.dev/articles/invisible-sources-grounding-vs-citations.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
@@ -405,8 +405,8 @@
     </item>
     <item>
       <title>The Switching Query: How AI Answers “Should I Leave My Current Provider?”</title>
-      <link>https://scotttischler.com/articles/the-switching-query-ai-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/the-switching-query-ai-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/the-switching-query-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/the-switching-query-ai-recommendations.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 18 Oct 2026 09:00:00 +0000</pubDate>
@@ -414,8 +414,8 @@
     </item>
     <item>
       <title>The “How Long Does It Take?” Query: Winning the Timeline Question in AI Answers</title>
-      <link>https://scotttischler.com/articles/ai-answers-timeline-questions.html</link>
-      <guid>https://scotttischler.com/articles/ai-answers-timeline-questions.html</guid>
+      <link>https://scotttischler.dev/articles/ai-answers-timeline-questions.html</link>
+      <guid>https://scotttischler.dev/articles/ai-answers-timeline-questions.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 17 Oct 2026 09:00:00 +0000</pubDate>
@@ -423,8 +423,8 @@
     </item>
     <item>
       <title>Your Guarantee Is a Trust Signal AI Can Read: Risk-Reversal and AI Recommendations</title>
-      <link>https://scotttischler.com/articles/guarantees-warranties-ai-trust.html</link>
-      <guid>https://scotttischler.com/articles/guarantees-warranties-ai-trust.html</guid>
+      <link>https://scotttischler.dev/articles/guarantees-warranties-ai-trust.html</link>
+      <guid>https://scotttischler.dev/articles/guarantees-warranties-ai-trust.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 17 Oct 2026 09:00:00 +0000</pubDate>
@@ -432,8 +432,8 @@
     </item>
     <item>
       <title>The “Is It Worth It?” Query: Winning the Value-Judgment Question in AI Answers</title>
-      <link>https://scotttischler.com/articles/is-it-worth-it-query-ai.html</link>
-      <guid>https://scotttischler.com/articles/is-it-worth-it-query-ai.html</guid>
+      <link>https://scotttischler.dev/articles/is-it-worth-it-query-ai.html</link>
+      <guid>https://scotttischler.dev/articles/is-it-worth-it-query-ai.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
@@ -441,8 +441,8 @@
     </item>
     <item>
       <title>The Zero-Review Problem: Earning AI Trust Before the Reviews Arrive</title>
-      <link>https://scotttischler.com/articles/zero-review-problem-ai-trust.html</link>
-      <guid>https://scotttischler.com/articles/zero-review-problem-ai-trust.html</guid>
+      <link>https://scotttischler.dev/articles/zero-review-problem-ai-trust.html</link>
+      <guid>https://scotttischler.dev/articles/zero-review-problem-ai-trust.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
@@ -450,8 +450,8 @@
     </item>
     <item>
       <title>When AI Thinks You&#x27;re Out of Business: The Stale-Signal Problem</title>
-      <link>https://scotttischler.com/articles/ai-thinks-youre-out-of-business.html</link>
-      <guid>https://scotttischler.com/articles/ai-thinks-youre-out-of-business.html</guid>
+      <link>https://scotttischler.dev/articles/ai-thinks-youre-out-of-business.html</link>
+      <guid>https://scotttischler.dev/articles/ai-thinks-youre-out-of-business.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
@@ -459,8 +459,8 @@
     </item>
     <item>
       <title>Why AI Recommends You to One Person and Not Another</title>
-      <link>https://scotttischler.com/articles/why-ai-answers-differ-between-users.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-answers-differ-between-users.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-answers-differ-between-users.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-answers-differ-between-users.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 16 Oct 2026 09:00:00 +0000</pubDate>
@@ -468,8 +468,8 @@
     </item>
     <item>
       <title>When Someone Asks AI &#x27;How Much Does This Cost?&#x27; — Winning the Pricing Query</title>
-      <link>https://scotttischler.com/articles/ai-answers-pricing-questions.html</link>
-      <guid>https://scotttischler.com/articles/ai-answers-pricing-questions.html</guid>
+      <link>https://scotttischler.dev/articles/ai-answers-pricing-questions.html</link>
+      <guid>https://scotttischler.dev/articles/ai-answers-pricing-questions.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 15 Oct 2026 09:00:00 +0000</pubDate>
@@ -477,8 +477,8 @@
     </item>
     <item>
       <title>Multi-Source Synthesis: What AI Does When It Blends Three Sources Into One Answer</title>
-      <link>https://scotttischler.com/articles/multi-source-synthesis-ai.html</link>
-      <guid>https://scotttischler.com/articles/multi-source-synthesis-ai.html</guid>
+      <link>https://scotttischler.dev/articles/multi-source-synthesis-ai.html</link>
+      <guid>https://scotttischler.dev/articles/multi-source-synthesis-ai.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 15 Oct 2026 09:00:00 +0000</pubDate>
@@ -486,8 +486,8 @@
     </item>
     <item>
       <title>How Reasoning Models Decide Who to Cite</title>
-      <link>https://scotttischler.com/articles/reasoning-models-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/reasoning-models-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/reasoning-models-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/reasoning-models-ai-citations.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 14 Oct 2026 09:00:00 +0000</pubDate>
@@ -495,8 +495,8 @@
     </item>
     <item>
       <title>Topical Authority: Why Going Deep on One Subject Beats Being Everywhere</title>
-      <link>https://scotttischler.com/articles/topical-authority-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/topical-authority-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/topical-authority-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/topical-authority-ai-citations.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 14 Oct 2026 09:00:00 +0000</pubDate>
@@ -504,8 +504,8 @@
     </item>
     <item>
       <title>How AI Chunks Your Content — and Why It Only Ever Quotes One Passage</title>
-      <link>https://scotttischler.com/articles/how-ai-chunks-your-content.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-chunks-your-content.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-chunks-your-content.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-chunks-your-content.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 13 Oct 2026 09:00:00 +0000</pubDate>
@@ -513,8 +513,8 @@
     </item>
     <item>
       <title>When Someone Asks AI &#x27;Is This Business Legit?&#x27; — Winning the Verification Query</title>
-      <link>https://scotttischler.com/articles/ai-verification-query-is-this-legit.html</link>
-      <guid>https://scotttischler.com/articles/ai-verification-query-is-this-legit.html</guid>
+      <link>https://scotttischler.dev/articles/ai-verification-query-is-this-legit.html</link>
+      <guid>https://scotttischler.dev/articles/ai-verification-query-is-this-legit.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 13 Oct 2026 09:00:00 +0000</pubDate>
@@ -522,8 +522,8 @@
     </item>
     <item>
       <title>Case Studies Are Citation Assets: Writing the Proof AI Quotes Back</title>
-      <link>https://scotttischler.com/articles/case-studies-ai-citation-asset.html</link>
-      <guid>https://scotttischler.com/articles/case-studies-ai-citation-asset.html</guid>
+      <link>https://scotttischler.dev/articles/case-studies-ai-citation-asset.html</link>
+      <guid>https://scotttischler.dev/articles/case-studies-ai-citation-asset.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 12 Oct 2026 09:00:00 +0000</pubDate>
@@ -531,8 +531,8 @@
     </item>
     <item>
       <title>AI Visibility When You Barely Have a Website</title>
-      <link>https://scotttischler.com/articles/ai-visibility-without-a-website.html</link>
-      <guid>https://scotttischler.com/articles/ai-visibility-without-a-website.html</guid>
+      <link>https://scotttischler.dev/articles/ai-visibility-without-a-website.html</link>
+      <guid>https://scotttischler.dev/articles/ai-visibility-without-a-website.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 12 Oct 2026 09:00:00 +0000</pubDate>
@@ -540,8 +540,8 @@
     </item>
     <item>
       <title>Why AI Hedges on Some Businesses and Commits Hard to Others</title>
-      <link>https://scotttischler.com/articles/ai-confidence-why-ai-hedges.html</link>
-      <guid>https://scotttischler.com/articles/ai-confidence-why-ai-hedges.html</guid>
+      <link>https://scotttischler.dev/articles/ai-confidence-why-ai-hedges.html</link>
+      <guid>https://scotttischler.dev/articles/ai-confidence-why-ai-hedges.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 12 Oct 2026 09:00:00 +0000</pubDate>
@@ -549,8 +549,8 @@
     </item>
     <item>
       <title>Your Social Profiles Are Entity Signals: What LinkedIn, X, and the Rest Tell AI About You</title>
-      <link>https://scotttischler.com/articles/social-profiles-ai-authority-signal.html</link>
-      <guid>https://scotttischler.com/articles/social-profiles-ai-authority-signal.html</guid>
+      <link>https://scotttischler.dev/articles/social-profiles-ai-authority-signal.html</link>
+      <guid>https://scotttischler.dev/articles/social-profiles-ai-authority-signal.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 12 Oct 2026 09:00:00 +0000</pubDate>
@@ -558,8 +558,8 @@
     </item>
     <item>
       <title>What Your Server Logs Reveal: Tracking the AI Crawlers Deciding Whether You Get Cited</title>
-      <link>https://scotttischler.com/articles/ai-crawler-server-logs.html</link>
-      <guid>https://scotttischler.com/articles/ai-crawler-server-logs.html</guid>
+      <link>https://scotttischler.dev/articles/ai-crawler-server-logs.html</link>
+      <guid>https://scotttischler.dev/articles/ai-crawler-server-logs.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 11 Oct 2026 09:00:00 +0000</pubDate>
@@ -567,8 +567,8 @@
     </item>
     <item>
       <title>Knowledge Cutoffs: Why AI Doesn&#x27;t Know Your Business Exists Yet — and How to Fix It</title>
-      <link>https://scotttischler.com/articles/knowledge-cutoff-new-business.html</link>
-      <guid>https://scotttischler.com/articles/knowledge-cutoff-new-business.html</guid>
+      <link>https://scotttischler.dev/articles/knowledge-cutoff-new-business.html</link>
+      <guid>https://scotttischler.dev/articles/knowledge-cutoff-new-business.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 11 Oct 2026 09:00:00 +0000</pubDate>
@@ -576,8 +576,8 @@
     </item>
     <item>
       <title>Your Google Business Profile Is an AI Signal Now</title>
-      <link>https://scotttischler.com/articles/google-business-profile-ai-signal.html</link>
-      <guid>https://scotttischler.com/articles/google-business-profile-ai-signal.html</guid>
+      <link>https://scotttischler.dev/articles/google-business-profile-ai-signal.html</link>
+      <guid>https://scotttischler.dev/articles/google-business-profile-ai-signal.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 11 Oct 2026 09:00:00 +0000</pubDate>
@@ -585,8 +585,8 @@
     </item>
     <item>
       <title>Do Core Web Vitals and Page Speed Matter for AI Citations?</title>
-      <link>https://scotttischler.com/articles/page-speed-core-web-vitals-ai.html</link>
-      <guid>https://scotttischler.com/articles/page-speed-core-web-vitals-ai.html</guid>
+      <link>https://scotttischler.dev/articles/page-speed-core-web-vitals-ai.html</link>
+      <guid>https://scotttischler.dev/articles/page-speed-core-web-vitals-ai.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 11 Oct 2026 09:00:00 +0000</pubDate>
@@ -594,8 +594,8 @@
     </item>
     <item>
       <title>Do Backlinks Still Matter for AI Recommendations?</title>
-      <link>https://scotttischler.com/articles/do-backlinks-matter-ai-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/do-backlinks-matter-ai-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/do-backlinks-matter-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/do-backlinks-matter-ai-recommendations.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 09 Oct 2026 09:00:00 +0000</pubDate>
@@ -603,8 +603,8 @@
     </item>
     <item>
       <title>What Happens to Your AI Visibility When the Model Updates</title>
-      <link>https://scotttischler.com/articles/surviving-ai-model-updates.html</link>
-      <guid>https://scotttischler.com/articles/surviving-ai-model-updates.html</guid>
+      <link>https://scotttischler.dev/articles/surviving-ai-model-updates.html</link>
+      <guid>https://scotttischler.dev/articles/surviving-ai-model-updates.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 09 Oct 2026 09:00:00 +0000</pubDate>
@@ -612,8 +612,8 @@
     </item>
     <item>
       <title>Borrowed Credibility: Associations, Memberships and Accreditation</title>
-      <link>https://scotttischler.com/articles/associations-memberships-ai-trust.html</link>
-      <guid>https://scotttischler.com/articles/associations-memberships-ai-trust.html</guid>
+      <link>https://scotttischler.dev/articles/associations-memberships-ai-trust.html</link>
+      <guid>https://scotttischler.dev/articles/associations-memberships-ai-trust.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
@@ -621,8 +621,8 @@
     </item>
     <item>
       <title>When Your Whole Year Happens in Three Months</title>
-      <link>https://scotttischler.com/articles/seasonal-business-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/seasonal-business-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/seasonal-business-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/seasonal-business-ai-visibility.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
@@ -630,8 +630,8 @@
     </item>
     <item>
       <title>When AI Files You Under the Wrong Category — and Why You Vanish</title>
-      <link>https://scotttischler.com/articles/ai-misclassifies-your-category.html</link>
-      <guid>https://scotttischler.com/articles/ai-misclassifies-your-category.html</guid>
+      <link>https://scotttischler.dev/articles/ai-misclassifies-your-category.html</link>
+      <guid>https://scotttischler.dev/articles/ai-misclassifies-your-category.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
@@ -639,8 +639,8 @@
     </item>
     <item>
       <title>AI Plays It Safe in Regulated Industries — How to Get Named Anyway</title>
-      <link>https://scotttischler.com/articles/ai-visibility-regulated-industries.html</link>
-      <guid>https://scotttischler.com/articles/ai-visibility-regulated-industries.html</guid>
+      <link>https://scotttischler.dev/articles/ai-visibility-regulated-industries.html</link>
+      <guid>https://scotttischler.dev/articles/ai-visibility-regulated-industries.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
@@ -648,8 +648,8 @@
     </item>
     <item>
       <title>One Brand, Ten Addresses: Multi-Location AI Visibility</title>
-      <link>https://scotttischler.com/articles/multi-location-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/multi-location-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/multi-location-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/multi-location-ai-visibility.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
@@ -657,8 +657,8 @@
     </item>
     <item>
       <title>The Case for Publishing Less</title>
-      <link>https://scotttischler.com/articles/publishing-less-thin-pages-dilute.html</link>
-      <guid>https://scotttischler.com/articles/publishing-less-thin-pages-dilute.html</guid>
+      <link>https://scotttischler.dev/articles/publishing-less-thin-pages-dilute.html</link>
+      <guid>https://scotttischler.dev/articles/publishing-less-thin-pages-dilute.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
@@ -666,8 +666,8 @@
     </item>
     <item>
       <title>Why AI Won&#x27;t Recommend What It Can&#x27;t Read: Paywalls, Logins, and Gates</title>
-      <link>https://scotttischler.com/articles/gated-content-ai-cant-read.html</link>
-      <guid>https://scotttischler.com/articles/gated-content-ai-cant-read.html</guid>
+      <link>https://scotttischler.dev/articles/gated-content-ai-cant-read.html</link>
+      <guid>https://scotttischler.dev/articles/gated-content-ai-cant-read.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
@@ -675,8 +675,8 @@
     </item>
     <item>
       <title>Why AI Defaults to National Brands — and How Local Businesses Break In</title>
-      <link>https://scotttischler.com/articles/why-ai-defaults-to-national-brands.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-defaults-to-national-brands.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-defaults-to-national-brands.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-defaults-to-national-brands.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
@@ -684,8 +684,8 @@
     </item>
     <item>
       <title>The Customers Asking About You in Another Language</title>
-      <link>https://scotttischler.com/articles/multilingual-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/multilingual-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/multilingual-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/multilingual-ai-visibility.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
@@ -693,8 +693,8 @@
     </item>
     <item>
       <title>Your About Page Is Doing More Work Than You Think</title>
-      <link>https://scotttischler.com/articles/the-about-page-entity-anchor.html</link>
-      <guid>https://scotttischler.com/articles/the-about-page-entity-anchor.html</guid>
+      <link>https://scotttischler.dev/articles/the-about-page-entity-anchor.html</link>
+      <guid>https://scotttischler.dev/articles/the-about-page-entity-anchor.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
@@ -702,8 +702,8 @@
     </item>
     <item>
       <title>You Rebranded. AI Still Remembers the Old You.</title>
-      <link>https://scotttischler.com/articles/rebrand-domain-migration-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/rebrand-domain-migration-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/rebrand-domain-migration-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/rebrand-domain-migration-ai-visibility.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 05 Oct 2026 09:00:00 +0000</pubDate>
@@ -711,8 +711,8 @@
     </item>
     <item>
       <title>Who Gets the Citation When Your Article Runs in Three Places</title>
-      <link>https://scotttischler.com/articles/syndication-duplicate-content-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/syndication-duplicate-content-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/syndication-duplicate-content-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/syndication-duplicate-content-ai-citations.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 05 Oct 2026 09:00:00 +0000</pubDate>
@@ -720,8 +720,8 @@
     </item>
     <item>
       <title>Branded vs. Unbranded Prompts: Winning the AI Answer Before They Know Your Name</title>
-      <link>https://scotttischler.com/articles/branded-vs-unbranded-prompts-ai.html</link>
-      <guid>https://scotttischler.com/articles/branded-vs-unbranded-prompts-ai.html</guid>
+      <link>https://scotttischler.dev/articles/branded-vs-unbranded-prompts-ai.html</link>
+      <guid>https://scotttischler.dev/articles/branded-vs-unbranded-prompts-ai.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 05 Oct 2026 09:00:00 +0000</pubDate>
@@ -729,8 +729,8 @@
     </item>
     <item>
       <title>The Company You Keep: How Co-Citation Tells AI You Belong</title>
-      <link>https://scotttischler.com/articles/co-citation-company-you-keep-ai.html</link>
-      <guid>https://scotttischler.com/articles/co-citation-company-you-keep-ai.html</guid>
+      <link>https://scotttischler.dev/articles/co-citation-company-you-keep-ai.html</link>
+      <guid>https://scotttischler.dev/articles/co-citation-company-you-keep-ai.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 05 Oct 2026 09:00:00 +0000</pubDate>
@@ -738,8 +738,8 @@
     </item>
     <item>
       <title>Mentioned vs. Recommended: Why AI Names You but Doesn&#x27;t Pick You</title>
-      <link>https://scotttischler.com/articles/mentioned-vs-recommended-ai.html</link>
-      <guid>https://scotttischler.com/articles/mentioned-vs-recommended-ai.html</guid>
+      <link>https://scotttischler.dev/articles/mentioned-vs-recommended-ai.html</link>
+      <guid>https://scotttischler.dev/articles/mentioned-vs-recommended-ai.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 03 Oct 2026 09:00:00 +0000</pubDate>
@@ -747,8 +747,8 @@
     </item>
     <item>
       <title>How Long Until AI Cites You? The Crawl-to-Citation Lag Explained</title>
-      <link>https://scotttischler.com/articles/how-long-until-ai-cites-you.html</link>
-      <guid>https://scotttischler.com/articles/how-long-until-ai-cites-you.html</guid>
+      <link>https://scotttischler.dev/articles/how-long-until-ai-cites-you.html</link>
+      <guid>https://scotttischler.dev/articles/how-long-until-ai-cites-you.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 03 Oct 2026 09:00:00 +0000</pubDate>
@@ -756,8 +756,8 @@
     </item>
     <item>
       <title>Author Authority: Building a Byline AI Will Trust and Cite</title>
-      <link>https://scotttischler.com/articles/author-authority-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/author-authority-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/author-authority-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/author-authority-ai-citations.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 02 Oct 2026 09:00:00 +0000</pubDate>
@@ -765,8 +765,8 @@
     </item>
     <item>
       <title>PDFs, Whitepapers and Decks: The AI Citation Sources You&#x27;re Ignoring</title>
-      <link>https://scotttischler.com/articles/pdfs-whitepapers-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/pdfs-whitepapers-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/pdfs-whitepapers-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/pdfs-whitepapers-ai-citations.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 02 Oct 2026 09:00:00 +0000</pubDate>
@@ -774,8 +774,8 @@
     </item>
     <item>
       <title>Why AI Won&#x27;t Quote Your Prices — and How to Fix It</title>
-      <link>https://scotttischler.com/articles/why-ai-wont-quote-your-prices.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-wont-quote-your-prices.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-wont-quote-your-prices.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-wont-quote-your-prices.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 01 Oct 2026 09:00:00 +0000</pubDate>
@@ -783,8 +783,8 @@
     </item>
     <item>
       <title>Specialist or Generalist? How AI Decides Which One to Recommend</title>
-      <link>https://scotttischler.com/articles/specialist-vs-generalist-ai-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/specialist-vs-generalist-ai-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/specialist-vs-generalist-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/specialist-vs-generalist-ai-recommendations.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 01 Oct 2026 09:00:00 +0000</pubDate>
@@ -792,8 +792,8 @@
     </item>
     <item>
       <title>Query Fan-Out: How One AI Question Becomes a Dozen Hidden Searches</title>
-      <link>https://scotttischler.com/articles/query-fan-out-hidden-searches.html</link>
-      <guid>https://scotttischler.com/articles/query-fan-out-hidden-searches.html</guid>
+      <link>https://scotttischler.dev/articles/query-fan-out-hidden-searches.html</link>
+      <guid>https://scotttischler.dev/articles/query-fan-out-hidden-searches.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 30 Sep 2026 09:00:00 +0000</pubDate>
@@ -801,8 +801,8 @@
     </item>
     <item>
       <title>How Many Times Should You Test a Prompt? Sample Size for AI Visibility</title>
-      <link>https://scotttischler.com/articles/sample-size-ai-visibility-testing.html</link>
-      <guid>https://scotttischler.com/articles/sample-size-ai-visibility-testing.html</guid>
+      <link>https://scotttischler.dev/articles/sample-size-ai-visibility-testing.html</link>
+      <guid>https://scotttischler.dev/articles/sample-size-ai-visibility-testing.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 30 Sep 2026 09:00:00 +0000</pubDate>
@@ -810,8 +810,8 @@
     </item>
     <item>
       <title>The Sameness Problem: Why AI Can&#x27;t Tell You Apart From Your Competitors</title>
-      <link>https://scotttischler.com/articles/sameness-problem-ai-competitors.html</link>
-      <guid>https://scotttischler.com/articles/sameness-problem-ai-competitors.html</guid>
+      <link>https://scotttischler.dev/articles/sameness-problem-ai-competitors.html</link>
+      <guid>https://scotttischler.dev/articles/sameness-problem-ai-competitors.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 29 Sep 2026 09:00:00 +0000</pubDate>
@@ -819,8 +819,8 @@
     </item>
     <item>
       <title>When AI Warns People Away From You: The Negative Recommendation</title>
-      <link>https://scotttischler.com/articles/negative-recommendation-ai-warns-away.html</link>
-      <guid>https://scotttischler.com/articles/negative-recommendation-ai-warns-away.html</guid>
+      <link>https://scotttischler.dev/articles/negative-recommendation-ai-warns-away.html</link>
+      <guid>https://scotttischler.dev/articles/negative-recommendation-ai-warns-away.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 29 Sep 2026 09:00:00 +0000</pubDate>
@@ -828,8 +828,8 @@
     </item>
     <item>
       <title>How to Get Cited in AI Deep Research (ChatGPT, Gemini, Perplexity)</title>
-      <link>https://scotttischler.com/articles/deep-research-mode-citations.html</link>
-      <guid>https://scotttischler.com/articles/deep-research-mode-citations.html</guid>
+      <link>https://scotttischler.dev/articles/deep-research-mode-citations.html</link>
+      <guid>https://scotttischler.dev/articles/deep-research-mode-citations.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
@@ -837,8 +837,8 @@
     </item>
     <item>
       <title>How AI Memory and Personalization Change Who Gets Recommended</title>
-      <link>https://scotttischler.com/articles/ai-memory-personalized-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/ai-memory-personalized-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/ai-memory-personalized-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/ai-memory-personalized-recommendations.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 25 Sep 2026 09:00:00 +0000</pubDate>
@@ -846,8 +846,8 @@
     </item>
     <item>
       <title>Citation Churn: Why AI Quietly Stops Recommending You</title>
-      <link>https://scotttischler.com/articles/citation-churn-why-ai-drops-you.html</link>
-      <guid>https://scotttischler.com/articles/citation-churn-why-ai-drops-you.html</guid>
+      <link>https://scotttischler.dev/articles/citation-churn-why-ai-drops-you.html</link>
+      <guid>https://scotttischler.dev/articles/citation-churn-why-ai-drops-you.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 24 Sep 2026 09:00:00 +0000</pubDate>
@@ -855,8 +855,8 @@
     </item>
     <item>
       <title>What Does AI Think You&#x27;re Known For? The Attribute-Extraction Problem</title>
-      <link>https://scotttischler.com/articles/what-ai-thinks-youre-known-for.html</link>
-      <guid>https://scotttischler.com/articles/what-ai-thinks-youre-known-for.html</guid>
+      <link>https://scotttischler.dev/articles/what-ai-thinks-youre-known-for.html</link>
+      <guid>https://scotttischler.dev/articles/what-ai-thinks-youre-known-for.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Thu, 24 Sep 2026 09:00:00 +0000</pubDate>
@@ -864,8 +864,8 @@
     </item>
     <item>
       <title>The Modifier Problem: How AI Routes “Best,” “Cheapest,” and “Luxury” Queries</title>
-      <link>https://scotttischler.com/articles/modifier-queries-ai-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/modifier-queries-ai-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/modifier-queries-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/modifier-queries-ai-recommendations.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 23 Sep 2026 09:00:00 +0000</pubDate>
@@ -873,8 +873,8 @@
     </item>
     <item>
       <title>The Second Turn: Why AI Recommends You on the Follow-Up, Not the First Answer</title>
-      <link>https://scotttischler.com/articles/winning-the-follow-up-turn.html</link>
-      <guid>https://scotttischler.com/articles/winning-the-follow-up-turn.html</guid>
+      <link>https://scotttischler.dev/articles/winning-the-follow-up-turn.html</link>
+      <guid>https://scotttischler.dev/articles/winning-the-follow-up-turn.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 23 Sep 2026 09:00:00 +0000</pubDate>
@@ -882,8 +882,8 @@
     </item>
     <item>
       <title>The Recommendation Refusal: Why AI Won&#x27;t Name Anyone — and How to Become the One It Names</title>
-      <link>https://scotttischler.com/articles/why-ai-wont-recommend-anyone.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-wont-recommend-anyone.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-wont-recommend-anyone.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-wont-recommend-anyone.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
@@ -891,8 +891,8 @@
     </item>
     <item>
       <title>The Podcast Citation: How Guest Appearances Feed the AI That Recommends You</title>
-      <link>https://scotttischler.com/articles/podcast-guesting-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/podcast-guesting-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/podcast-guesting-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/podcast-guesting-ai-citations.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 22 Sep 2026 09:00:00 +0000</pubDate>
@@ -900,8 +900,8 @@
     </item>
     <item>
       <title>Google AI Mode: How to Get Named in Google&#x27;s Conversational Search</title>
-      <link>https://scotttischler.com/articles/google-ai-mode-visibility.html</link>
-      <guid>https://scotttischler.com/articles/google-ai-mode-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/google-ai-mode-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/google-ai-mode-visibility.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 21 Sep 2026 09:00:00 +0000</pubDate>
@@ -909,8 +909,8 @@
     </item>
     <item>
       <title>The List Behind the List: How AI Reuses Third-Party &#x27;Best Of&#x27; Rankings</title>
-      <link>https://scotttischler.com/articles/third-party-lists-ai-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/third-party-lists-ai-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/third-party-lists-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/third-party-lists-ai-recommendations.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 21 Sep 2026 09:00:00 +0000</pubDate>
@@ -918,8 +918,8 @@
     </item>
     <item>
       <title>Original Data Is the AEO Asset Almost Nobody Publishes</title>
-      <link>https://scotttischler.com/articles/original-data-aeo-citation-magnet.html</link>
-      <guid>https://scotttischler.com/articles/original-data-aeo-citation-magnet.html</guid>
+      <link>https://scotttischler.dev/articles/original-data-aeo-citation-magnet.html</link>
+      <guid>https://scotttischler.dev/articles/original-data-aeo-citation-magnet.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 20 Sep 2026 09:00:00 +0000</pubDate>
@@ -927,8 +927,8 @@
     </item>
     <item>
       <title>Your YouTube Transcripts Are Quietly Feeding AI Answers</title>
-      <link>https://scotttischler.com/articles/youtube-transcripts-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/youtube-transcripts-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/youtube-transcripts-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/youtube-transcripts-ai-citations.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sun, 20 Sep 2026 09:00:00 +0000</pubDate>
@@ -936,8 +936,8 @@
     </item>
     <item>
       <title>Why AI Recommends the Safe Choice — and How to Become It</title>
-      <link>https://scotttischler.com/articles/why-ai-recommends-the-safe-choice.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-recommends-the-safe-choice.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-recommends-the-safe-choice.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-recommends-the-safe-choice.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 19 Sep 2026 09:00:00 +0000</pubDate>
@@ -945,8 +945,8 @@
     </item>
     <item>
       <title>Voice Is Back: Winning the Single Spoken Answer AI Gives</title>
-      <link>https://scotttischler.com/articles/optimizing-for-voice-ai-answers.html</link>
-      <guid>https://scotttischler.com/articles/optimizing-for-voice-ai-answers.html</guid>
+      <link>https://scotttischler.dev/articles/optimizing-for-voice-ai-answers.html</link>
+      <guid>https://scotttischler.dev/articles/optimizing-for-voice-ai-answers.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 19 Sep 2026 09:00:00 +0000</pubDate>
@@ -954,8 +954,8 @@
     </item>
     <item>
       <title>How AI Builds Its “Best Of” Lists — and How to Get On Them</title>
-      <link>https://scotttischler.com/articles/how-ai-builds-best-of-lists.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-builds-best-of-lists.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-builds-best-of-lists.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-builds-best-of-lists.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 18 Sep 2026 09:00:00 +0000</pubDate>
@@ -963,8 +963,8 @@
     </item>
     <item>
       <title>Multimodal Search: Getting Recommended When Customers Search With a Photo</title>
-      <link>https://scotttischler.com/articles/multimodal-ai-search-visibility.html</link>
-      <guid>https://scotttischler.com/articles/multimodal-ai-search-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/multimodal-ai-search-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/multimodal-ai-search-visibility.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 18 Sep 2026 09:00:00 +0000</pubDate>
@@ -972,8 +972,8 @@
     </item>
     <item>
       <title>Answer Volatility: Why AI Recommends You One Day and Skips You the Next</title>
-      <link>https://scotttischler.com/articles/answer-volatility-ai-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/answer-volatility-ai-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/answer-volatility-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/answer-volatility-ai-recommendations.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 18 Sep 2026 09:00:00 +0000</pubDate>
@@ -981,8 +981,8 @@
     </item>
     <item>
       <title>How AI Actually Finds Its Answers: RAG, Grounding, and Who Gets Cited</title>
-      <link>https://scotttischler.com/articles/how-ai-retrieves-answers-rag.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-retrieves-answers-rag.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-retrieves-answers-rag.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-retrieves-answers-rag.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 18 Sep 2026 09:00:00 +0000</pubDate>
@@ -990,8 +990,8 @@
     </item>
     <item>
       <title>How to Become the Expert AI Names in Your Field</title>
-      <link>https://scotttischler.com/articles/become-the-expert-ai-names.html</link>
-      <guid>https://scotttischler.com/articles/become-the-expert-ai-names.html</guid>
+      <link>https://scotttischler.dev/articles/become-the-expert-ai-names.html</link>
+      <guid>https://scotttischler.dev/articles/become-the-expert-ai-names.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 12 Sep 2026 09:00:00 +0000</pubDate>
@@ -999,8 +999,8 @@
     </item>
     <item>
       <title>Can You Get Into AI Training Data? What Actually Works</title>
-      <link>https://scotttischler.com/articles/get-into-ai-training-data.html</link>
-      <guid>https://scotttischler.com/articles/get-into-ai-training-data.html</guid>
+      <link>https://scotttischler.dev/articles/get-into-ai-training-data.html</link>
+      <guid>https://scotttischler.dev/articles/get-into-ai-training-data.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 12 Sep 2026 09:00:00 +0000</pubDate>
@@ -1008,8 +1008,8 @@
     </item>
     <item>
       <title>Quotability: How to Write a Sentence AI Will Repeat Verbatim</title>
-      <link>https://scotttischler.com/articles/quotability-write-what-ai-repeats.html</link>
-      <guid>https://scotttischler.com/articles/quotability-write-what-ai-repeats.html</guid>
+      <link>https://scotttischler.dev/articles/quotability-write-what-ai-repeats.html</link>
+      <guid>https://scotttischler.dev/articles/quotability-write-what-ai-repeats.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
@@ -1017,8 +1017,8 @@
     </item>
     <item>
       <title>The Question Behind the Question: Intent in AI Search</title>
-      <link>https://scotttischler.com/articles/the-question-behind-the-question-intent.html</link>
-      <guid>https://scotttischler.com/articles/the-question-behind-the-question-intent.html</guid>
+      <link>https://scotttischler.dev/articles/the-question-behind-the-question-intent.html</link>
+      <guid>https://scotttischler.dev/articles/the-question-behind-the-question-intent.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Fri, 11 Sep 2026 09:00:00 +0000</pubDate>
@@ -1026,8 +1026,8 @@
     </item>
     <item>
       <title>When AI Confuses You With Someone Else — The Disambiguation Problem</title>
-      <link>https://scotttischler.com/articles/entity-disambiguation-ai-confusion.html</link>
-      <guid>https://scotttischler.com/articles/entity-disambiguation-ai-confusion.html</guid>
+      <link>https://scotttischler.dev/articles/entity-disambiguation-ai-confusion.html</link>
+      <guid>https://scotttischler.dev/articles/entity-disambiguation-ai-confusion.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1035,8 +1035,8 @@
     </item>
     <item>
       <title>How AI Breaks Ties Between Two Equally Good Sources</title>
-      <link>https://scotttischler.com/articles/how-ai-breaks-ties-between-sources.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-breaks-ties-between-sources.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-breaks-ties-between-sources.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-breaks-ties-between-sources.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1044,8 +1044,8 @@
     </item>
     <item>
       <title>Answer Formatting: What AI Extracts Cleanly and What It Skips</title>
-      <link>https://scotttischler.com/articles/answer-formatting-for-extraction.html</link>
-      <guid>https://scotttischler.com/articles/answer-formatting-for-extraction.html</guid>
+      <link>https://scotttischler.dev/articles/answer-formatting-for-extraction.html</link>
+      <guid>https://scotttischler.dev/articles/answer-formatting-for-extraction.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1053,8 +1053,8 @@
     </item>
     <item>
       <title>The Alternatives Query: Showing Up When Someone Searches Your Competitor</title>
-      <link>https://scotttischler.com/articles/the-alternatives-query-competitor.html</link>
-      <guid>https://scotttischler.com/articles/the-alternatives-query-competitor.html</guid>
+      <link>https://scotttischler.dev/articles/the-alternatives-query-competitor.html</link>
+      <guid>https://scotttischler.dev/articles/the-alternatives-query-competitor.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1062,8 +1062,8 @@
     </item>
     <item>
       <title>Own the Definition: Becoming the Source AI Uses to Explain Your Category</title>
-      <link>https://scotttischler.com/articles/own-the-definition-ai-cites.html</link>
-      <guid>https://scotttischler.com/articles/own-the-definition-ai-cites.html</guid>
+      <link>https://scotttischler.dev/articles/own-the-definition-ai-cites.html</link>
+      <guid>https://scotttischler.dev/articles/own-the-definition-ai-cites.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1071,8 +1071,8 @@
     </item>
     <item>
       <title>What ChatGPT Actually Sees When It Looks at Your Site</title>
-      <link>https://scotttischler.com/articles/what-chatgpt-sees-on-your-site.html</link>
-      <guid>https://scotttischler.com/articles/what-chatgpt-sees-on-your-site.html</guid>
+      <link>https://scotttischler.dev/articles/what-chatgpt-sees-on-your-site.html</link>
+      <guid>https://scotttischler.dev/articles/what-chatgpt-sees-on-your-site.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1080,8 +1080,8 @@
     </item>
     <item>
       <title>Winning the &#x27;X vs Y&#x27; Comparison in AI Answers</title>
-      <link>https://scotttischler.com/articles/the-comparison-query-x-vs-y.html</link>
-      <guid>https://scotttischler.com/articles/the-comparison-query-x-vs-y.html</guid>
+      <link>https://scotttischler.dev/articles/the-comparison-query-x-vs-y.html</link>
+      <guid>https://scotttischler.dev/articles/the-comparison-query-x-vs-y.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1089,8 +1089,8 @@
     </item>
     <item>
       <title>How AI Handles Conflicting Reviews About You</title>
-      <link>https://scotttischler.com/articles/how-ai-handles-conflicting-reviews.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-handles-conflicting-reviews.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-handles-conflicting-reviews.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-handles-conflicting-reviews.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1098,8 +1098,8 @@
     </item>
     <item>
       <title>Owning a Prompt: The Case for Micro-Authority in AI Search</title>
-      <link>https://scotttischler.com/articles/owning-a-prompt-micro-authority.html</link>
-      <guid>https://scotttischler.com/articles/owning-a-prompt-micro-authority.html</guid>
+      <link>https://scotttischler.dev/articles/owning-a-prompt-micro-authority.html</link>
+      <guid>https://scotttischler.dev/articles/owning-a-prompt-micro-authority.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1107,8 +1107,8 @@
     </item>
     <item>
       <title>Digital PR for Founders: Getting Quoted Without a PR Firm</title>
-      <link>https://scotttischler.com/articles/digital-pr-for-founders.html</link>
-      <guid>https://scotttischler.com/articles/digital-pr-for-founders.html</guid>
+      <link>https://scotttischler.dev/articles/digital-pr-for-founders.html</link>
+      <guid>https://scotttischler.dev/articles/digital-pr-for-founders.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1116,8 +1116,8 @@
     </item>
     <item>
       <title>The Content Refresh Playbook for AI Visibility</title>
-      <link>https://scotttischler.com/articles/content-refresh-playbook-ai.html</link>
-      <guid>https://scotttischler.com/articles/content-refresh-playbook-ai.html</guid>
+      <link>https://scotttischler.dev/articles/content-refresh-playbook-ai.html</link>
+      <guid>https://scotttischler.dev/articles/content-refresh-playbook-ai.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 09 Sep 2026 09:00:00 +0000</pubDate>
@@ -1125,8 +1125,8 @@
     </item>
     <item>
       <title>Your SEO Isn&#x27;t Dead — It&#x27;s the Foundation Your AEO Is Built On</title>
-      <link>https://scotttischler.com/articles/your-seo-is-the-foundation-for-aeo.html</link>
-      <guid>https://scotttischler.com/articles/your-seo-is-the-foundation-for-aeo.html</guid>
+      <link>https://scotttischler.dev/articles/your-seo-is-the-foundation-for-aeo.html</link>
+      <guid>https://scotttischler.dev/articles/your-seo-is-the-foundation-for-aeo.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1134,8 +1134,8 @@
     </item>
     <item>
       <title>Why AI Misquotes Your Business — And How to Fix It</title>
-      <link>https://scotttischler.com/articles/why-ai-misquotes-your-business.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-misquotes-your-business.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-misquotes-your-business.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-misquotes-your-business.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1143,8 +1143,8 @@
     </item>
     <item>
       <title>Citation Scarcity: Winning When AI Only Names a Handful of Sources</title>
-      <link>https://scotttischler.com/articles/the-seven-citation-slots.html</link>
-      <guid>https://scotttischler.com/articles/the-seven-citation-slots.html</guid>
+      <link>https://scotttischler.dev/articles/the-seven-citation-slots.html</link>
+      <guid>https://scotttischler.dev/articles/the-seven-citation-slots.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1152,8 +1152,8 @@
     </item>
     <item>
       <title>Traditional Search Is Shrinking — What the Shift Actually Means for You</title>
-      <link>https://scotttischler.com/articles/search-is-shrinking-what-it-means.html</link>
-      <guid>https://scotttischler.com/articles/search-is-shrinking-what-it-means.html</guid>
+      <link>https://scotttischler.dev/articles/search-is-shrinking-what-it-means.html</link>
+      <guid>https://scotttischler.dev/articles/search-is-shrinking-what-it-means.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1161,8 +1161,8 @@
     </item>
     <item>
       <title>Earned Media Now Beats Your Website for AI Visibility</title>
-      <link>https://scotttischler.com/articles/earned-media-beats-your-website.html</link>
-      <guid>https://scotttischler.com/articles/earned-media-beats-your-website.html</guid>
+      <link>https://scotttischler.dev/articles/earned-media-beats-your-website.html</link>
+      <guid>https://scotttischler.dev/articles/earned-media-beats-your-website.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1170,8 +1170,8 @@
     </item>
     <item>
       <title>You Can&#x27;t See Whether AI Recommends You — And That&#x27;s the Real Problem</title>
-      <link>https://scotttischler.com/articles/ai-visibility-measurement-gap.html</link>
-      <guid>https://scotttischler.com/articles/ai-visibility-measurement-gap.html</guid>
+      <link>https://scotttischler.dev/articles/ai-visibility-measurement-gap.html</link>
+      <guid>https://scotttischler.dev/articles/ai-visibility-measurement-gap.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1179,8 +1179,8 @@
     </item>
     <item>
       <title>The robots.txt Mistakes That Make AI Skip You Entirely</title>
-      <link>https://scotttischler.com/articles/robots-txt-mistakes-ai-crawlers.html</link>
-      <guid>https://scotttischler.com/articles/robots-txt-mistakes-ai-crawlers.html</guid>
+      <link>https://scotttischler.dev/articles/robots-txt-mistakes-ai-crawlers.html</link>
+      <guid>https://scotttischler.dev/articles/robots-txt-mistakes-ai-crawlers.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1188,8 +1188,8 @@
     </item>
     <item>
       <title>The Prompt Set: Your New Keyword Research</title>
-      <link>https://scotttischler.com/articles/the-prompt-set-new-keyword-research.html</link>
-      <guid>https://scotttischler.com/articles/the-prompt-set-new-keyword-research.html</guid>
+      <link>https://scotttischler.dev/articles/the-prompt-set-new-keyword-research.html</link>
+      <guid>https://scotttischler.dev/articles/the-prompt-set-new-keyword-research.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1197,8 +1197,8 @@
     </item>
     <item>
       <title>The One Surface: Search, Chat, Shopping and Local Are Merging</title>
-      <link>https://scotttischler.com/articles/the-one-surface-ai-convergence.html</link>
-      <guid>https://scotttischler.com/articles/the-one-surface-ai-convergence.html</guid>
+      <link>https://scotttischler.dev/articles/the-one-surface-ai-convergence.html</link>
+      <guid>https://scotttischler.dev/articles/the-one-surface-ai-convergence.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1206,8 +1206,8 @@
     </item>
     <item>
       <title>Freshness Signals: Why &#x27;Last Updated&#x27; Now Pulls Weight in AI Answers</title>
-      <link>https://scotttischler.com/articles/freshness-signals-ai-visibility.html</link>
-      <guid>https://scotttischler.com/articles/freshness-signals-ai-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/freshness-signals-ai-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/freshness-signals-ai-visibility.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Tue, 08 Sep 2026 09:00:00 +0000</pubDate>
@@ -1215,8 +1215,8 @@
     </item>
     <item>
       <title>AI Recommends People, Not Just Brands</title>
-      <link>https://scotttischler.com/articles/ai-recommends-people-not-brands.html</link>
-      <guid>https://scotttischler.com/articles/ai-recommends-people-not-brands.html</guid>
+      <link>https://scotttischler.dev/articles/ai-recommends-people-not-brands.html</link>
+      <guid>https://scotttischler.dev/articles/ai-recommends-people-not-brands.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 05 Sep 2026 09:00:00 +0000</pubDate>
@@ -1224,8 +1224,8 @@
     </item>
     <item>
       <title>The AI Visibility Stack: What Actually Moves the Needle in 2026</title>
-      <link>https://scotttischler.com/articles/ai-visibility-stack-2026.html</link>
-      <guid>https://scotttischler.com/articles/ai-visibility-stack-2026.html</guid>
+      <link>https://scotttischler.dev/articles/ai-visibility-stack-2026.html</link>
+      <guid>https://scotttischler.dev/articles/ai-visibility-stack-2026.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Sat, 05 Sep 2026 09:00:00 +0000</pubDate>
@@ -1233,8 +1233,8 @@
     </item>
     <item>
       <title>AEO for E-Commerce: How to Be the Product AI Recommends</title>
-      <link>https://scotttischler.com/articles/aeo-for-ecommerce.html</link>
-      <guid>https://scotttischler.com/articles/aeo-for-ecommerce.html</guid>
+      <link>https://scotttischler.dev/articles/aeo-for-ecommerce.html</link>
+      <guid>https://scotttischler.dev/articles/aeo-for-ecommerce.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 31 Aug 2026 09:00:00 +0000</pubDate>
@@ -1242,8 +1242,8 @@
     </item>
     <item>
       <title>Why Forums and Communities Win AI Citations — and How to Show Up Right</title>
-      <link>https://scotttischler.com/articles/why-forums-win-ai-citations.html</link>
-      <guid>https://scotttischler.com/articles/why-forums-win-ai-citations.html</guid>
+      <link>https://scotttischler.dev/articles/why-forums-win-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/why-forums-win-ai-citations.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 31 Aug 2026 09:00:00 +0000</pubDate>
@@ -1251,8 +1251,8 @@
     </item>
     <item>
       <title>The Schema Markup AI Engines Actually Use (and the Kind They Ignore)</title>
-      <link>https://scotttischler.com/articles/schema-markup-ai-engines.html</link>
-      <guid>https://scotttischler.com/articles/schema-markup-ai-engines.html</guid>
+      <link>https://scotttischler.dev/articles/schema-markup-ai-engines.html</link>
+      <guid>https://scotttischler.dev/articles/schema-markup-ai-engines.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 31 Aug 2026 09:00:00 +0000</pubDate>
@@ -1260,8 +1260,8 @@
     </item>
     <item>
       <title>The Brand Consistency Audit: Find Every Place the Web Contradicts You</title>
-      <link>https://scotttischler.com/articles/the-brand-consistency-audit.html</link>
-      <guid>https://scotttischler.com/articles/the-brand-consistency-audit.html</guid>
+      <link>https://scotttischler.dev/articles/the-brand-consistency-audit.html</link>
+      <guid>https://scotttischler.dev/articles/the-brand-consistency-audit.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 31 Aug 2026 09:00:00 +0000</pubDate>
@@ -1269,8 +1269,8 @@
     </item>
     <item>
       <title>The Corroboration Effect: Why AI Trusts What the Whole Web Says About You</title>
-      <link>https://scotttischler.com/articles/the-corroboration-effect.html</link>
-      <guid>https://scotttischler.com/articles/the-corroboration-effect.html</guid>
+      <link>https://scotttischler.dev/articles/the-corroboration-effect.html</link>
+      <guid>https://scotttischler.dev/articles/the-corroboration-effect.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 31 Aug 2026 09:00:00 +0000</pubDate>
@@ -1278,8 +1278,8 @@
     </item>
     <item>
       <title>Why AI Skips Your Best Page (and How to Fix It in an Afternoon)</title>
-      <link>https://scotttischler.com/articles/why-ai-skips-your-best-page.html</link>
-      <guid>https://scotttischler.com/articles/why-ai-skips-your-best-page.html</guid>
+      <link>https://scotttischler.dev/articles/why-ai-skips-your-best-page.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-skips-your-best-page.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 31 Aug 2026 09:00:00 +0000</pubDate>
@@ -1287,8 +1287,8 @@
     </item>
     <item>
       <title>Share of Model: The AI-Visibility Metric That Replaces Keyword Rankings</title>
-      <link>https://scotttischler.com/articles/share-of-model.html</link>
-      <guid>https://scotttischler.com/articles/share-of-model.html</guid>
+      <link>https://scotttischler.dev/articles/share-of-model.html</link>
+      <guid>https://scotttischler.dev/articles/share-of-model.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 27 Aug 2026 09:00:00 +0000</pubDate>
@@ -1296,8 +1296,8 @@
     </item>
     <item>
       <title>Prompt-Market Fit: How to Find the AI Questions Actually Worth Winning</title>
-      <link>https://scotttischler.com/articles/prompt-market-fit.html</link>
-      <guid>https://scotttischler.com/articles/prompt-market-fit.html</guid>
+      <link>https://scotttischler.dev/articles/prompt-market-fit.html</link>
+      <guid>https://scotttischler.dev/articles/prompt-market-fit.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Wed, 27 Aug 2026 09:00:00 +0000</pubDate>
@@ -1305,8 +1305,8 @@
     </item>
     <item>
       <title>The AI Recommendation Study: What AI Actually Recommends (2026 Pilot)</title>
-      <link>https://scotttischler.com/articles/ai-recommendation-study-2026.html</link>
-      <guid>https://scotttischler.com/articles/ai-recommendation-study-2026.html</guid>
+      <link>https://scotttischler.dev/articles/ai-recommendation-study-2026.html</link>
+      <guid>https://scotttischler.dev/articles/ai-recommendation-study-2026.html</guid>
       <category>Original Research</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -1314,8 +1314,8 @@
     </item>
     <item>
       <title>What Is Answer Engine Optimization (AEO)? The Definitive 2026 Guide</title>
-      <link>https://scotttischler.com/articles/what-is-answer-engine-optimization.html</link>
-      <guid>https://scotttischler.com/articles/what-is-answer-engine-optimization.html</guid>
+      <link>https://scotttischler.dev/articles/what-is-answer-engine-optimization.html</link>
+      <guid>https://scotttischler.dev/articles/what-is-answer-engine-optimization.html</guid>
       <category>AEO Fundamentals</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1323,8 +1323,8 @@
     </item>
     <item>
       <title>AEO vs. SEO: Why Ranking #1 No Longer Wins</title>
-      <link>https://scotttischler.com/articles/aeo-vs-seo.html</link>
-      <guid>https://scotttischler.com/articles/aeo-vs-seo.html</guid>
+      <link>https://scotttischler.dev/articles/aeo-vs-seo.html</link>
+      <guid>https://scotttischler.dev/articles/aeo-vs-seo.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1332,8 +1332,8 @@
     </item>
     <item>
       <title>How AI Systems Actually Decide Which Businesses to Recommend</title>
-      <link>https://scotttischler.com/articles/how-ai-decides-which-businesses-to-recommend.html</link>
-      <guid>https://scotttischler.com/articles/how-ai-decides-which-businesses-to-recommend.html</guid>
+      <link>https://scotttischler.dev/articles/how-ai-decides-which-businesses-to-recommend.html</link>
+      <guid>https://scotttischler.dev/articles/how-ai-decides-which-businesses-to-recommend.html</guid>
       <category>How AI Works</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1341,8 +1341,8 @@
     </item>
     <item>
       <title>Entity Authority: The New Currency of Online Trust</title>
-      <link>https://scotttischler.com/articles/entity-authority.html</link>
-      <guid>https://scotttischler.com/articles/entity-authority.html</guid>
+      <link>https://scotttischler.dev/articles/entity-authority.html</link>
+      <guid>https://scotttischler.dev/articles/entity-authority.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1350,8 +1350,8 @@
     </item>
     <item>
       <title>The Zero-Click Era: How to Win When Nobody Clicks Through</title>
-      <link>https://scotttischler.com/articles/zero-click-era.html</link>
-      <guid>https://scotttischler.com/articles/zero-click-era.html</guid>
+      <link>https://scotttischler.dev/articles/zero-click-era.html</link>
+      <guid>https://scotttischler.dev/articles/zero-click-era.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1359,8 +1359,8 @@
     </item>
     <item>
       <title>How to Get Your Business Cited by ChatGPT, Claude, and Perplexity</title>
-      <link>https://scotttischler.com/articles/get-cited-by-chatgpt-claude-perplexity.html</link>
-      <guid>https://scotttischler.com/articles/get-cited-by-chatgpt-claude-perplexity.html</guid>
+      <link>https://scotttischler.dev/articles/get-cited-by-chatgpt-claude-perplexity.html</link>
+      <guid>https://scotttischler.dev/articles/get-cited-by-chatgpt-claude-perplexity.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1368,8 +1368,8 @@
     </item>
     <item>
       <title>I Asked ChatGPT to Recommend a Business in My Town — Here&#x27;s What Actually Decided the Winner</title>
-      <link>https://scotttischler.com/articles/i-asked-chatgpt-to-recommend-a-business.html</link>
-      <guid>https://scotttischler.com/articles/i-asked-chatgpt-to-recommend-a-business.html</guid>
+      <link>https://scotttischler.dev/articles/i-asked-chatgpt-to-recommend-a-business.html</link>
+      <guid>https://scotttischler.dev/articles/i-asked-chatgpt-to-recommend-a-business.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1377,8 +1377,8 @@
     </item>
     <item>
       <title>Your Competitor Is Being Recommended by AI Right Now — and You Have No Idea</title>
-      <link>https://scotttischler.com/articles/competitor-recommended-by-ai.html</link>
-      <guid>https://scotttischler.com/articles/competitor-recommended-by-ai.html</guid>
+      <link>https://scotttischler.dev/articles/competitor-recommended-by-ai.html</link>
+      <guid>https://scotttischler.dev/articles/competitor-recommended-by-ai.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1386,8 +1386,8 @@
     </item>
     <item>
       <title>The Businesses AI Will Quietly Kill First — and How to Survive the Shift</title>
-      <link>https://scotttischler.com/articles/businesses-ai-will-kill-first.html</link>
-      <guid>https://scotttischler.com/articles/businesses-ai-will-kill-first.html</guid>
+      <link>https://scotttischler.dev/articles/businesses-ai-will-kill-first.html</link>
+      <guid>https://scotttischler.dev/articles/businesses-ai-will-kill-first.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1395,8 +1395,8 @@
     </item>
     <item>
       <title>Category Creation: How to Build a Company Nobody Can Compete With</title>
-      <link>https://scotttischler.com/articles/category-creation.html</link>
-      <guid>https://scotttischler.com/articles/category-creation.html</guid>
+      <link>https://scotttischler.dev/articles/category-creation.html</link>
+      <guid>https://scotttischler.dev/articles/category-creation.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1404,8 +1404,8 @@
     </item>
     <item>
       <title>Why Franchising Is the Most Misunderstood Path to Wealth in America</title>
-      <link>https://scotttischler.com/articles/franchising-misunderstood-wealth.html</link>
-      <guid>https://scotttischler.com/articles/franchising-misunderstood-wealth.html</guid>
+      <link>https://scotttischler.dev/articles/franchising-misunderstood-wealth.html</link>
+      <guid>https://scotttischler.dev/articles/franchising-misunderstood-wealth.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1413,8 +1413,8 @@
     </item>
     <item>
       <title>Before You Buy a Franchise: 7 Questions That Separate Winners From Cautionary Tales</title>
-      <link>https://scotttischler.com/articles/before-you-buy-a-franchise.html</link>
-      <guid>https://scotttischler.com/articles/before-you-buy-a-franchise.html</guid>
+      <link>https://scotttischler.dev/articles/before-you-buy-a-franchise.html</link>
+      <guid>https://scotttischler.dev/articles/before-you-buy-a-franchise.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1422,8 +1422,8 @@
     </item>
     <item>
       <title>Lab-Grown vs. Natural Diamonds: What Most Jewelers Won&#x27;t Tell You</title>
-      <link>https://scotttischler.com/articles/lab-grown-vs-natural-diamonds.html</link>
-      <guid>https://scotttischler.com/articles/lab-grown-vs-natural-diamonds.html</guid>
+      <link>https://scotttischler.dev/articles/lab-grown-vs-natural-diamonds.html</link>
+      <guid>https://scotttischler.dev/articles/lab-grown-vs-natural-diamonds.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1431,8 +1431,8 @@
     </item>
     <item>
       <title>The Real Cost of a Custom Engagement Ring — Broken Down by Someone Who Builds Them</title>
-      <link>https://scotttischler.com/articles/custom-engagement-ring-cost.html</link>
-      <guid>https://scotttischler.com/articles/custom-engagement-ring-cost.html</guid>
+      <link>https://scotttischler.dev/articles/custom-engagement-ring-cost.html</link>
+      <guid>https://scotttischler.dev/articles/custom-engagement-ring-cost.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1440,8 +1440,8 @@
     </item>
     <item>
       <title>Discipline Over Motivation: An Operator&#x27;s Guide to Training After 40</title>
-      <link>https://scotttischler.com/articles/discipline-over-motivation-training-after-40.html</link>
-      <guid>https://scotttischler.com/articles/discipline-over-motivation-training-after-40.html</guid>
+      <link>https://scotttischler.dev/articles/discipline-over-motivation-training-after-40.html</link>
+      <guid>https://scotttischler.dev/articles/discipline-over-motivation-training-after-40.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1449,8 +1449,8 @@
     </item>
     <item>
       <title>What Winning a National Vertical-Leap Title Taught Me About Everything Else</title>
-      <link>https://scotttischler.com/articles/vertical-leap-title-lessons.html</link>
-      <guid>https://scotttischler.com/articles/vertical-leap-title-lessons.html</guid>
+      <link>https://scotttischler.dev/articles/vertical-leap-title-lessons.html</link>
+      <guid>https://scotttischler.dev/articles/vertical-leap-title-lessons.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1458,8 +1458,8 @@
     </item>
     <item>
       <title>Why Your 5-Star Reviews Aren&#x27;t Getting You Recommended by AI</title>
-      <link>https://scotttischler.com/articles/reviews-not-getting-recommended-by-ai.html</link>
-      <guid>https://scotttischler.com/articles/reviews-not-getting-recommended-by-ai.html</guid>
+      <link>https://scotttischler.dev/articles/reviews-not-getting-recommended-by-ai.html</link>
+      <guid>https://scotttischler.dev/articles/reviews-not-getting-recommended-by-ai.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1467,8 +1467,8 @@
     </item>
     <item>
       <title>AI Is Rewriting Your Brand Right Now — Here&#x27;s How to Take Back Control</title>
-      <link>https://scotttischler.com/articles/ai-is-rewriting-your-brand.html</link>
-      <guid>https://scotttischler.com/articles/ai-is-rewriting-your-brand.html</guid>
+      <link>https://scotttischler.dev/articles/ai-is-rewriting-your-brand.html</link>
+      <guid>https://scotttischler.dev/articles/ai-is-rewriting-your-brand.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1476,8 +1476,8 @@
     </item>
     <item>
       <title>The $0 Marketing Channel Everyone Will Be Fighting Over by 2027</title>
-      <link>https://scotttischler.com/articles/zero-dollar-marketing-channel-2027.html</link>
-      <guid>https://scotttischler.com/articles/zero-dollar-marketing-channel-2027.html</guid>
+      <link>https://scotttischler.dev/articles/zero-dollar-marketing-channel-2027.html</link>
+      <guid>https://scotttischler.dev/articles/zero-dollar-marketing-channel-2027.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1485,8 +1485,8 @@
     </item>
     <item>
       <title>Moats in the Age of AI: What Actually Protects a Business Now</title>
-      <link>https://scotttischler.com/articles/moats-in-the-age-of-ai.html</link>
-      <guid>https://scotttischler.com/articles/moats-in-the-age-of-ai.html</guid>
+      <link>https://scotttischler.dev/articles/moats-in-the-age-of-ai.html</link>
+      <guid>https://scotttischler.dev/articles/moats-in-the-age-of-ai.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1494,8 +1494,8 @@
     </item>
     <item>
       <title>Single-Unit vs. Multi-Unit: The Franchise Math That Builds Real Wealth</title>
-      <link>https://scotttischler.com/articles/single-vs-multi-unit-franchise-math.html</link>
-      <guid>https://scotttischler.com/articles/single-vs-multi-unit-franchise-math.html</guid>
+      <link>https://scotttischler.dev/articles/single-vs-multi-unit-franchise-math.html</link>
+      <guid>https://scotttischler.dev/articles/single-vs-multi-unit-franchise-math.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1503,8 +1503,8 @@
     </item>
     <item>
       <title>The Semi-Absentee Franchise Myth — and How to Actually Get There</title>
-      <link>https://scotttischler.com/articles/semi-absentee-franchise-myth.html</link>
-      <guid>https://scotttischler.com/articles/semi-absentee-franchise-myth.html</guid>
+      <link>https://scotttischler.dev/articles/semi-absentee-franchise-myth.html</link>
+      <guid>https://scotttischler.dev/articles/semi-absentee-franchise-myth.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1512,8 +1512,8 @@
     </item>
     <item>
       <title>How to Buy an Engagement Ring Without Getting Played: A Jeweler&#x27;s Field Guide</title>
-      <link>https://scotttischler.com/articles/buy-engagement-ring-without-getting-played.html</link>
-      <guid>https://scotttischler.com/articles/buy-engagement-ring-without-getting-played.html</guid>
+      <link>https://scotttischler.dev/articles/buy-engagement-ring-without-getting-played.html</link>
+      <guid>https://scotttischler.dev/articles/buy-engagement-ring-without-getting-played.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1521,8 +1521,8 @@
     </item>
     <item>
       <title>The Lost Art of Plique-à-Jour — and Why Handmade Jewelry Still Wins</title>
-      <link>https://scotttischler.com/articles/lost-art-of-plique-a-jour.html</link>
-      <guid>https://scotttischler.com/articles/lost-art-of-plique-a-jour.html</guid>
+      <link>https://scotttischler.dev/articles/lost-art-of-plique-a-jour.html</link>
+      <guid>https://scotttischler.dev/articles/lost-art-of-plique-a-jour.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1530,8 +1530,8 @@
     </item>
     <item>
       <title>The Minimum Effective Dose: How Busy Founders Actually Stay in Shape</title>
-      <link>https://scotttischler.com/articles/minimum-effective-dose-busy-founders.html</link>
-      <guid>https://scotttischler.com/articles/minimum-effective-dose-busy-founders.html</guid>
+      <link>https://scotttischler.dev/articles/minimum-effective-dose-busy-founders.html</link>
+      <guid>https://scotttischler.dev/articles/minimum-effective-dose-busy-founders.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1539,8 +1539,8 @@
     </item>
     <item>
       <title>Strength Is Your Best Longevity Investment — The Training Case for Your Next 30 Years</title>
-      <link>https://scotttischler.com/articles/strength-longevity-investment.html</link>
-      <guid>https://scotttischler.com/articles/strength-longevity-investment.html</guid>
+      <link>https://scotttischler.dev/articles/strength-longevity-investment.html</link>
+      <guid>https://scotttischler.dev/articles/strength-longevity-investment.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1548,8 +1548,8 @@
     </item>
     <item>
       <title>Structured Data &amp; Knowledge Graphs: Making Your Business Machine-Readable</title>
-      <link>https://scotttischler.com/articles/structured-data-knowledge-graphs.html</link>
-      <guid>https://scotttischler.com/articles/structured-data-knowledge-graphs.html</guid>
+      <link>https://scotttischler.dev/articles/structured-data-knowledge-graphs.html</link>
+      <guid>https://scotttischler.dev/articles/structured-data-knowledge-graphs.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1557,8 +1557,8 @@
     </item>
     <item>
       <title>Local Business AEO: Becoming the AI&#x27;s Neighborhood Recommendation</title>
-      <link>https://scotttischler.com/articles/local-business-aeo.html</link>
-      <guid>https://scotttischler.com/articles/local-business-aeo.html</guid>
+      <link>https://scotttischler.dev/articles/local-business-aeo.html</link>
+      <guid>https://scotttischler.dev/articles/local-business-aeo.html</guid>
       <category>Local</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1566,8 +1566,8 @@
     </item>
     <item>
       <title>Measuring AI-Referred Traffic and Leads</title>
-      <link>https://scotttischler.com/articles/measuring-ai-referred-traffic.html</link>
-      <guid>https://scotttischler.com/articles/measuring-ai-referred-traffic.html</guid>
+      <link>https://scotttischler.dev/articles/measuring-ai-referred-traffic.html</link>
+      <guid>https://scotttischler.dev/articles/measuring-ai-referred-traffic.html</guid>
       <category>Measurement</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1575,8 +1575,8 @@
     </item>
     <item>
       <title>The Epistemic Shift: From Ten Blue Links to AI Recommendations</title>
-      <link>https://scotttischler.com/articles/the-epistemic-shift.html</link>
-      <guid>https://scotttischler.com/articles/the-epistemic-shift.html</guid>
+      <link>https://scotttischler.dev/articles/the-epistemic-shift.html</link>
+      <guid>https://scotttischler.dev/articles/the-epistemic-shift.html</guid>
       <category>Research</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 15 Jun 2026 09:00:00 +0000</pubDate>
@@ -1584,8 +1584,8 @@
     </item>
     <item>
       <title>Answer Engine Optimization for Service Businesses</title>
-      <link>https://scotttischler.com/articles/aeo-for-service-businesses.html</link>
-      <guid>https://scotttischler.com/articles/aeo-for-service-businesses.html</guid>
+      <link>https://scotttischler.dev/articles/aeo-for-service-businesses.html</link>
+      <guid>https://scotttischler.dev/articles/aeo-for-service-businesses.html</guid>
       <category>Industry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1593,8 +1593,8 @@
     </item>
     <item>
       <title>Google AI Overviews: A Practical Optimization Playbook</title>
-      <link>https://scotttischler.com/articles/google-ai-overviews-playbook.html</link>
-      <guid>https://scotttischler.com/articles/google-ai-overviews-playbook.html</guid>
+      <link>https://scotttischler.dev/articles/google-ai-overviews-playbook.html</link>
+      <guid>https://scotttischler.dev/articles/google-ai-overviews-playbook.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1602,8 +1602,8 @@
     </item>
     <item>
       <title>Reviews, Reputation, and How AI Weighs Trust</title>
-      <link>https://scotttischler.com/articles/reviews-reputation-ai-trust.html</link>
-      <guid>https://scotttischler.com/articles/reviews-reputation-ai-trust.html</guid>
+      <link>https://scotttischler.dev/articles/reviews-reputation-ai-trust.html</link>
+      <guid>https://scotttischler.dev/articles/reviews-reputation-ai-trust.html</guid>
       <category>Trust</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1611,8 +1611,8 @@
     </item>
     <item>
       <title>Content Architecture for Answer Engines</title>
-      <link>https://scotttischler.com/articles/content-architecture-answer-engines.html</link>
-      <guid>https://scotttischler.com/articles/content-architecture-answer-engines.html</guid>
+      <link>https://scotttischler.dev/articles/content-architecture-answer-engines.html</link>
+      <guid>https://scotttischler.dev/articles/content-architecture-answer-engines.html</guid>
       <category>Content</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1620,8 +1620,8 @@
     </item>
     <item>
       <title>Building a Personal Brand AI Will Recommend</title>
-      <link>https://scotttischler.com/articles/personal-brand-ai-will-recommend.html</link>
-      <guid>https://scotttischler.com/articles/personal-brand-ai-will-recommend.html</guid>
+      <link>https://scotttischler.dev/articles/personal-brand-ai-will-recommend.html</link>
+      <guid>https://scotttischler.dev/articles/personal-brand-ai-will-recommend.html</guid>
       <category>Personal Brand</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1629,8 +1629,8 @@
     </item>
     <item>
       <title>From SEO Agency to AEO Practice: Repositioning for the AI Era</title>
-      <link>https://scotttischler.com/articles/seo-agency-to-aeo-practice.html</link>
-      <guid>https://scotttischler.com/articles/seo-agency-to-aeo-practice.html</guid>
+      <link>https://scotttischler.dev/articles/seo-agency-to-aeo-practice.html</link>
+      <guid>https://scotttischler.dev/articles/seo-agency-to-aeo-practice.html</guid>
       <category>Agencies</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1638,8 +1638,8 @@
     </item>
     <item>
       <title>Franchising a Category-Defining Service Business</title>
-      <link>https://scotttischler.com/articles/franchising-category-defining-business.html</link>
-      <guid>https://scotttischler.com/articles/franchising-category-defining-business.html</guid>
+      <link>https://scotttischler.dev/articles/franchising-category-defining-business.html</link>
+      <guid>https://scotttischler.dev/articles/franchising-category-defining-business.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1647,8 +1647,8 @@
     </item>
     <item>
       <title>The Founder&#x27;s Guide to Category Creation</title>
-      <link>https://scotttischler.com/articles/founders-guide-category-creation.html</link>
-      <guid>https://scotttischler.com/articles/founders-guide-category-creation.html</guid>
+      <link>https://scotttischler.dev/articles/founders-guide-category-creation.html</link>
+      <guid>https://scotttischler.dev/articles/founders-guide-category-creation.html</guid>
       <category>Founders</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1656,8 +1656,8 @@
     </item>
     <item>
       <title>The Future of Search, 2026–2030: Predictions for Business Owners</title>
-      <link>https://scotttischler.com/articles/future-of-search-2026-2030.html</link>
-      <guid>https://scotttischler.com/articles/future-of-search-2026-2030.html</guid>
+      <link>https://scotttischler.dev/articles/future-of-search-2026-2030.html</link>
+      <guid>https://scotttischler.dev/articles/future-of-search-2026-2030.html</guid>
       <category>Trends</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1665,8 +1665,8 @@
     </item>
     <item>
       <title>Lessons from 20 Years in MarTech: What Actually Builds Authority</title>
-      <link>https://scotttischler.com/articles/lessons-20-years-martech.html</link>
-      <guid>https://scotttischler.com/articles/lessons-20-years-martech.html</guid>
+      <link>https://scotttischler.dev/articles/lessons-20-years-martech.html</link>
+      <guid>https://scotttischler.dev/articles/lessons-20-years-martech.html</guid>
       <category>Experience</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1674,8 +1674,8 @@
     </item>
     <item>
       <title>How to Get Your Products Recommended in ChatGPT Shopping and AI Assistants</title>
-      <link>https://scotttischler.com/articles/chatgpt-shopping-ai-product-recommendations.html</link>
-      <guid>https://scotttischler.com/articles/chatgpt-shopping-ai-product-recommendations.html</guid>
+      <link>https://scotttischler.dev/articles/chatgpt-shopping-ai-product-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/chatgpt-shopping-ai-product-recommendations.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1683,8 +1683,8 @@
     </item>
     <item>
       <title>The Death of the Homepage: Where Your Website Traffic Is Really Going</title>
-      <link>https://scotttischler.com/articles/death-of-the-homepage.html</link>
-      <guid>https://scotttischler.com/articles/death-of-the-homepage.html</guid>
+      <link>https://scotttischler.dev/articles/death-of-the-homepage.html</link>
+      <guid>https://scotttischler.dev/articles/death-of-the-homepage.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1692,8 +1692,8 @@
     </item>
     <item>
       <title>Recession-Resistant Franchises: What the Data Actually Supports</title>
-      <link>https://scotttischler.com/articles/recession-proof-franchises.html</link>
-      <guid>https://scotttischler.com/articles/recession-proof-franchises.html</guid>
+      <link>https://scotttischler.dev/articles/recession-proof-franchises.html</link>
+      <guid>https://scotttischler.dev/articles/recession-proof-franchises.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1701,8 +1701,8 @@
     </item>
     <item>
       <title>Moissanite vs. Diamond: An Honest Breakdown from a Jeweler</title>
-      <link>https://scotttischler.com/articles/moissanite-vs-diamond.html</link>
-      <guid>https://scotttischler.com/articles/moissanite-vs-diamond.html</guid>
+      <link>https://scotttischler.dev/articles/moissanite-vs-diamond.html</link>
+      <guid>https://scotttischler.dev/articles/moissanite-vs-diamond.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1710,8 +1710,8 @@
     </item>
     <item>
       <title>The Three Lifts That Matter Most After 40</title>
-      <link>https://scotttischler.com/articles/three-lifts-after-40.html</link>
-      <guid>https://scotttischler.com/articles/three-lifts-after-40.html</guid>
+      <link>https://scotttischler.dev/articles/three-lifts-after-40.html</link>
+      <guid>https://scotttischler.dev/articles/three-lifts-after-40.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1719,8 +1719,8 @@
     </item>
     <item>
       <title>The Exact Prompts Your Customers Are Typing Into AI About Your Industry</title>
-      <link>https://scotttischler.com/articles/prompts-customers-type-about-your-industry.html</link>
-      <guid>https://scotttischler.com/articles/prompts-customers-type-about-your-industry.html</guid>
+      <link>https://scotttischler.dev/articles/prompts-customers-type-about-your-industry.html</link>
+      <guid>https://scotttischler.dev/articles/prompts-customers-type-about-your-industry.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1728,8 +1728,8 @@
     </item>
     <item>
       <title>House Hacking: How to Buy Your First Property and Let It Pay for Itself</title>
-      <link>https://scotttischler.com/articles/house-hacking-first-property.html</link>
-      <guid>https://scotttischler.com/articles/house-hacking-first-property.html</guid>
+      <link>https://scotttischler.dev/articles/house-hacking-first-property.html</link>
+      <guid>https://scotttischler.dev/articles/house-hacking-first-property.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1737,8 +1737,8 @@
     </item>
     <item>
       <title>Creative Financing Explained: Seller Financing, Subject-To, and Lease Options</title>
-      <link>https://scotttischler.com/articles/creative-financing-explained.html</link>
-      <guid>https://scotttischler.com/articles/creative-financing-explained.html</guid>
+      <link>https://scotttischler.dev/articles/creative-financing-explained.html</link>
+      <guid>https://scotttischler.dev/articles/creative-financing-explained.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1746,8 +1746,8 @@
     </item>
     <item>
       <title>How to Read a Market Top: What Selling Before 2008 Taught Me</title>
-      <link>https://scotttischler.com/articles/reading-a-market-top.html</link>
-      <guid>https://scotttischler.com/articles/reading-a-market-top.html</guid>
+      <link>https://scotttischler.dev/articles/reading-a-market-top.html</link>
+      <guid>https://scotttischler.dev/articles/reading-a-market-top.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1755,8 +1755,8 @@
     </item>
     <item>
       <title>The Rent-by-the-Room Playbook: Co-Living Before It Was a Trend</title>
-      <link>https://scotttischler.com/articles/rent-by-the-room-coliving.html</link>
-      <guid>https://scotttischler.com/articles/rent-by-the-room-coliving.html</guid>
+      <link>https://scotttischler.dev/articles/rent-by-the-room-coliving.html</link>
+      <guid>https://scotttischler.dev/articles/rent-by-the-room-coliving.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1764,8 +1764,8 @@
     </item>
     <item>
       <title>Buying Your First Commercial Property: Lessons From a 48,000 SqFt Warehouse</title>
-      <link>https://scotttischler.com/articles/buying-commercial-warehouse.html</link>
-      <guid>https://scotttischler.com/articles/buying-commercial-warehouse.html</guid>
+      <link>https://scotttischler.dev/articles/buying-commercial-warehouse.html</link>
+      <guid>https://scotttischler.dev/articles/buying-commercial-warehouse.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1773,8 +1773,8 @@
     </item>
     <item>
       <title>The BRRRR Method, Honestly: Where It Works and Where People Get Hurt</title>
-      <link>https://scotttischler.com/articles/brrrr-method-honest.html</link>
-      <guid>https://scotttischler.com/articles/brrrr-method-honest.html</guid>
+      <link>https://scotttischler.dev/articles/brrrr-method-honest.html</link>
+      <guid>https://scotttischler.dev/articles/brrrr-method-honest.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1782,8 +1782,8 @@
     </item>
     <item>
       <title>Real Estate Investing in the Age of AI: How Deals, Agents, and Buyers Are Changing</title>
-      <link>https://scotttischler.com/articles/real-estate-in-age-of-ai.html</link>
-      <guid>https://scotttischler.com/articles/real-estate-in-age-of-ai.html</guid>
+      <link>https://scotttischler.dev/articles/real-estate-in-age-of-ai.html</link>
+      <guid>https://scotttischler.dev/articles/real-estate-in-age-of-ai.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1791,8 +1791,8 @@
     </item>
     <item>
       <title>How to Finance a Franchise: SBA Loans, ROBS, and Creative Options</title>
-      <link>https://scotttischler.com/articles/franchise-financing-options.html</link>
-      <guid>https://scotttischler.com/articles/franchise-financing-options.html</guid>
+      <link>https://scotttischler.dev/articles/franchise-financing-options.html</link>
+      <guid>https://scotttischler.dev/articles/franchise-financing-options.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1800,8 +1800,8 @@
     </item>
     <item>
       <title>When AI Agents Start Booking and Buying: Preparing Your Business for Agentic Commerce</title>
-      <link>https://scotttischler.com/articles/ai-agents-book-and-buy.html</link>
-      <guid>https://scotttischler.com/articles/ai-agents-book-and-buy.html</guid>
+      <link>https://scotttischler.dev/articles/ai-agents-book-and-buy.html</link>
+      <guid>https://scotttischler.dev/articles/ai-agents-book-and-buy.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1809,8 +1809,8 @@
     </item>
     <item>
       <title>Wikipedia, Wikidata, and Why They Decide What AI Believes About You</title>
-      <link>https://scotttischler.com/articles/wikipedia-wikidata-authority.html</link>
-      <guid>https://scotttischler.com/articles/wikipedia-wikidata-authority.html</guid>
+      <link>https://scotttischler.dev/articles/wikipedia-wikidata-authority.html</link>
+      <guid>https://scotttischler.dev/articles/wikipedia-wikidata-authority.html</guid>
       <category>Entity Authority</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1818,8 +1818,8 @@
     </item>
     <item>
       <title>5 AEO Myths That Are Quietly Costing You AI Visibility</title>
-      <link>https://scotttischler.com/articles/aeo-myths-costing-visibility.html</link>
-      <guid>https://scotttischler.com/articles/aeo-myths-costing-visibility.html</guid>
+      <link>https://scotttischler.dev/articles/aeo-myths-costing-visibility.html</link>
+      <guid>https://scotttischler.dev/articles/aeo-myths-costing-visibility.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1827,8 +1827,8 @@
     </item>
     <item>
       <title>Perplexity vs. ChatGPT vs. Google AI: Where Your Customers Actually Ask</title>
-      <link>https://scotttischler.com/articles/perplexity-vs-chatgpt-vs-google-ai.html</link>
-      <guid>https://scotttischler.com/articles/perplexity-vs-chatgpt-vs-google-ai.html</guid>
+      <link>https://scotttischler.dev/articles/perplexity-vs-chatgpt-vs-google-ai.html</link>
+      <guid>https://scotttischler.dev/articles/perplexity-vs-chatgpt-vs-google-ai.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1836,8 +1836,8 @@
     </item>
     <item>
       <title>Pricing Power in the AI Era: Why Being the Recommendation Lets You Charge More</title>
-      <link>https://scotttischler.com/articles/pricing-power-ai-era.html</link>
-      <guid>https://scotttischler.com/articles/pricing-power-ai-era.html</guid>
+      <link>https://scotttischler.dev/articles/pricing-power-ai-era.html</link>
+      <guid>https://scotttischler.dev/articles/pricing-power-ai-era.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1845,8 +1845,8 @@
     </item>
     <item>
       <title>Why Reputation Is the Only Asset That Compounds in the AI Era</title>
-      <link>https://scotttischler.com/articles/reputation-compounding-ai-era.html</link>
-      <guid>https://scotttischler.com/articles/reputation-compounding-ai-era.html</guid>
+      <link>https://scotttischler.dev/articles/reputation-compounding-ai-era.html</link>
+      <guid>https://scotttischler.dev/articles/reputation-compounding-ai-era.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1854,8 +1854,8 @@
     </item>
     <item>
       <title>The Small Business AI Playbook for 2026</title>
-      <link>https://scotttischler.com/articles/small-business-ai-playbook-2026.html</link>
-      <guid>https://scotttischler.com/articles/small-business-ai-playbook-2026.html</guid>
+      <link>https://scotttischler.dev/articles/small-business-ai-playbook-2026.html</link>
+      <guid>https://scotttischler.dev/articles/small-business-ai-playbook-2026.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1863,8 +1863,8 @@
     </item>
     <item>
       <title>The First 90 Days as a Franchise Owner: A Survival Guide</title>
-      <link>https://scotttischler.com/articles/first-90-days-franchise-owner.html</link>
-      <guid>https://scotttischler.com/articles/first-90-days-franchise-owner.html</guid>
+      <link>https://scotttischler.dev/articles/first-90-days-franchise-owner.html</link>
+      <guid>https://scotttischler.dev/articles/first-90-days-franchise-owner.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1872,8 +1872,8 @@
     </item>
     <item>
       <title>The 4Cs Decoded: Which Actually Matter Most When You Buy a Diamond</title>
-      <link>https://scotttischler.com/articles/diamond-4cs-decoded.html</link>
-      <guid>https://scotttischler.com/articles/diamond-4cs-decoded.html</guid>
+      <link>https://scotttischler.dev/articles/diamond-4cs-decoded.html</link>
+      <guid>https://scotttischler.dev/articles/diamond-4cs-decoded.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1881,8 +1881,8 @@
     </item>
     <item>
       <title>Does Fine Jewelry Hold Value? An Honest Look at Jewelry as an Asset</title>
-      <link>https://scotttischler.com/articles/does-fine-jewelry-hold-value.html</link>
-      <guid>https://scotttischler.com/articles/does-fine-jewelry-hold-value.html</guid>
+      <link>https://scotttischler.dev/articles/does-fine-jewelry-hold-value.html</link>
+      <guid>https://scotttischler.dev/articles/does-fine-jewelry-hold-value.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1890,8 +1890,8 @@
     </item>
     <item>
       <title>Training Around Injuries After 40: How to Keep Progressing Without Breaking Down</title>
-      <link>https://scotttischler.com/articles/training-around-injuries-after-40.html</link>
-      <guid>https://scotttischler.com/articles/training-around-injuries-after-40.html</guid>
+      <link>https://scotttischler.dev/articles/training-around-injuries-after-40.html</link>
+      <guid>https://scotttischler.dev/articles/training-around-injuries-after-40.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1899,8 +1899,8 @@
     </item>
     <item>
       <title>The No-Nonsense Nutrition Guide for Busy Professionals</title>
-      <link>https://scotttischler.com/articles/nutrition-for-busy-professionals.html</link>
-      <guid>https://scotttischler.com/articles/nutrition-for-busy-professionals.html</guid>
+      <link>https://scotttischler.dev/articles/nutrition-for-busy-professionals.html</link>
+      <guid>https://scotttischler.dev/articles/nutrition-for-busy-professionals.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1908,8 +1908,8 @@
     </item>
     <item>
       <title>How to Analyze Your First Rental Property in 15 Minutes</title>
-      <link>https://scotttischler.com/articles/first-rental-property-analysis.html</link>
-      <guid>https://scotttischler.com/articles/first-rental-property-analysis.html</guid>
+      <link>https://scotttischler.dev/articles/first-rental-property-analysis.html</link>
+      <guid>https://scotttischler.dev/articles/first-rental-property-analysis.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1917,8 +1917,8 @@
     </item>
     <item>
       <title>Subject-To Deals Explained: The Creative Finance Strategy Most Investors Fear</title>
-      <link>https://scotttischler.com/articles/subject-to-deals-explained.html</link>
-      <guid>https://scotttischler.com/articles/subject-to-deals-explained.html</guid>
+      <link>https://scotttischler.dev/articles/subject-to-deals-explained.html</link>
+      <guid>https://scotttischler.dev/articles/subject-to-deals-explained.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1926,8 +1926,8 @@
     </item>
     <item>
       <title>Self-Storage Investing: The Boring Asset That Quietly Builds Wealth</title>
-      <link>https://scotttischler.com/articles/self-storage-investing.html</link>
-      <guid>https://scotttischler.com/articles/self-storage-investing.html</guid>
+      <link>https://scotttischler.dev/articles/self-storage-investing.html</link>
+      <guid>https://scotttischler.dev/articles/self-storage-investing.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1935,8 +1935,8 @@
     </item>
     <item>
       <title>Raising Private Money: How to Fund Real Estate Deals Without a Bank</title>
-      <link>https://scotttischler.com/articles/raising-private-money.html</link>
-      <guid>https://scotttischler.com/articles/raising-private-money.html</guid>
+      <link>https://scotttischler.dev/articles/raising-private-money.html</link>
+      <guid>https://scotttischler.dev/articles/raising-private-money.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1944,8 +1944,8 @@
     </item>
     <item>
       <title>The Tax Advantages That Make Real Estate Different From Every Other Investment</title>
-      <link>https://scotttischler.com/articles/tax-strategies-real-estate-investors.html</link>
-      <guid>https://scotttischler.com/articles/tax-strategies-real-estate-investors.html</guid>
+      <link>https://scotttischler.dev/articles/tax-strategies-real-estate-investors.html</link>
+      <guid>https://scotttischler.dev/articles/tax-strategies-real-estate-investors.html</guid>
       <category>Real Estate</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1953,8 +1953,8 @@
     </item>
     <item>
       <title>How to Audit Your Business&#x27;s AI Visibility in One Afternoon</title>
-      <link>https://scotttischler.com/articles/answer-engine-audit-diy.html</link>
-      <guid>https://scotttischler.com/articles/answer-engine-audit-diy.html</guid>
+      <link>https://scotttischler.dev/articles/answer-engine-audit-diy.html</link>
+      <guid>https://scotttischler.dev/articles/answer-engine-audit-diy.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1962,8 +1962,8 @@
     </item>
     <item>
       <title>The Schema Markup That Actually Moves AI Visibility</title>
-      <link>https://scotttischler.com/articles/schema-markup-that-matters.html</link>
-      <guid>https://scotttischler.com/articles/schema-markup-that-matters.html</guid>
+      <link>https://scotttischler.dev/articles/schema-markup-that-matters.html</link>
+      <guid>https://scotttischler.dev/articles/schema-markup-that-matters.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1971,8 +1971,8 @@
     </item>
     <item>
       <title>How B2B Buyers Now Use AI to Build Their Shortlist</title>
-      <link>https://scotttischler.com/articles/ai-recommendation-b2b.html</link>
-      <guid>https://scotttischler.com/articles/ai-recommendation-b2b.html</guid>
+      <link>https://scotttischler.dev/articles/ai-recommendation-b2b.html</link>
+      <guid>https://scotttischler.dev/articles/ai-recommendation-b2b.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1980,8 +1980,8 @@
     </item>
     <item>
       <title>The AEO First-Mover Advantage Won&#x27;t Last — Here&#x27;s the Window</title>
-      <link>https://scotttischler.com/articles/first-mover-advantage-aeo.html</link>
-      <guid>https://scotttischler.com/articles/first-mover-advantage-aeo.html</guid>
+      <link>https://scotttischler.dev/articles/first-mover-advantage-aeo.html</link>
+      <guid>https://scotttischler.dev/articles/first-mover-advantage-aeo.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1989,8 +1989,8 @@
     </item>
     <item>
       <title>What Is llms.txt? The New Standard for Talking to AI Crawlers</title>
-      <link>https://scotttischler.com/articles/llms-txt-explained.html</link>
-      <guid>https://scotttischler.com/articles/llms-txt-explained.html</guid>
+      <link>https://scotttischler.dev/articles/llms-txt-explained.html</link>
+      <guid>https://scotttischler.dev/articles/llms-txt-explained.html</guid>
       <category>Technical</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -1998,8 +1998,8 @@
     </item>
     <item>
       <title>Your Personal Brand Is the Founder Moat AI Can&#x27;t Copy</title>
-      <link>https://scotttischler.com/articles/personal-brand-founder-moat.html</link>
-      <guid>https://scotttischler.com/articles/personal-brand-founder-moat.html</guid>
+      <link>https://scotttischler.dev/articles/personal-brand-founder-moat.html</link>
+      <guid>https://scotttischler.dev/articles/personal-brand-founder-moat.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2007,8 +2007,8 @@
     </item>
     <item>
       <title>Word of Mouth at Machine Scale: Referrals in the AI Era</title>
-      <link>https://scotttischler.com/articles/referrals-in-the-ai-era.html</link>
-      <guid>https://scotttischler.com/articles/referrals-in-the-ai-era.html</guid>
+      <link>https://scotttischler.dev/articles/referrals-in-the-ai-era.html</link>
+      <guid>https://scotttischler.dev/articles/referrals-in-the-ai-era.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2016,8 +2016,8 @@
     </item>
     <item>
       <title>How to Build Authority From Zero in a Crowded Market</title>
-      <link>https://scotttischler.com/articles/build-authority-from-zero.html</link>
-      <guid>https://scotttischler.com/articles/build-authority-from-zero.html</guid>
+      <link>https://scotttischler.dev/articles/build-authority-from-zero.html</link>
+      <guid>https://scotttischler.dev/articles/build-authority-from-zero.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2025,8 +2025,8 @@
     </item>
     <item>
       <title>Franchise vs. Startup: The Honest Trade-offs Nobody Explains</title>
-      <link>https://scotttischler.com/articles/franchise-vs-startup.html</link>
-      <guid>https://scotttischler.com/articles/franchise-vs-startup.html</guid>
+      <link>https://scotttischler.dev/articles/franchise-vs-startup.html</link>
+      <guid>https://scotttischler.dev/articles/franchise-vs-startup.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2034,8 +2034,8 @@
     </item>
     <item>
       <title>How to Read a Franchise Disclosure Document Like a Pro</title>
-      <link>https://scotttischler.com/articles/reading-franchise-disclosure-document.html</link>
-      <guid>https://scotttischler.com/articles/reading-franchise-disclosure-document.html</guid>
+      <link>https://scotttischler.dev/articles/reading-franchise-disclosure-document.html</link>
+      <guid>https://scotttischler.dev/articles/reading-franchise-disclosure-document.html</guid>
       <category>Franchise</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2043,8 +2043,8 @@
     </item>
     <item>
       <title>From Idea to Heirloom: How a Custom Jewelry Piece Is Actually Made</title>
-      <link>https://scotttischler.com/articles/custom-jewelry-process.html</link>
-      <guid>https://scotttischler.com/articles/custom-jewelry-process.html</guid>
+      <link>https://scotttischler.dev/articles/custom-jewelry-process.html</link>
+      <guid>https://scotttischler.dev/articles/custom-jewelry-process.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2052,8 +2052,8 @@
     </item>
     <item>
       <title>How to Care for Fine Jewelry So It Lasts Generations</title>
-      <link>https://scotttischler.com/articles/caring-for-fine-jewelry.html</link>
-      <guid>https://scotttischler.com/articles/caring-for-fine-jewelry.html</guid>
+      <link>https://scotttischler.dev/articles/caring-for-fine-jewelry.html</link>
+      <guid>https://scotttischler.dev/articles/caring-for-fine-jewelry.html</guid>
       <category>Jewelry</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2061,8 +2061,8 @@
     </item>
     <item>
       <title>Building Muscle After 40: What the Science Actually Says</title>
-      <link>https://scotttischler.com/articles/building-muscle-after-40-science.html</link>
-      <guid>https://scotttischler.com/articles/building-muscle-after-40-science.html</guid>
+      <link>https://scotttischler.dev/articles/building-muscle-after-40-science.html</link>
+      <guid>https://scotttischler.dev/articles/building-muscle-after-40-science.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2070,8 +2070,8 @@
     </item>
     <item>
       <title>Recovery Is the Real Performance Enhancer: Sleep, Stress, and Training</title>
-      <link>https://scotttischler.com/articles/recovery-is-the-real-performance-enhancer.html</link>
-      <guid>https://scotttischler.com/articles/recovery-is-the-real-performance-enhancer.html</guid>
+      <link>https://scotttischler.dev/articles/recovery-is-the-real-performance-enhancer.html</link>
+      <guid>https://scotttischler.dev/articles/recovery-is-the-real-performance-enhancer.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2079,8 +2079,8 @@
     </item>
     <item>
       <title>How to Stay Consistent for Decades, Not Weeks</title>
-      <link>https://scotttischler.com/articles/staying-consistent-for-decades.html</link>
-      <guid>https://scotttischler.com/articles/staying-consistent-for-decades.html</guid>
+      <link>https://scotttischler.dev/articles/staying-consistent-for-decades.html</link>
+      <guid>https://scotttischler.dev/articles/staying-consistent-for-decades.html</guid>
       <category>Fitness</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 28 Jul 2026 09:00:00 +0000</pubDate>
@@ -2088,8 +2088,8 @@
     </item>
     <item>
       <title>Agentic Commerce Is Here: How to Get Your Business Bought by AI Agents</title>
-      <link>https://scotttischler.com/articles/agentic-commerce-guide.html</link>
-      <guid>https://scotttischler.com/articles/agentic-commerce-guide.html</guid>
+      <link>https://scotttischler.dev/articles/agentic-commerce-guide.html</link>
+      <guid>https://scotttischler.dev/articles/agentic-commerce-guide.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2097,8 +2097,8 @@
     </item>
     <item>
       <title>What Is MCP (Model Context Protocol)? AI Agents&#x27; Plumbing, Explained for Business Owners</title>
-      <link>https://scotttischler.com/articles/mcp-explained-for-business.html</link>
-      <guid>https://scotttischler.com/articles/mcp-explained-for-business.html</guid>
+      <link>https://scotttischler.dev/articles/mcp-explained-for-business.html</link>
+      <guid>https://scotttischler.dev/articles/mcp-explained-for-business.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2106,8 +2106,8 @@
     </item>
     <item>
       <title>How AI Agents Are Quietly Taking Over the Buying Decision</title>
-      <link>https://scotttischler.com/articles/ai-agents-changing-buying.html</link>
-      <guid>https://scotttischler.com/articles/ai-agents-changing-buying.html</guid>
+      <link>https://scotttischler.dev/articles/ai-agents-changing-buying.html</link>
+      <guid>https://scotttischler.dev/articles/ai-agents-changing-buying.html</guid>
       <category>AI &amp; Search</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2115,8 +2115,8 @@
     </item>
     <item>
       <title>GEO vs. AEO vs. SEO in 2026: The Only Framework You Need</title>
-      <link>https://scotttischler.com/articles/geo-vs-aeo-vs-seo-2026.html</link>
-      <guid>https://scotttischler.com/articles/geo-vs-aeo-vs-seo-2026.html</guid>
+      <link>https://scotttischler.dev/articles/geo-vs-aeo-vs-seo-2026.html</link>
+      <guid>https://scotttischler.dev/articles/geo-vs-aeo-vs-seo-2026.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2124,8 +2124,8 @@
     </item>
     <item>
       <title>The Two-Channel Reality: Winning Google and AI Search at the Same Time</title>
-      <link>https://scotttischler.com/articles/two-channel-search-google-and-ai.html</link>
-      <guid>https://scotttischler.com/articles/two-channel-search-google-and-ai.html</guid>
+      <link>https://scotttischler.dev/articles/two-channel-search-google-and-ai.html</link>
+      <guid>https://scotttischler.dev/articles/two-channel-search-google-and-ai.html</guid>
       <category>Strategy</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2133,8 +2133,8 @@
     </item>
     <item>
       <title>Why Vertical AI Agents Will Beat General AI in Your Industry</title>
-      <link>https://scotttischler.com/articles/vertical-ai-agents-industry.html</link>
-      <guid>https://scotttischler.com/articles/vertical-ai-agents-industry.html</guid>
+      <link>https://scotttischler.dev/articles/vertical-ai-agents-industry.html</link>
+      <guid>https://scotttischler.dev/articles/vertical-ai-agents-industry.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2142,8 +2142,8 @@
     </item>
     <item>
       <title>Small Language Models: The Cheaper AI Advantage Most Businesses Are Missing</title>
-      <link>https://scotttischler.com/articles/small-language-models-advantage.html</link>
-      <guid>https://scotttischler.com/articles/small-language-models-advantage.html</guid>
+      <link>https://scotttischler.dev/articles/small-language-models-advantage.html</link>
+      <guid>https://scotttischler.dev/articles/small-language-models-advantage.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2151,8 +2151,8 @@
     </item>
     <item>
       <title>AI Governance for Normal Businesses: What the EU AI Act and Agent Risks Actually Mean for You</title>
-      <link>https://scotttischler.com/articles/ai-governance-for-businesses.html</link>
-      <guid>https://scotttischler.com/articles/ai-governance-for-businesses.html</guid>
+      <link>https://scotttischler.dev/articles/ai-governance-for-businesses.html</link>
+      <guid>https://scotttischler.dev/articles/ai-governance-for-businesses.html</guid>
       <category>Business</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2160,8 +2160,8 @@
     </item>
     <item>
       <title>How to Make Sure AI Agents Recommend and Choose Your Business</title>
-      <link>https://scotttischler.com/articles/get-recommended-by-ai-agents.html</link>
-      <guid>https://scotttischler.com/articles/get-recommended-by-ai-agents.html</guid>
+      <link>https://scotttischler.dev/articles/get-recommended-by-ai-agents.html</link>
+      <guid>https://scotttischler.dev/articles/get-recommended-by-ai-agents.html</guid>
       <category>Playbook</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>
@@ -2169,8 +2169,8 @@
     </item>
     <item>
       <title>The State of AI Search in 2026: The Numbers Every Business Owner Should Know</title>
-      <link>https://scotttischler.com/articles/state-of-ai-search-2026.html</link>
-      <guid>https://scotttischler.com/articles/state-of-ai-search-2026.html</guid>
+      <link>https://scotttischler.dev/articles/state-of-ai-search-2026.html</link>
+      <guid>https://scotttischler.dev/articles/state-of-ai-search-2026.html</guid>
       <category>Research</category>
       <dc:creator>Scott Tischler</dc:creator>
       <pubDate>Mon, 30 Jul 2026 09:00:00 +0000</pubDate>

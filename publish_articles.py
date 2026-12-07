@@ -63,11 +63,11 @@ def publish(articles):
     sm=open(os.path.join(ROOT,"sitemap.xml")).read()
     blocks=""
     for a in articles:
-        blocks+=(f'  <url>\n    <loc>https://scotttischler.com/articles/{a["slug"]}.html</loc>\n'
+        blocks+=(f'  <url>\n    <loc>https://scotttischler.dev/articles/{a["slug"]}.html</loc>\n'
                  f'    <lastmod>{a["date"]}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n')
-        blocks+=(f'  <url>\n    <loc>https://scotttischler.com/articles/pdf/{a["slug"]}.pdf</loc>\n'
+        blocks+=(f'  <url>\n    <loc>https://scotttischler.dev/articles/pdf/{a["slug"]}.pdf</loc>\n'
                  f'    <lastmod>{a["date"]}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>\n')
-    marker='<loc>https://scotttischler.com/articles/</loc>'
+    marker='<loc>https://scotttischler.dev/articles/</loc>'
     idx=sm.find(marker); close=sm.find('</url>', idx)+len('</url>')+1
     sm=sm[:close]+"\n"+blocks+sm[close:]
     open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
@@ -77,8 +77,8 @@ def publish(articles):
     items=""
     for a in articles:
         items+=(f'    <item>\n      <title>{ihtml.escape(a["title"])}</title>\n'
-                f'      <link>https://scotttischler.com/articles/{a["slug"]}.html</link>\n'
-                f'      <guid>https://scotttischler.com/articles/{a["slug"]}.html</guid>\n'
+                f'      <link>https://scotttischler.dev/articles/{a["slug"]}.html</link>\n'
+                f'      <guid>https://scotttischler.dev/articles/{a["slug"]}.html</guid>\n'
                 f'      <category>{ihtml.escape(a["cat"])}</category>\n'
                 f'      <dc:creator>Scott Tischler</dc:creator>\n'
                 f'      <pubDate>{rfc822(a["date"])}</pubDate>\n'
@@ -96,8 +96,8 @@ def publish(articles):
     json.dump(cat, open(os.path.join(ROOT,"_catalog.json"),"w"), indent=0)
     print("catalog:", len(cat["catalog"]), "entries")
     # 7. IndexNow URL list for the caller to ping
-    urls=[f"https://scotttischler.com/articles/{a['slug']}.html" for a in articles]
-    urls.append("https://scotttischler.com/sitemap.xml")
+    urls=[f"https://scotttischler.dev/articles/{a['slug']}.html" for a in articles]
+    urls.append("https://scotttischler.dev/sitemap.xml")
     print("INDEXNOW_URLS="+json.dumps(urls))
     return urls
 

@@ -9,7 +9,7 @@ feed.xml (publish_articles.py owns those). Run after publish_articles.py.
 import html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://scotttischler.com"
+SITE = "https://scotttischler.dev"
 catalog = json.load(open(os.path.join(ROOT, "_catalog.json"), encoding="utf-8"))["catalog"]
 
 

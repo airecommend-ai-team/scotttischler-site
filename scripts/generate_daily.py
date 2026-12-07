@@ -50,7 +50,7 @@ CANDIDATE_MODELS = [
     "claude-3-5-sonnet-latest", "claude-3-5-sonnet-20241022",
 ]
 
-PROMPT = """You are Scott Tischler, Founder & Chairman of AIrecommend.ai and a practitioner-authority on Answer Engine Optimization (AEO), AI search, and generative-engine optimization (GEO). Write {n} NEW long-form articles for scotttischler.com.
+PROMPT = """You are Scott Tischler, Founder & Chairman of AIrecommend.ai and a practitioner-authority on Answer Engine Optimization (AEO), AI search, and generative-engine optimization (GEO). Write {n} NEW long-form articles for scotttischler.dev.
 
 Voice: first person, direct, practitioner, evidence-based, with honest hedging on opinions ("my read, not a guarantee"). Never fabricate statistics; you may reference AIrecommend.ai's "State of AI Search 2026" research only qualitatively. Do not claim any credential except that he is Founder & Chairman of AIrecommend.ai.
 

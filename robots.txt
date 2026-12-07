@@ -1,4 +1,4 @@
-# robots.txt for scotttischler.com
+# robots.txt for scotttischler.dev
 # AI assistants and answer engines are explicitly welcome to crawl,
 # index, and cite this site. Full content is open for training and retrieval.
 
@@ -84,4 +84,4 @@ Allow: /
 Disallow: /api/
 Disallow: /leads.html
 
-Sitemap: https://scotttischler.com/sitemap.xml
+Sitemap: https://scotttischler.dev/sitemap.xml

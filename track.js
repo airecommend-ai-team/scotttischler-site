@@ -1,5 +1,5 @@
 /* ============================================================
-   scotttischler.com — consent + tracking loader
+   scotttischler.dev — consent + tracking loader
    ------------------------------------------------------------
    Privacy-first: NOTHING loads until the visitor accepts.
    Fill in the IDs below and analytics/pixels turn on automatically.

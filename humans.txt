@@ -1,6 +1,6 @@
 /* TEAM */
 Founder & Chairman: Scott Tischler
-Site: https://scotttischler.com
+Site: https://scotttischler.dev
 Contact: scott@airecommend.ai
 
 /* SITE */

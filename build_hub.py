@@ -3,7 +3,7 @@ import os, json, html as ihtml
 ROOT=os.path.dirname(os.path.abspath(__file__))
 data=json.load(open(os.path.join(ROOT,"_catalog.json")))
 CAT=data["catalog"]; LIVE=set(data["live"])
-SITE="https://scotttischler.com"
+SITE="https://scotttischler.dev"
 PORTRAIT=open(os.path.join(ROOT,"portrait_b64.txt")).read().strip()
 MONTHS=["January","February","March","April","May","June","July","August","September","October","November","December"]
 def pd(iso):

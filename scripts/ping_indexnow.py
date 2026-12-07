@@ -5,7 +5,7 @@ which has outbound internet."""
 import os, json, glob, urllib.request, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://scotttischler.com"
+SITE = "https://scotttischler.dev"
 
 # find the IndexNow key file (32 hex chars .txt at repo root)
 keyfiles = [os.path.basename(f) for f in glob.glob(os.path.join(ROOT, "*.txt"))
@@ -20,7 +20,7 @@ newest = [c[0] for c in cat["catalog"][:2]]
 urls = [f"{SITE}/articles/{s}.html" for s in newest] + [f"{SITE}/sitemap.xml"]
 
 payload = json.dumps({
-    "host": "scotttischler.com",
+    "host": "scotttischler.dev",
     "key": key,
     "keyLocation": f"{SITE}/{key}.txt",
     "urlList": urls,

@@ -17,7 +17,7 @@ jobs:
         run: |
           python - <<'EOF'
           import json, os, re, glob, urllib.request
-          SITE = "https://scotttischler.com"
+          SITE = "https://scotttischler.dev"
           keyfiles = [os.path.basename(f) for f in glob.glob("*.txt")
                       if re.fullmatch(r"[0-9a-f]{32}\.txt", os.path.basename(f))]
           if not keyfiles:
@@ -27,7 +27,7 @@ jobs:
           urls = [f"{SITE}/articles/{c[0]}.html" for c in cat]
           urls += [f"{SITE}/sitemap.xml", f"{SITE}/", f"{SITE}/articles/"]
           payload = json.dumps({
-              "host": "scotttischler.com",
+              "host": "scotttischler.dev",
               "key": key,
               "keyLocation": f"{SITE}/{key}.txt",
               "urlList": urls,

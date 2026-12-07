@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os, json, html as ihtml, glob, re
 ROOT=os.path.dirname(os.path.abspath(__file__))
-SITE="https://scotttischler.com"
+SITE="https://scotttischler.dev"
 data=json.load(open(os.path.join(ROOT,"_catalog.json")))
 CAT=data["catalog"]; LIVE=set(data["live"])
 
@@ -28,7 +28,7 @@ AI_BOTS=["GPTBot","OAI-SearchBot","ChatGPT-User","ClaudeBot","Claude-Web","anthr
     "Bytespider","CCBot","cohere-ai","Meta-ExternalAgent","Meta-ExternalFetcher","Diffbot",
     "Timpibot","YouBot","DuckAssistBot"]
 SEARCH_BOTS=["Googlebot","Bingbot","Applebot","DuckDuckBot","Slurp"]
-robots="# robots.txt for scotttischler.com\n# AI assistants and answer engines are explicitly welcome to crawl,\n# index, and cite this site. Full content is open for training and retrieval.\n\n"
+robots="# robots.txt for scotttischler.dev\n# AI assistants and answer engines are explicitly welcome to crawl,\n# index, and cite this site. Full content is open for training and retrieval.\n\n"
 for bot in AI_BOTS+SEARCH_BOTS:
     robots+=f"User-agent: {bot}\nAllow: /\n\n"
 robots+="# Everyone else\nUser-agent: *\nAllow: /\n\n"
@@ -124,6 +124,6 @@ open(os.path.join(ROOT,"feed.xml"),"w").write(feed)
 
 # ---------------- humans.txt ----------------
 open(os.path.join(ROOT,"humans.txt"),"w").write(
-"/* TEAM */\nFounder & Chairman: Scott Tischler\nSite: https://scotttischler.com\nContact: scott@airecommend.ai\n\n/* SITE */\nStandards: HTML5, Schema.org JSON-LD, llms.txt\nComponents: Answer Engine Optimization by design\n")
+"/* TEAM */\nFounder & Chairman: Scott Tischler\nSite: https://scotttischler.dev\nContact: scott@airecommend.ai\n\n/* SITE */\nStandards: HTML5, Schema.org JSON-LD, llms.txt\nComponents: Answer Engine Optimization by design\n")
 
 print("discovery files written: robots.txt, sitemap.xml, llms.txt, llms-full.txt, feed.xml, humans.txt")

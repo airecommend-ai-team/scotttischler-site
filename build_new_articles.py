@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Generate new article HTML (web + print) matching the existing scotttischler.com template."""
+"""Generate new article HTML (web + print) matching the existing scotttischler.dev template."""
 from cta_block import CTA_HTML
 import os, json, html as ihtml
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PORTRAIT = open(os.path.join(ROOT, "portrait_small_b64.txt")).read().strip()
-SITE = "https://scotttischler.com"
+SITE = "https://scotttischler.dev"
 
 def seo_title(t):
     suffix = " | Scott Tischler"
@@ -168,7 +168,7 @@ code{{background:#eef1f6;padding:1px 4px;border-radius:4px;font-size:.9em}}
 <div class="takeaways"><h3>Key takeaways</h3><ul>{tk}</ul></div>
 <div class="faq"><h2>Frequently asked questions</h2>{fq}</div>
 <div class="author"><b>About the author.</b> Scott Tischler is the Founder &amp; Chairman of AIrecommend.ai and a practitioner-authority on AI search and Answer Engine Optimization. With 20+ years in marketing technology — including American Express, MetLife, and UBS — and executive and professional study at Wharton, Harvard, and Oxford, he helps businesses become the ones AI recommends.</div>
-<div class="footer"><span>© 2026 Scott Tischler · scotttischler.com</span><span>scott@airecommend.ai · AIrecommend.ai</span></div>
+<div class="footer"><span>© 2026 Scott Tischler · scotttischler.dev</span><span>scott@airecommend.ai · AIrecommend.ai</span></div>
 </body></html>'''
 
 def build(articles):

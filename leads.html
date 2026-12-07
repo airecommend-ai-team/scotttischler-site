@@ -14,6 +14,8 @@ async function go(){var k=document.getElementById('k').value||localStorage.getIt
  d.views.forEach(function(v){h+='<tr><td>'+esc(v.page)+'</td><td>'+v.views+'</td></tr>'});
  h+='</table><h2>Call-to-action clicks, last 30 days</h2><table><tr><th>Page</th><th>Clicks</th></tr>';
  d.clicks.forEach(function(v){h+='<tr><td>'+esc(v.page)+'</td><td>'+v.clicks+'</td></tr>'});
+h+='</table><h2>AI crawlers, last 30 days</h2><table><tr><th>Bot</th><th>Visits</th><th>Last seen</th></tr>';
+(d.bots||[]).forEach(function(v){h+='<tr><td>'+esc(v.bot)+'</td><td>'+v.visits+'</td><td>'+esc(v.last_seen)+'</td></tr>'});
  document.getElementById('out').innerHTML=h+'</table>'}
 if(localStorage.getItem('lk'))go();
 </script></body></html>

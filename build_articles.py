@@ -10,7 +10,7 @@ PDFDIR = os.path.join(OUT, "pdf")
 os.makedirs(PDFDIR, exist_ok=True)
 
 PORTRAIT = open(os.path.join(ROOT, "portrait_small_b64.txt")).read().strip()
-SITE = "https://scotttischler.com"
+SITE = "https://scotttischler.dev"
 
 MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 def pretty_date(iso):
@@ -331,7 +331,7 @@ def print_article(slug, meta):
 <div class="takeaways"><h3>Key takeaways</h3><ul>{tk_html}</ul></div>
 <div class="faq"><h2>Frequently asked questions</h2>{faqs_html}</div>
 <div class="author"><b>About the author.</b> Scott Tischler is the Founder &amp; Chairman of AIrecommend.ai and a practitioner-authority on AI search and Answer Engine Optimization. With 20+ years in marketing technology — including American Express, MetLife, and UBS — and executive study at Wharton, Harvard, Yale, and Oxford, he helps businesses become the ones AI recommends.</div>
-<div class="footer"><span>© {meta['date'][:4]} Scott Tischler · scotttischler.com</span><span>scott@airecommend.ai · AIrecommend.ai</span></div>
+<div class="footer"><span>© {meta['date'][:4]} Scott Tischler · scotttischler.dev</span><span>scott@airecommend.ai · AIrecommend.ai</span></div>
 </body></html>"""
 
 # ------------------------- BUILD -------------------------
