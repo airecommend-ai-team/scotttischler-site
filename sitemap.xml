@@ -14,6 +14,31 @@
   </url>
 
   <url>
+    <loc>https://scotttischler.dev/articles/ai-recommends-marketplaces-not-you.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/ai-recommends-marketplaces-not-you.pdf</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/attributing-aeo-changes-what-worked.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/attributing-aeo-changes-what-worked.pdf</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
     <loc>https://scotttischler.dev/articles/ai-chatbot-scheduling-bot-small-business.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>

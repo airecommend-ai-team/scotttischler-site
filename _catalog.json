@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-recommends-marketplaces-not-you",
+"Why AI Points People to Marketplaces Instead of You",
+"AI & Search",
+"2026-12-08"
+],
+[
+"attributing-aeo-changes-what-worked",
+"Did That Change Actually Work? Attributing Shifts in Your AI Visibility",
+"Measurement",
+"2026-12-08"
+],
+[
 "ai-chatbot-scheduling-bot-small-business",
 "The AI Chatbot and Scheduling Bot: What a Small Business Actually Gets",
 "Programs",
@@ -1448,6 +1460,8 @@
 ]
 ],
 "live": [
+"ai-recommends-marketplaces-not-you",
+"attributing-aeo-changes-what-worked",
 "ai-chatbot-scheduling-bot-small-business",
 "ai-voice-agent-receptionist-small-business",
 "two-articles-a-day-aeo-content-engine",
