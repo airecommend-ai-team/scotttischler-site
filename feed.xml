@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>Hidden in Plain Sight: What Accordions, Tabs, and “Read More” Do to Your AI Citations</title>
+      <link>https://scotttischler.dev/articles/accordions-tabs-read-more-ai-citations.html</link>
+      <guid>https://scotttischler.dev/articles/accordions-tabs-read-more-ai-citations.html</guid>
+      <category>Technical</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Whether AI can read your collapsed content depends on where the text lives, not whether a human can see it. The two-minute test, the burial penalty, and what to fix.</description>
+    </item>
+    <item>
+      <title>The Words Other Sites Use to Link to You — and What They Tell AI</title>
+      <link>https://scotttischler.dev/articles/anchor-text-how-ai-reads-it.html</link>
+      <guid>https://scotttischler.dev/articles/anchor-text-how-ai-reads-it.html</guid>
+      <category>Entity Authority</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Inbound anchor text is corroborated, outside description — raw material AI uses to decide what you’re known for. The two common problems, and how to shape the words honestly.</description>
+    </item>
+    <item>
       <title>Why AI Points People to Marketplaces Instead of You</title>
       <link>https://scotttischler.dev/articles/ai-recommends-marketplaces-not-you.html</link>
       <guid>https://scotttischler.dev/articles/ai-recommends-marketplaces-not-you.html</guid>

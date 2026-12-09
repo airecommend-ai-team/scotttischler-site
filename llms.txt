@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [Hidden in Plain Sight: What Accordions, Tabs, and “Read More” Do to Your AI Citations](https://scotttischler.dev/articles/accordions-tabs-read-more-ai-citations.html): Collapsed content can still be cited by AI — or quietly skipped. How accordions, tabs and “read more” affect AI citations, and how to stop losing them.
+- [The Words Other Sites Use to Link to You — and What They Tell AI](https://scotttischler.dev/articles/anchor-text-how-ai-reads-it.html): The words other sites use to link to you teach AI what you’re known for. How inbound anchor text shapes your AI description — and how to influence it honestly.
 - [Why AI Points People to Marketplaces Instead of You](https://scotttischler.dev/articles/ai-recommends-marketplaces-not-you.html): Ask AI where to find a service and it often names a platform, not a business. Why marketplaces win the broad query, and how to get named directly.
 - [Did That Change Actually Work? Attributing Shifts in Your AI Visibility](https://scotttischler.dev/articles/attributing-aeo-changes-what-worked.html): You changed five things and your AI visibility moved — which one did it? A disciplined way to attribute AEO changes against noise and confounders.
 - [The AI Chatbot and Scheduling Bot: What a Small Business Actually Gets](https://scotttischler.dev/articles/ai-chatbot-scheduling-bot-small-business.html): A plain-English look at the AIrecommend.ai chatbot program: what it answers, how it books appointments, and when it can also take payment.

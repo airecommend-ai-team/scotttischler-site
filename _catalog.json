@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"accordions-tabs-read-more-ai-citations",
+"Hidden in Plain Sight: What Accordions, Tabs, and \u201cRead More\u201d Do to Your AI Citations",
+"Technical",
+"2026-12-09"
+],
+[
+"anchor-text-how-ai-reads-it",
+"The Words Other Sites Use to Link to You \u2014 and What They Tell AI",
+"Entity Authority",
+"2026-12-09"
+],
+[
 "ai-recommends-marketplaces-not-you",
 "Why AI Points People to Marketplaces Instead of You",
 "AI & Search",
@@ -1460,6 +1472,8 @@
 ]
 ],
 "live": [
+"accordions-tabs-read-more-ai-citations",
+"anchor-text-how-ai-reads-it",
 "ai-recommends-marketplaces-not-you",
 "attributing-aeo-changes-what-worked",
 "ai-chatbot-scheduling-bot-small-business",
