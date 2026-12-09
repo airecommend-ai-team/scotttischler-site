@@ -1,0 +1,32 @@
+{
+ "slug": "shadow-ai-employees-pasting-company-data",
+ "cat": "AI Security",
+ "title": "Shadow AI: Your Team Is Already Pasting Company Data Into AI Tools",
+ "desc": "Most small businesses use AI, and many have no policy. How shadow AI leaks data, and a one-page rule that fixes most of it.",
+ "read": "3 min read",
+ "card": "Your staff are probably using AI tools you never approved. Here is how shadow AI leaks data and the one-page policy that contains it.",
+ "body": "<p><strong>Shadow AI is any AI tool your people use for work without your knowledge or approval.</strong> It is the most common way small businesses leak data to AI, and no hacker is involved.</p>\n<p>ESET's SMB Cyber Readiness Index 2026 found that 73% of SMBs are integrating AI into their business, while 40% of all businesses lack a proper AI policy. That gap is where shadow AI lives: the tool is in use, the rules are not written down.</p><h2>What leaks</h2><ul><li>Customer names, emails and phone numbers pasted in to draft messages</li><li>Contracts and pricing pasted in to summarize</li><li>Financial statements, payroll or tax documents</li><li>Anything covered by a confidentiality agreement or a regulation such as HIPAA</li><li>Passwords and API keys pasted into coding assistants</li></ul><h2>Why a ban rarely works</h2><p>People use AI because it saves time. A blanket ban pushes the habit onto personal phones and accounts, where you see even less. A short, clear rule plus an approved tool works better.</p><h2>The one-page AI use rule</h2><ol><li><strong>Approved tools:</strong> name the AI tools staff may use for work, on business accounts.</li><li><strong>Never paste:</strong> customer personal data, financial records, credentials, confidential contracts and regulated information into any unapproved tool.</li><li><strong>Check settings:</strong> know whether the tool trains on your inputs and how long it retains them.</li><li><strong>Review outputs:</strong> a person checks anything customer-facing before it goes out.</li><li><strong>Report mistakes quickly:</strong> no blame for reporting an accidental paste.</li></ol><p>Add a short training session and an annual review, and you have closed most of the exposure. If you want a ready-to-edit version of this policy for your business, <a href=\"/#contact\">ask me for it</a>.</p><p><em>I'm a marketing-technology practitioner, not a lawyer or a forensic investigator. For legal notification duties after a real incident, bring in your own counsel.</em></p><h2>Sources</h2><ul><li><a href=\"https://www.welivesecurity.com/en/business-security/cyberthreats-moving-faster-smbs-readiness-must-accelerate/\" rel=\"noopener\" target=\"_blank\">ESET / WeLiveSecurity: SMB Cyber Readiness Index 2026</a></li></ul>",
+ "takeaways": [
+  "Shadow AI is unapproved AI use at work, and it is the most common leak route for small businesses.",
+  "ESET's 2026 index says 73% of SMBs are integrating AI while 40% of businesses lack a proper AI policy.",
+  "Bans tend to push use out of sight; a clear rule plus an approved tool works better.",
+  "Define approved tools, what must never be pasted, and who reviews outputs.",
+  "Make reporting accidental pastes blame-free so you hear about them.",
+  "Review the policy at least annually."
+ ],
+ "faq": [
+  [
+   "What counts as shadow AI?",
+   "Any AI tool used for work without approval, such as a free chatbot account a staff member uses to summarize contracts or draft customer emails."
+  ],
+  [
+   "Should I ban AI at work?",
+   "A blanket ban usually moves the behavior out of sight. Most businesses do better with approved tools and a short rule on what data must never be pasted."
+  ],
+  [
+   "What data should never go into public AI tools?",
+   "Customer personal data, financial and payroll records, credentials, confidential contracts, and any regulated information such as health data."
+  ]
+ ],
+ "cta": "security"
+}

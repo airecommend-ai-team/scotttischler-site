@@ -1,0 +1,32 @@
+{
+ "slug": "small-business-ai-incident-response-plan",
+ "cat": "AI Security",
+ "title": "Your First 24 Hours After an AI-Related Breach: A Small Business Response Plan",
+ "desc": "Only about a third of small businesses have an incident response plan. A plain-English first-24-hours checklist for a breach involving AI.",
+ "read": "4 min read",
+ "card": "A formal plan beats panic. Here is the first-24-hours checklist for a small business breach involving AI.",
+ "body": "<p><strong>Most of the damage from a breach is decided in the first day.</strong> According to a December 2025 Guardz report cited by the U.S. Chamber of Commerce, only 34% of SMBs have a formal incident response plan. If you don't have one, this is a starting point.</p>\n<p>Wharton's Accountable AI Lab recommends going beyond traditional breach questions in AI incidents: ask whether any model behavior was altered and whether outputs need re-validation after the incident. That is worth adding to your list.</p><h2>Hour 0 to 2: contain</h2><ol><li>Write down the time, who noticed and what they saw.</li><li>Disconnect affected devices from the network. Don't wipe them: evidence matters.</li><li>Disable or rotate credentials and API keys for affected accounts, including AI tools.</li><li>Pause any AI chatbot, voice agent or automation that touched the affected data.</li></ol><h2>Hour 2 to 8: assess</h2><ol><li>Identify what data was involved: customer, employee, financial, health or payment.</li><li>Identify which vendors, including AI vendors, held or processed it.</li><li>Check whether any AI behavior or outputs were changed or poisoned.</li><li>Contact your cyber insurer if you have a policy. Many require prompt notice and may provide a response team.</li></ol><h2>Hour 8 to 24: notify and recover</h2><ol><li>Bring in your attorney to determine notification duties to customers and regulators, which vary by state and industry.</li><li>Contact your bank if payments or credentials were involved.</li><li>Report cybercrime to the FBI's IC3 at ic3.gov.</li><li>Restore from clean backups, and test that the backups actually work.</li><li>Prepare a short, factual statement for customers. Say what happened, what data was involved and what to do.</li></ol><h2>Do before it happens</h2><p>Keep an offline backup, a printed contact list (attorney, insurer, IT, bank, key vendors), and a named incident lead. Run a one-hour tabletop drill once a year. If you'd like help building the one-page version of this plan for your business, <a href=\"/#contact\">contact me</a>.</p><p><em>I'm a marketing-technology practitioner, not a lawyer or a forensic investigator. For legal notification duties after a real incident, bring in your own counsel.</em></p><h2>Sources</h2><ul><li><a href=\"https://www.uschamber.com/co/run/technology/ai-cybersecurity-small-business\" rel=\"noopener\" target=\"_blank\">U.S. Chamber of Commerce: AI and cybersecurity for small business</a></li><li><a href=\"https://ai-analytics.wharton.upenn.edu/wharton-accountable-ai-lab/two-early-2026-ai-exposures-lessons-for-the-future-of-ai-and-data-governance/\" rel=\"noopener\" target=\"_blank\">Wharton Accountable AI Lab: Two early 2026 AI exposures</a></li></ul>",
+ "takeaways": [
+  "A December 2025 Guardz report, cited by the U.S. Chamber, says only 34% of SMBs have a formal incident response plan.",
+  "First two hours: record facts, contain, rotate credentials and pause affected AI tools.",
+  "Next hours: identify data and vendors involved, and call your insurer.",
+  "Involve an attorney early for notification duties.",
+  "In AI incidents also ask whether model behavior or outputs were altered.",
+  "Keep offline backups, a contact list and a named incident lead."
+ ],
+ "faq": [
+  [
+   "What is the first thing to do after discovering a breach?",
+   "Record what happened, contain it by disconnecting affected systems without wiping them, and rotate credentials. Then notify your insurer and attorney."
+  ],
+  [
+   "Do I have to notify customers?",
+   "It depends on your state, industry and the data involved. Ask your attorney promptly because deadlines can be short."
+  ],
+  [
+   "Why check AI behavior after a breach?",
+   "If an AI system was accessed or poisoned, its outputs may be altered, so Wharton's Accountable AI Lab suggests asking whether model behavior changed and re-validating outputs."
+  ]
+ ],
+ "cta": "security"
+}

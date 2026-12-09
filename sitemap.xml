@@ -14,6 +14,79 @@
   </url>
 
   <url>
+    <loc>https://scotttischler.dev/articles/ai-data-breach-what-it-means-small-business.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/ai-data-breach-what-it-means-small-business.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/prompt-injection-ai-chatbot-voice-agent-risk.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/prompt-injection-ai-chatbot-voice-agent-risk.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/shadow-ai-employees-pasting-company-data.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/shadow-ai-employees-pasting-company-data.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/ai-phishing-deepfake-business-email-compromise.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/ai-phishing-deepfake-business-email-compromise.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/your-ai-vendor-gets-breached-third-party-risk.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/your-ai-vendor-gets-breached-third-party-risk.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/small-business-ai-incident-response-plan.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/small-business-ai-incident-response-plan.pdf</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
     <loc>https://scotttischler.dev/articles/accordions-tabs-read-more-ai-citations.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>

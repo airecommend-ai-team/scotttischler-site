@@ -1,0 +1,32 @@
+{
+ "slug": "prompt-injection-ai-chatbot-voice-agent-risk",
+ "cat": "AI Security",
+ "title": "Prompt Injection: The Attack Your AI Chatbot or Voice Agent Can't See Coming",
+ "desc": "Prompt injection tops OWASP's 2026 list of agent risks. What it is, why it matters for chatbots and voice receptionists, and how to limit the damage.",
+ "read": "4 min read",
+ "card": "Prompt injection is the top-ranked risk for AI agents. Here is what it means for the chatbot or receptionist on your website.",
+ "body": "<p><strong>Prompt injection is when hidden or hostile text in content an AI reads gets treated as an instruction.</strong> One security paper put it as the cross-site scripting of the AI era: malicious text hides inside trusted content, and when the AI processes it, the text becomes unintended instructions.</p>\n<p>Academic work on agent security says prompt injection has been ranked as the top risk in OWASP's 2026 list for agent applications. Researchers at Google DeepMind wrote this fall that human red-teaming may be nearing saturation on some models, yet argued that adaptive attacks still work and that defense effort must continue. In plain terms: it is better than it was, and it is not solved.</p><h2>Why it matters if you only run a simple chatbot</h2><p>A chatbot that only answers questions from your FAQ carries limited risk. The risk grows with what the AI can <em>do</em>: read email, look up customers, book appointments, send messages, issue refunds. An attacker does not need to break into your systems. They need the AI to read one poisoned page, email or message and obey it.</p><h2>Direct and indirect injection</h2><ul><li><strong>Direct:</strong> a user types instructions meant to override the bot's rules.</li><li><strong>Indirect:</strong> the instructions are planted in a web page, document, review or email the AI later reads. The user never sees them.</li></ul><h2>Limiting the damage</h2><ol><li><strong>Least privilege.</strong> Give the AI read-only access wherever you can. Separate what it can see from what it can change.</li><li><strong>Human approval for consequential actions</strong> such as refunds, data exports and outbound messages.</li><li><strong>Keep secrets out of the prompt.</strong> Assume anything the AI can read, a determined user can coax out.</li><li><strong>Log what the AI did</strong> so you can see odd behavior after the fact.</li><li><strong>Test it.</strong> Try to talk your own bot into revealing its instructions or ignoring its rules before a stranger does.</li><li><strong>Treat vendor claims with care.</strong> Ask any chatbot or voice-agent vendor how they handle injection and what the AI is not allowed to do.</li></ol><p>The principle is old and boring: do not give any component more power than its job needs. If you're deploying a chatbot, voice receptionist or booking bot and want it reviewed for this, <a href=\"/#contact\">reach out</a>.</p><p><em>I'm a marketing-technology practitioner, not a lawyer or a forensic investigator. For legal notification duties after a real incident, bring in your own counsel.</em></p><h2>Sources</h2><ul><li><a href=\"https://arxiv.org/abs/2508.21669\" rel=\"noopener\" target=\"_blank\">arXiv: Cybersecurity AI: Hacking the AI Hackers via Prompt Injection</a></li><li><a href=\"https://arxiv.org/pdf/2610.04269\" rel=\"noopener\" target=\"_blank\">arXiv: Self-Reflection Fine-Tuning against prompt injection (OWASP 2026 ranking noted)</a></li><li><a href=\"https://arxiv.org/pdf/2611.11861\" rel=\"noopener\" target=\"_blank\">arXiv: Scaling Adaptive Prompt Injection Attacks with Agent Swarms (Google DeepMind)</a></li></ul>",
+ "takeaways": [
+  "Prompt injection treats hostile text inside content an AI reads as a command.",
+  "Academic work cites OWASP 2026 as ranking it the top risk for agent applications.",
+  "Risk scales with what the AI can do, not just what it can say.",
+  "Indirect injection hides instructions in pages, emails or reviews the AI later reads.",
+  "Use least privilege, human approval for consequential actions, and logging.",
+  "Test your own bot before a stranger does."
+ ],
+ "faq": [
+  [
+   "What is prompt injection in simple terms?",
+   "It is when text the AI reads, such as a web page or email, contains instructions that the AI mistakenly follows as if they came from you."
+  ],
+  [
+   "Is my website chatbot at risk?",
+   "It depends on what it can access and do. A bot that only answers FAQs carries limited risk. One that can read customer data, send messages or take payments needs tighter limits and human approval for risky actions."
+  ],
+  [
+   "Can prompt injection be fully prevented?",
+   "Not today. Defenses reduce the risk, but researchers say adaptive attacks still work, so limit what the AI can do and monitor it."
+  ]
+ ],
+ "cta": "security"
+}

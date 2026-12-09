@@ -1,0 +1,32 @@
+{
+ "slug": "ai-phishing-deepfake-business-email-compromise",
+ "cat": "AI Security",
+ "title": "AI Phishing, Deepfakes and Fake Invoices: How to Protect Your Business Money",
+ "desc": "AI makes scam emails and cloned voices convincing. Practical controls for payments, passwords and staff that stop most business email compromise.",
+ "read": "4 min read",
+ "card": "Scam emails no longer have typos, and voices can be cloned. These simple payment controls stop most AI-powered fraud.",
+ "body": "<p><strong>AI has removed the tells that used to give scams away.</strong> Spelling mistakes and odd phrasing are disappearing, and attackers can personalize messages using public information about you and your vendors.</p>\n<p>CPA Practice Advisor reported that 82.6% of phishing emails analyzed between September 2024 and February 2025 showed signs of AI use. ESET's reporting also notes AI-powered reconnaissance can feed large-scale, highly personalized phishing in local languages. The World Economic Forum has described Business Email Compromise, where attackers impersonate a trusted person or organization, as a core fraud type for small businesses.</p><h2>What it looks like</h2><ul><li>An invoice from a real vendor with a changed bank account</li><li>A message that appears to come from you, telling the bookkeeper to pay urgently</li><li>A phone call in a familiar voice asking for a transfer or gift cards</li><li>A login page that looks exactly like your email or bank</li></ul><h2>Controls that work</h2><ol><li><strong>Call-back rule:</strong> any change to payment details is verified by phoning a number you already had on file, never the one in the message.</li><li><strong>Two-person approval</strong> for transfers above a set amount.</li><li><strong>A family-style code word</strong> for urgent money requests by phone or video.</li><li><strong>Multi-factor authentication</strong> on email and banking, with an authenticator app or hardware key where possible.</li><li><strong>Email authentication</strong> (SPF, DKIM, DMARC) on your domain so criminals cannot easily spoof it.</li><li><strong>Short, regular staff drills</strong> using realistic examples, not annual slide decks.</li><li><strong>A no-blame reporting habit.</strong> The first few minutes after a mistake decide the loss.</li></ol><p>If money has already moved, call your bank immediately and ask for a recall, then report it to the FBI's IC3 at ic3.gov. Speed matters. For a practical review of your payment and email controls, <a href=\"/#contact\">get in touch</a>.</p><p><em>I'm a marketing-technology practitioner, not a lawyer or a forensic investigator. For legal notification duties after a real incident, bring in your own counsel.</em></p><h2>Sources</h2><ul><li><a href=\"https://www.cpapracticeadvisor.com/2025/12/03/5-ways-hackers-use-ai-to-break-into-small-businesses-and-how-to-stop-them/\" rel=\"noopener\" target=\"_blank\">CPA Practice Advisor: 5 ways hackers use AI to break into small businesses</a></li><li><a href=\"https://www.weforum.org/stories/cybersecurity/generative-ai-small-medium-sized-business/\" rel=\"noopener\" target=\"_blank\">World Economic Forum: Generative AI for SMBs</a></li><li><a href=\"https://www.welivesecurity.com/en/business-security/cyberthreats-moving-faster-smbs-readiness-must-accelerate/\" rel=\"noopener\" target=\"_blank\">ESET / WeLiveSecurity: SMB readiness</a></li></ul>",
+ "takeaways": [
+  "AI is removing the typos and awkward phrasing that used to expose scam emails.",
+  "CPA Practice Advisor reported 82.6% of analyzed phishing emails between Sept 2024 and Feb 2025 showed signs of AI use.",
+  "A call-back rule for payment changes stops most invoice fraud.",
+  "Use two-person approval above a threshold and a code word for urgent requests.",
+  "Turn on multi-factor authentication and email authentication on your domain.",
+  "If money moves, call the bank at once and report to ic3.gov."
+ ],
+ "faq": [
+  [
+   "How do I tell if an email was written by AI?",
+   "Often you cannot, so do not rely on style. Rely on process: verify payment changes and urgent requests through a separate, known channel."
+  ],
+  [
+   "Can attackers really clone someone's voice?",
+   "Yes, the technology exists and is cited as a risk for small businesses. Use a code word and call-backs rather than trusting a familiar voice."
+  ],
+  [
+   "What should I do if I paid a fraudulent invoice?",
+   "Contact your bank immediately to request a recall, then report it at ic3.gov and notify your insurer and counsel."
+  ]
+ ],
+ "cta": "security"
+}

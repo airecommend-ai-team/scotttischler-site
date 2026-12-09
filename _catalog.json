@@ -1,6 +1,42 @@
 {
 "catalog": [
 [
+"ai-data-breach-what-it-means-small-business",
+"What an \"AI Data Breach\" Actually Means \u2014 and Why Small Businesses Are in the Crosshairs",
+"AI Security",
+"2026-12-09"
+],
+[
+"prompt-injection-ai-chatbot-voice-agent-risk",
+"Prompt Injection: The Attack Your AI Chatbot or Voice Agent Can't See Coming",
+"AI Security",
+"2026-12-09"
+],
+[
+"shadow-ai-employees-pasting-company-data",
+"Shadow AI: Your Team Is Already Pasting Company Data Into AI Tools",
+"AI Security",
+"2026-12-09"
+],
+[
+"ai-phishing-deepfake-business-email-compromise",
+"AI Phishing, Deepfakes and Fake Invoices: How to Protect Your Business Money",
+"AI Security",
+"2026-12-09"
+],
+[
+"your-ai-vendor-gets-breached-third-party-risk",
+"When Your AI Vendor Gets Breached: Questions to Ask Before It Happens",
+"AI Security",
+"2026-12-09"
+],
+[
+"small-business-ai-incident-response-plan",
+"Your First 24 Hours After an AI-Related Breach: A Small Business Response Plan",
+"AI Security",
+"2026-12-09"
+],
+[
 "accordions-tabs-read-more-ai-citations",
 "Hidden in Plain Sight: What Accordions, Tabs, and \u201cRead More\u201d Do to Your AI Citations",
 "Technical",
@@ -1472,6 +1508,12 @@
 ]
 ],
 "live": [
+"ai-data-breach-what-it-means-small-business",
+"prompt-injection-ai-chatbot-voice-agent-risk",
+"shadow-ai-employees-pasting-company-data",
+"ai-phishing-deepfake-business-email-compromise",
+"your-ai-vendor-gets-breached-third-party-risk",
+"small-business-ai-incident-response-plan",
 "accordions-tabs-read-more-ai-citations",
 "anchor-text-how-ai-reads-it",
 "ai-recommends-marketplaces-not-you",

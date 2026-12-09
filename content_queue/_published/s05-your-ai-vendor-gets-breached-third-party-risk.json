@@ -1,0 +1,32 @@
+{
+ "slug": "your-ai-vendor-gets-breached-third-party-risk",
+ "cat": "AI Security",
+ "title": "When Your AI Vendor Gets Breached: Questions to Ask Before It Happens",
+ "desc": "Interac's AI-assisted breach and other 2026 incidents show vendor risk is your risk. Ten questions to ask any AI vendor before you share customer data.",
+ "read": "4 min read",
+ "card": "Your AI chatbot or receptionist vendor holds your customers' data. Ask these ten questions before they have a breach.",
+ "body": "<p><strong>If you give an AI vendor your customer data, their breach becomes your breach notification.</strong> Regulators and customers will ask what <em>you</em> did to check them.</p>\n<p>On December 5, Interac disclosed that an unauthorized party using AI-assisted methods accessed its administrative reporting tools. The company said it detected the incident on November 23, and press coverage reports names, emails and some card numbers were exposed, while debit and e-Transfer services were not affected. Earlier this year, UpGuard's 2026 breach roundup covered tampered software updates and exposed AI chat data from a consumer app. The lesson is the same each time: the weak point is often a supplier, not the company you thought you were protecting.</p><h2>Ten questions for any AI vendor</h2><ol><li>Where is my data stored, and in which countries?</li><li>Who are your sub-processors, including model providers?</li><li>Is my data used to train models? Can I opt out in writing?</li><li>How long do you keep prompts, transcripts and recordings, and can I delete them?</li><li>Do you encrypt data in transit and at rest?</li><li>Do you support single sign-on and multi-factor authentication for my users?</li><li>Do you have an independent security report such as SOC 2 or ISO 27001?</li><li>How do you defend against prompt injection and limit what the AI can access?</li><li>How fast will you notify me of a breach, and who is my contact?</li><li>What happens to my data if you shut down or I cancel?</li></ol><h2>Keep your own map</h2><p>Maintain a simple list: each AI tool, what data it touches, who owns the relationship and the date you last reviewed it. When a supplier reports a breach, you will want to answer three questions quickly: what data did they hold, who else processed it, and who must we tell?</p><h2>Share less by default</h2><p>The safest data is data the vendor never had. Send the minimum a tool needs to do the job, and avoid putting full card numbers, government IDs or health details into any AI workflow unless you must. If you want a vendor-risk checklist adapted to your industry, <a href=\"/#contact\">ask me</a>.</p><p><em>I'm a marketing-technology practitioner, not a lawyer or a forensic investigator. For legal notification duties after a real incident, bring in your own counsel.</em></p><h2>Sources</h2><ul><li><a href=\"https://letsdatascience.com/news/interac-discloses-ai-assisted-breach-of-back-office-reportin-a56aab77\" rel=\"noopener\" target=\"_blank\">Let's Data Science: Interac discloses AI-assisted breach</a></li><li><a href=\"https://www.upguard.com/blog/10-data-breaches-2026\" rel=\"noopener\" target=\"_blank\">UpGuard: 10 data breaches of 2026</a></li><li><a href=\"https://www.veeam.com/blog/ai-data-breaches.html\" rel=\"noopener\" target=\"_blank\">Veeam: AI data breaches in 2026</a></li></ul>",
+ "takeaways": [
+  "Your AI vendor's breach becomes your notification and reputation problem.",
+  "Interac disclosed on Dec 5 an AI-assisted breach of its back-office reporting tools, detected Nov 23.",
+  "Ask where data lives, who sub-processes it, and whether it trains models.",
+  "Ask about retention, deletion, encryption, SSO and independent audits.",
+  "Ask how fast and through whom they will notify you.",
+  "Keep a living list of AI tools, the data each touches and the owner."
+ ],
+ "faq": [
+  [
+   "Am I responsible if my AI vendor is breached?",
+   "Often you still have notification duties and reputational exposure to your customers. Check your contracts and consult counsel for legal obligations."
+  ],
+  [
+   "What is the single most useful question to ask a vendor?",
+   "How quickly and through whom they will notify you of a breach, followed closely by whether your data trains their models."
+  ],
+  [
+   "How can I reduce vendor risk?",
+   "Share the minimum data needed, require MFA, review vendor security reports, and keep an inventory of what each tool holds."
+  ]
+ ],
+ "cta": "security"
+}

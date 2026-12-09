@@ -8,6 +8,60 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>What an &quot;AI Data Breach&quot; Actually Means — and Why Small Businesses Are in the Crosshairs</title>
+      <link>https://scotttischler.dev/articles/ai-data-breach-what-it-means-small-business.html</link>
+      <guid>https://scotttischler.dev/articles/ai-data-breach-what-it-means-small-business.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AI is now the attacker&#x27;s tool, the system that fails, or the channel data leaks through. What the 2026 breach research says and what small businesses should do.</description>
+    </item>
+    <item>
+      <title>Prompt Injection: The Attack Your AI Chatbot or Voice Agent Can&#x27;t See Coming</title>
+      <link>https://scotttischler.dev/articles/prompt-injection-ai-chatbot-voice-agent-risk.html</link>
+      <guid>https://scotttischler.dev/articles/prompt-injection-ai-chatbot-voice-agent-risk.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Prompt injection tops OWASP&#x27;s 2026 list of agent risks. What it is, why it matters for chatbots and voice receptionists, and how to limit the damage.</description>
+    </item>
+    <item>
+      <title>Shadow AI: Your Team Is Already Pasting Company Data Into AI Tools</title>
+      <link>https://scotttischler.dev/articles/shadow-ai-employees-pasting-company-data.html</link>
+      <guid>https://scotttischler.dev/articles/shadow-ai-employees-pasting-company-data.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Most small businesses use AI, and many have no policy. How shadow AI leaks data, and a one-page rule that fixes most of it.</description>
+    </item>
+    <item>
+      <title>AI Phishing, Deepfakes and Fake Invoices: How to Protect Your Business Money</title>
+      <link>https://scotttischler.dev/articles/ai-phishing-deepfake-business-email-compromise.html</link>
+      <guid>https://scotttischler.dev/articles/ai-phishing-deepfake-business-email-compromise.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AI makes scam emails and cloned voices convincing. Practical controls for payments, passwords and staff that stop most business email compromise.</description>
+    </item>
+    <item>
+      <title>When Your AI Vendor Gets Breached: Questions to Ask Before It Happens</title>
+      <link>https://scotttischler.dev/articles/your-ai-vendor-gets-breached-third-party-risk.html</link>
+      <guid>https://scotttischler.dev/articles/your-ai-vendor-gets-breached-third-party-risk.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Interac&#x27;s AI-assisted breach and other 2026 incidents show vendor risk is your risk. Ten questions to ask any AI vendor before you share customer data.</description>
+    </item>
+    <item>
+      <title>Your First 24 Hours After an AI-Related Breach: A Small Business Response Plan</title>
+      <link>https://scotttischler.dev/articles/small-business-ai-incident-response-plan.html</link>
+      <guid>https://scotttischler.dev/articles/small-business-ai-incident-response-plan.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Only about a third of small businesses have an incident response plan. A plain-English first-24-hours checklist for a breach involving AI.</description>
+    </item>
+    <item>
       <title>Hidden in Plain Sight: What Accordions, Tabs, and “Read More” Do to Your AI Citations</title>
       <link>https://scotttischler.dev/articles/accordions-tabs-read-more-ai-citations.html</link>
       <guid>https://scotttischler.dev/articles/accordions-tabs-read-more-ai-citations.html</guid>
