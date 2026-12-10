@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-browsers-atlas-comet-visibility",
+"The AI Browser Changes Who Gets Recommended: What ChatGPT Atlas and Perplexity Comet Mean for Your Business",
+"AI & Search",
+"2026-12-10"
+],
+[
+"iframe-embedded-widgets-ai-visibility",
+"The Content AI Can't Reach: Why Embedded Widgets and iFrames Quietly Cost You Citations",
+"Technical",
+"2026-12-10"
+],
+[
 "ai-data-breach-what-it-means-small-business",
 "What an \"AI Data Breach\" Actually Means \u2014 and Why Small Businesses Are in the Crosshairs",
 "AI Security",
@@ -1508,6 +1520,8 @@
 ]
 ],
 "live": [
+"ai-browsers-atlas-comet-visibility",
+"iframe-embedded-widgets-ai-visibility",
 "ai-data-breach-what-it-means-small-business",
 "prompt-injection-ai-chatbot-voice-agent-risk",
 "shadow-ai-employees-pasting-company-data",
