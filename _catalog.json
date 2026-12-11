@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"the-capability-query-ai-service-match",
+"The Capability Query: How AI Decides Whether You Offer a Specific Service",
+"How AI Works",
+"2026-12-11"
+],
+[
+"the-contact-query-ai-surfaces-your-info",
+"The Contact Query: How AI Surfaces Your Phone, Address and Booking Link \u2014 and When It Won't",
+"AI & Search",
+"2026-12-11"
+],
+[
 "ai-browsers-atlas-comet-visibility",
 "The AI Browser Changes Who Gets Recommended: What ChatGPT Atlas and Perplexity Comet Mean for Your Business",
 "AI & Search",
@@ -1520,6 +1532,8 @@
 ]
 ],
 "live": [
+"the-capability-query-ai-service-match",
+"the-contact-query-ai-surfaces-your-info",
 "ai-browsers-atlas-comet-visibility",
 "iframe-embedded-widgets-ai-visibility",
 "ai-data-breach-what-it-means-small-business",

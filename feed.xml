@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>The Capability Query: How AI Decides Whether You Offer a Specific Service</title>
+      <link>https://scotttischler.dev/articles/the-capability-query-ai-service-match.html</link>
+      <guid>https://scotttischler.dev/articles/the-capability-query-ai-service-match.html</guid>
+      <category>How AI Works</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <description>A capability query asks whether a known business offers a particular service. It&#x27;s a lookup, not a popularity contest — the model only confirms a yes if it can find a clear, specific statement tying you to that exact capability. When your services are vague, bundled, or buried, AI hedges, and a hedge reads to the customer as a no. Here&#x27;s how the match works and how to make every capability you offer legible.</description>
+    </item>
+    <item>
+      <title>The Contact Query: How AI Surfaces Your Phone, Address and Booking Link — and When It Won&#x27;t</title>
+      <link>https://scotttischler.dev/articles/the-contact-query-ai-surfaces-your-info.html</link>
+      <guid>https://scotttischler.dev/articles/the-contact-query-ai-surfaces-your-info.html</guid>
+      <category>AI &amp; Search</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <description>The contact query is the shortest path from AI to lost revenue: a ready customer asks for your number, address, hours or booking link, and the model tries to hand it over. Whether it can depends on how consistent and machine-readable your contact details are across the web. When they conflict or look stale, AI hedges, defers to a directory, or surfaces an outdated number. Here&#x27;s where AI gets your details, when it refuses to state them, and how to be the clean answer.</description>
+    </item>
+    <item>
       <title>The AI Browser Changes Who Gets Recommended: What ChatGPT Atlas and Perplexity Comet Mean for Your Business</title>
       <link>https://scotttischler.dev/articles/ai-browsers-atlas-comet-visibility.html</link>
       <guid>https://scotttischler.dev/articles/ai-browsers-atlas-comet-visibility.html</guid>
