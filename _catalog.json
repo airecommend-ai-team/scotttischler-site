@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"over-optimization-backfire-aeo",
+"When AEO Backfires: How Over-Optimizing for AI Makes Models Trust You Less",
+"Strategy",
+"2026-12-12"
+],
+[
+"sentiment-layer-ai-recommendations",
+"The Sentiment Layer: How the Tone of What's Written About You Shapes AI Recommendations",
+"Entity Authority",
+"2026-12-12"
+],
+[
 "the-capability-query-ai-service-match",
 "The Capability Query: How AI Decides Whether You Offer a Specific Service",
 "How AI Works",
@@ -1532,6 +1544,8 @@
 ]
 ],
 "live": [
+"over-optimization-backfire-aeo",
+"sentiment-layer-ai-recommendations",
 "the-capability-query-ai-service-match",
 "the-contact-query-ai-surfaces-your-info",
 "ai-browsers-atlas-comet-visibility",

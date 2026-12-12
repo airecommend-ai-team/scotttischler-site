@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>When AEO Backfires: How Over-Optimizing for AI Makes Models Trust You Less</title>
+      <link>https://scotttischler.dev/articles/over-optimization-backfire-aeo.html</link>
+      <guid>https://scotttischler.dev/articles/over-optimization-backfire-aeo.html</guid>
+      <category>Strategy</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Pages tuned too hard for answer engines read as manufactured, and models discount manufactured signals. Where over-optimization hurts and how to walk it back.</description>
+    </item>
+    <item>
+      <title>The Sentiment Layer: How the Tone of What&#x27;s Written About You Shapes AI Recommendations</title>
+      <link>https://scotttischler.dev/articles/sentiment-layer-ai-recommendations.html</link>
+      <guid>https://scotttischler.dev/articles/sentiment-layer-ai-recommendations.html</guid>
+      <category>Entity Authority</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AI doesn&#x27;t just count what&#x27;s written about you — it reads the tone. Why warm, lukewarm, or skeptical coverage decides whether you&#x27;re recommended or hedged.</description>
+    </item>
+    <item>
       <title>The Capability Query: How AI Decides Whether You Offer a Specific Service</title>
       <link>https://scotttischler.dev/articles/the-capability-query-ai-service-match.html</link>
       <guid>https://scotttischler.dev/articles/the-capability-query-ai-service-match.html</guid>
