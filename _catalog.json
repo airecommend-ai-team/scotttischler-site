@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"the-people-page-ai-trust",
+"The People Page: How Naming the Humans Behind Your Business Makes AI Trust You More",
+"Entity Authority",
+"2026-12-13"
+],
+[
+"service-area-business-ai-visibility",
+"No Storefront, Still Recommended: How Service-Area Businesses Win AI Visibility",
+"Strategy",
+"2026-12-13"
+],
+[
 "over-optimization-backfire-aeo",
 "When AEO Backfires: How Over-Optimizing for AI Makes Models Trust You Less",
 "Strategy",
@@ -1544,6 +1556,8 @@
 ]
 ],
 "live": [
+"the-people-page-ai-trust",
+"service-area-business-ai-visibility",
 "over-optimization-backfire-aeo",
 "sentiment-layer-ai-recommendations",
 "the-capability-query-ai-service-match",
