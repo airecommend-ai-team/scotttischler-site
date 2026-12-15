@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"qualifier-query-best-x-for-y",
+"The Qualifier Query: Why \u201cBest X for Y\u201d Decides More AI Recommendations Than \u201cBest X\u201d",
+"How AI Works",
+"2026-12-15"
+],
+[
+"as-seen-in-press-logos-ai-trust",
+"\u201cAs Seen In\u201d Without the Trail: What AI Actually Does With Your Press Logos and Credibility Badges",
+"Entity Authority",
+"2026-12-15"
+],
+[
 "the-people-page-ai-trust",
 "The People Page: How Naming the Humans Behind Your Business Makes AI Trust You More",
 "Entity Authority",
@@ -1556,6 +1568,8 @@
 ]
 ],
 "live": [
+"qualifier-query-best-x-for-y",
+"as-seen-in-press-logos-ai-trust",
 "the-people-page-ai-trust",
 "service-area-business-ai-visibility",
 "over-optimization-backfire-aeo",

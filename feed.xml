@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>The Qualifier Query: Why “Best X for Y” Decides More AI Recommendations Than “Best X”</title>
+      <link>https://scotttischler.dev/articles/qualifier-query-best-x-for-y.html</link>
+      <guid>https://scotttischler.dev/articles/qualifier-query-best-x-for-y.html</guid>
+      <category>How AI Works</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>The bare head term (“best X”) is the hardest query to win and the rarest one people ask. The real traffic is in qualified queries — “best X for Y” — and that&#x27;s where a focused business beats a bigger, vaguer one. Here&#x27;s how to own a qualifier.</description>
+    </item>
+    <item>
+      <title>“As Seen In” Without the Trail: What AI Actually Does With Your Press Logos and Credibility Badges</title>
+      <link>https://scotttischler.dev/articles/as-seen-in-press-logos-ai-trust.html</link>
+      <guid>https://scotttischler.dev/articles/as-seen-in-press-logos-ai-trust.html</guid>
+      <category>Entity Authority</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Press logos, award badges and “as seen in” strips are designed to reassure humans at a glance. Models don&#x27;t read them that way — an unlinked logo is just an image. The signal only counts when there&#x27;s a crawlable, verifiable trail behind it. Here&#x27;s how to build one.</description>
+    </item>
+    <item>
       <title>The People Page: How Naming the Humans Behind Your Business Makes AI Trust You More</title>
       <link>https://scotttischler.dev/articles/the-people-page-ai-trust.html</link>
       <guid>https://scotttischler.dev/articles/the-people-page-ai-trust.html</guid>
