@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>Why AI Rarely Cites Your Homepage — and Which Page It Picks Instead</title>
+      <link>https://scotttischler.dev/articles/which-page-ai-cites-not-homepage.html</link>
+      <guid>https://scotttischler.dev/articles/which-page-ai-cites-not-homepage.html</guid>
+      <category>Technical</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>A practitioner&#x27;s look at how AI chooses which page on your site to cite — why it skips your homepage, what makes a single page citable, and how to build the deep answer pages that actually get pulled into AI answers.</description>
+    </item>
+    <item>
+      <title>Does How Long You&#x27;ve Been in Business Matter to AI?</title>
+      <link>https://scotttischler.dev/articles/business-tenure-ai-trust-signal.html</link>
+      <guid>https://scotttischler.dev/articles/business-tenure-ai-trust-signal.html</guid>
+      <category>Entity Authority</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>An honest look at whether business longevity helps you get recommended by AI — why age is a proxy and not a cause, what actually accumulates over the years, why a newer business can outrank an older one, and how each should play its hand.</description>
+    </item>
+    <item>
       <title>The Qualifier Query: Why “Best X for Y” Decides More AI Recommendations Than “Best X”</title>
       <link>https://scotttischler.dev/articles/qualifier-query-best-x-for-y.html</link>
       <guid>https://scotttischler.dev/articles/qualifier-query-best-x-for-y.html</guid>

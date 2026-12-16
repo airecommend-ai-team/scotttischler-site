@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [Why AI Rarely Cites Your Homepage — and Which Page It Picks Instead](https://scotttischler.dev/articles/which-page-ai-cites-not-homepage.html): When AI names your business it pulls from a deep answer page, not your homepage. Here's how AI picks which page to cite, and how to make the right one win.
+- [Does How Long You've Been in Business Matter to AI?](https://scotttischler.dev/articles/business-tenure-ai-trust-signal.html): Being established for decades doesn't directly make AI recommend you — but what those years produced does. Here's how tenure really affects AI visibility.
 - [The Qualifier Query: Why “Best X for Y” Decides More AI Recommendations Than “Best X”](https://scotttischler.dev/articles/qualifier-query-best-x-for-y.html): Most AI recommendations are won on qualified queries — “best X for small teams” — not the bare head term. Here's how to own a qualifier instead.
 - [“As Seen In” Without the Trail: What AI Actually Does With Your Press Logos and Credibility Badges](https://scotttischler.dev/articles/as-seen-in-press-logos-ai-trust.html): Press logos and “as seen in” badges convince humans but say little to AI without a verifiable, crawlable trail. Here's how to make credibility machine-readable.
 - [The People Page: How Naming the Humans Behind Your Business Makes AI Trust You More](https://scotttischler.dev/articles/the-people-page-ai-trust.html): A page naming your real people — names, roles, credentials — is one of the strongest, underused AI entity signals. What to put on it and what to avoid.

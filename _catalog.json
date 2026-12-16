@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"which-page-ai-cites-not-homepage",
+"Why AI Rarely Cites Your Homepage \u2014 and Which Page It Picks Instead",
+"Technical",
+"2026-12-16"
+],
+[
+"business-tenure-ai-trust-signal",
+"Does How Long You've Been in Business Matter to AI?",
+"Entity Authority",
+"2026-12-16"
+],
+[
 "qualifier-query-best-x-for-y",
 "The Qualifier Query: Why \u201cBest X for Y\u201d Decides More AI Recommendations Than \u201cBest X\u201d",
 "How AI Works",
@@ -1568,6 +1580,8 @@
 ]
 ],
 "live": [
+"which-page-ai-cites-not-homepage",
+"business-tenure-ai-trust-signal",
 "qualifier-query-best-x-for-y",
 "as-seen-in-press-logos-ai-trust",
 "the-people-page-ai-trust",
