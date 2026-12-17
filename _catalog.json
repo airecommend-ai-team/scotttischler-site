@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"cite-worthy-statistics-ai-answers",
+"How to Become the Statistic AI Quotes: Making a Single Number Cite-Worthy",
+"Playbook",
+"2026-12-17"
+],
+[
+"named-attribution-ai-answers",
+"Named vs Nameless: How AI Decides Whether to Credit Your Business by Name",
+"How AI Works",
+"2026-12-17"
+],
+[
 "which-page-ai-cites-not-homepage",
 "Why AI Rarely Cites Your Homepage \u2014 and Which Page It Picks Instead",
 "Technical",
@@ -1580,6 +1592,8 @@
 ]
 ],
 "live": [
+"cite-worthy-statistics-ai-answers",
+"named-attribution-ai-answers",
 "which-page-ai-cites-not-homepage",
 "business-tenure-ai-trust-signal",
 "qualifier-query-best-x-for-y",
