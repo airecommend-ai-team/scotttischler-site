@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"meta-ai-visibility-whatsapp-instagram",
+"Meta AI Is Answering Questions Inside WhatsApp and Instagram. Are You in Those Answers?",
+"AI & Search",
+"2026-12-18"
+],
+[
+"amazon-rufus-product-visibility",
+"Amazon's Rufus Is Deciding Which Products Shoppers See First. Here's How to Earn Its Pick.",
+"Playbook",
+"2026-12-18"
+],
+[
 "cite-worthy-statistics-ai-answers",
 "How to Become the Statistic AI Quotes: Making a Single Number Cite-Worthy",
 "Playbook",
@@ -1592,6 +1604,8 @@
 ]
 ],
 "live": [
+"meta-ai-visibility-whatsapp-instagram",
+"amazon-rufus-product-visibility",
 "cite-worthy-statistics-ai-answers",
 "named-attribution-ai-answers",
 "which-page-ai-cites-not-homepage",
