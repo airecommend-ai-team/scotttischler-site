@@ -83,5 +83,6 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
 Disallow: /leads.html
+Disallow: /social
 
 Sitemap: https://scotttischler.dev/sitemap.xml

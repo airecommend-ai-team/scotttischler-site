@@ -3,3 +3,9 @@
   X-Content-Type-Options: nosniff
 /leads.html
   X-Robots-Tag: noindex, nofollow
+/social.html
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+/social
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store

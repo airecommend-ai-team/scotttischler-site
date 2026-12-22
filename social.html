@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="same-origin">
+<title>Social Media Dashboard | Scott Tischler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0b0e;--card:#14171e;--field:#0e1014;--line:#2a3142;--ink:#f3f5f9;--muted:#9aa5b8;--accent:#86b3ff;--on:#0a0b0e;--ok:#4ade80;--bad:#f87171;--sans:"Inter",system-ui,-apple-system,sans-serif;--serif:"Fraunces",Georgia,serif}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--sans)}
+.wrap{max-width:1120px;margin:0 auto;padding:22px 18px 70px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+h1{font-family:var(--serif);font-weight:500;font-size:30px;margin:0;line-height:1.15}.sub{color:var(--muted);font-size:13.5px;margin-top:3px}
+h2{font-family:var(--serif);font-weight:500;font-size:21px;margin:26px 0 12px}
+a{color:var(--accent)}
+.btn{appearance:none;border:1px solid var(--accent);background:transparent;color:var(--accent);font:600 13px var(--sans);border-radius:999px;padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-block;white-space:nowrap}
+.btn.solid{background:var(--accent);color:var(--on)}.btn.quiet{border-color:var(--line);color:var(--muted)}.btn:disabled{opacity:.5}.btn.sm{padding:6px 12px;font-size:12px}
+input,select,textarea{width:100%;background:var(--field);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:14px/1.45 var(--sans)}
+textarea{min-height:210px;resize:vertical}
+.gate{max-width:420px;margin:12vh auto 0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;text-align:center}
+.gate p{color:var(--muted);font-size:14px;margin:6px 0 16px}.gate .btn{margin-top:12px;width:100%}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tab.on{background:var(--accent);color:var(--on)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}.stat b{display:block;font-size:24px;font-family:var(--serif);font-weight:500}.stat span{color:var(--muted);font-size:12.5px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.dayh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+.dayh .when{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.dayh h3{font-family:var(--serif);font-weight:500;font-size:20px;margin:4px 0 2px;line-height:1.25}
+.meta{color:var(--muted);font-size:13px}
+.chip{display:inline-block;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.chip.Posted{border-color:var(--ok);color:var(--ok)}.chip.Approved{border-color:var(--accent);color:var(--accent)}.chip.Drafted{border-color:var(--ink);color:var(--ink)}
+.check{margin:10px 0 0;padding:9px 12px;border-left:3px solid var(--accent);background:var(--field);border-radius:0 8px 8px 0;font-size:13px;color:var(--muted)}
+.posts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.post{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--bg)}
+.post .ph{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}.post .ph b{font-size:15px}
+.post .fmt{color:var(--muted);font-size:12.5px;margin-bottom:8px}
+.post .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}.post select{width:auto;padding:6px 10px;font-size:12.5px}
+.nopost{color:var(--muted);font-size:13px;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+tr.go{cursor:pointer}tr.go:hover td{background:var(--card)}
+.dots{white-space:nowrap}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;border:1px solid var(--line)}.dot.Drafted{background:var(--muted)}.dot.Approved{background:var(--accent);border-color:var(--accent)}.dot.Posted{background:var(--ok);border-color:var(--ok)}
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.agent{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}.agent b{font-family:var(--serif);font-weight:500;font-size:19px;display:block;margin-bottom:4px}.agent p{margin:6px 0 0;font-size:13.5px;color:var(--muted)}.agent .n{color:var(--accent);font-weight:600;font-size:13px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:14px}.box p{margin:0 0 10px;color:var(--muted);font-size:13.5px}
+.msg{font-size:13px;min-height:18px;color:var(--muted)}.msg.bad{color:var(--bad)}.msg.good{color:var(--ok)}
+.wknav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.wknav b{font-family:var(--serif);font-weight:500;font-size:19px;text-align:center}
+.foot{color:var(--muted);font-size:12.5px;margin-top:22px}
+@media(max-width:860px){.stats{grid-template-columns:1fr 1fr}.agents{grid-template-columns:1fr 1fr}.posts{grid-template-columns:1fr}}
+@media(max-width:560px){.agents{grid-template-columns:1fr}h1{font-size:25px}.hide-s{display:none}}
+</style></head><body>
+<div class="gate" id="gate">
+<h1>Social Media Dashboard</h1><p>Private page for Scott Tischler. Enter your access key to open it.</p>
+<input id="k" type="password" placeholder="Access key" autocomplete="current-password">
+<button class="btn solid" id="open" type="button">Open</button>
+<div class="msg" id="gmsg" style="margin-top:10px"></div>
+</div>
+
+<div class="wrap" id="app" style="display:none">
+<header><div><h1>Social Media Dashboard</h1><div class="sub">Scott Tischler &middot; 90-day plan, Dec 22 to Mar 21 &middot; built around the free AI visibility scan</div></div>
+<div><a class="btn quiet" href="/">Back to site</a> <button class="btn quiet" id="lock" type="button">Lock</button></div></header>
+
+<div class="tabs"><button class="btn tab on" data-t="today" type="button">Today</button><button class="btn tab" data-t="week" type="button">This week</button><button class="btn tab" data-t="plan" type="button">90-day plan</button><button class="btn tab" data-t="agents" type="button">Agents</button></div>
+
+<div class="stats"><div class="stat"><b id="sAll">0</b><span>Posts in the plan</span></div><div class="stat"><b id="sDraft">0</b><span>Drafted</span></div><div class="stat"><b id="sAppr">0</b><span>Approved</span></div><div class="stat"><b id="sPost">0</b><span>Posted</span></div></div>
+
+<section id="v-today"><h2 id="todayH">Today</h2><div id="todayBox"></div></section>
+<section id="v-week" style="display:none"><h2>Week by week</h2><div class="wknav"><button class="btn sm" id="wkPrev" type="button">Previous</button><b id="wkTitle"></b><button class="btn sm" id="wkNext" type="button">Next</button></div><div id="weekBox"></div></section>
+<section id="v-plan" style="display:none"><h2>All 90 days</h2><div style="overflow:auto"><table><thead><tr><th>Day</th><th>Date</th><th class="hide-s">Week theme</th><th>Type</th><th>Topic</th><th>Status</th></tr></thead><tbody id="planBody"></tbody></table></div></section>
+<section id="v-agents" style="display:none"><h2>Your agent team</h2><div class="agents" id="agentBox"></div>
+<div class="box"><p><b style="color:var(--ink)">How it works today.</b> Each agent has prepared a starter draft for every post in the plan. You edit it, approve it, post it from your own account, and mark it posted here. Automatic scheduling starts once each account is connected.</p><p style="margin:0"><b style="color:var(--ink)">House rules.</b> Any statistic needs a named source. A client is named only with written permission. No promise of rankings, leads or results. No vendor, hosting or tool names.</p></div>
+<div class="box" id="adminBox" style="display:none"><p><b style="color:var(--ink)">Kathy's access key.</b> <span id="kkState"></span> Type a key of at least 10 characters for her dashboard at kathypcarr.com/social, then share it with her privately. Only a scrambled copy is stored.</p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><input id="kk" type="password" placeholder="New key for Kathy" autocomplete="new-password" style="max-width:320px"><button class="btn solid" id="kkSave" type="button">Save key</button><span class="msg" id="kkMsg" style="align-self:center"></span></div></div>
+</section>
+<div class="foot">Private page. Not indexed. Changes save to your account and show on any device.</div>
+</div>
+<script>
+(function(){
+  var OWNER='scott', API='/api/social', FIRST='2026-12-22', LK='social_key_'+OWNER;
+  var P=[['linkedin','LinkedIn',5],['youtube','YouTube',6],['instagram','Instagram',7],['facebook','Facebook',8],['tiktok','TikTok',9]];
+  var S={rows:[],saved:{},week:0,key:''};
+  var $=function(i){return document.getElementById(i)};
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function api(method,body){var o={method:method,headers:{'x-social-key':S.key}};if(body){o.headers['content-type']='application/json';o.body=JSON.stringify(body)}
+    return fetch(API+(method==='GET'?'?owner='+OWNER:''),o).then(function(r){return r.json().catch(function(){return{ok:false,error:'server'}}).then(function(j){j.status=r.status;return j})})}
+  function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+  function nice(s,long){var d=new Date(s+'T12:00:00');return d.toLocaleDateString(undefined,long?{weekday:'long',month:'long',day:'numeric',year:'numeric'}:{weekday:'short',month:'short',day:'numeric'})}
+  function has(r,p){return r[p[2]]&&r[p[2]]!=='No post'}
+  function st(day,pl){var s=S.saved[day+'|'+pl];return s?s.status:'Planned'}
+  /* ---- starter drafts, one per platform, from the day's topic, type and call to action ---- */
+  var MID={
+    'Teach':'[Explain it in two or three plain sentences. One example from a real business helps.]',
+    'Demo':'[Say what the recording shows, step by step, in two or three sentences.]',
+    'Proof':'[Name the business only with written permission. Give the numbers as recorded, with dates.]\n\nThis is one business, not a promise of what anyone else will see.',
+    'Offer':'The scan is free. It shows how AI assistants answer when someone asks for a business like yours.\n\n[Add one sentence on who it is for.]',
+    'Behind the scenes':'[Tell it the way you would to a friend: what happened, and what you learned.]',
+    'Question':'Tell me in the comments. I read every reply.',
+    'FAQ':'[Answer in two or three straight sentences. Say what can be influenced and what cannot be promised.]'};
+  var TAGS='#AIvisibility #AIsearch #localbusiness #smallbusinessmarketing #AIrecommend';
+  function starter(r,pl){var T=r[4],type=r[3],mid=MID[type]||'',cta=r[10],fmt=r[{linkedin:5,youtube:6,instagram:7,facebook:8,tiktok:9}[pl]];
+    if(pl==='linkedin')return T+'\n\n'+mid+'\n\n'+cta;
+    if(pl==='facebook')return T+'\n\n'+mid+'\n\n'+cta;
+    if(pl==='instagram')return T+'\n\n'+mid+'\n\n'+cta+'\n\n'+TAGS;
+    if(pl==='youtube'){var title=T.length>60?T.slice(0,57).replace(/\s+\S*$/,'')+'...':T;
+      return fmt==='Long video'?('Title: '+title+'\n\nOutline:\n1. The question, in one sentence.\n2. The walkthrough on screen.\n3. What to do next.\n\nDescription: '+mid.split('\n')[0]+' '+cta):('Title: '+title+'\n\nDescription: '+mid.split('\n')[0]+' '+cta)}
+    return 'Hook (first two seconds): '+T+'\n\n1. Say the point in one sentence.\n2. Show it on screen.\n3. Tell viewers what to do next.\n\nCaption: '+T+' '+cta;}
+  function bodyOf(r,pl){var s=S.saved[r[0]+'|'+pl];return s&&s.body?s.body:starter(r,pl)}
+  /* ---- one day ---- */
+  function dayCard(r){var d=el('div','day'),h=el('div','dayh'),l=el('div');
+    l.appendChild(el('div','when','Day '+r[0]+' \u00b7 '+nice(r[1])+' \u00b7 '+r[3]));l.appendChild(el('h3',null,r[4]));l.appendChild(el('div','meta','Week theme: '+r[2]+' \u00b7 Call to action: '+r[10]));
+    h.appendChild(l);d.appendChild(h);d.appendChild(el('div','check','Check before posting: '+r[11]));
+    var g=el('div','posts'),skip=[];
+    P.forEach(function(p){if(!has(r,p)){skip.push(p[1]);return}
+      var c=el('div','post'),ph=el('div','ph'),chip=el('span','chip '+st(r[0],p[0]),st(r[0],p[0]));ph.appendChild(el('b',null,p[1]));ph.appendChild(chip);c.appendChild(ph);
+      c.appendChild(el('div','fmt','Format: '+r[p[2]]));var t=el('textarea');t.value=bodyOf(r,p[0]);t.maxLength=5000;c.appendChild(t);
+      var row=el('div','row'),sel=el('select');['Planned','Drafted','Approved','Posted'].forEach(function(x){sel.appendChild(el('option',null,x))});sel.value=st(r[0],p[0]);
+      var sv=el('button','btn solid sm','Save'),cp=el('button','btn sm','Copy'),m=el('span','msg');sv.type=cp.type='button';
+      function save(){var status=sel.value;if(status==='Planned'&&t.value!==starter(r,p[0])){status='Drafted';sel.value=status}
+        sv.disabled=true;api('POST',{owner:OWNER,day:r[0],platform:p[0],body:t.value,status:status}).then(function(j){sv.disabled=false;
+          if(!j.ok){m.className='msg bad';m.textContent=j.status===401?'Key no longer works. Lock and reopen.':'Could not save. Try again.';return}
+          S.saved[r[0]+'|'+p[0]]={body:t.value,status:status};chip.className='chip '+status;chip.textContent=status;m.className='msg good';m.textContent='Saved';setTimeout(function(){m.textContent=''},1600);stats()})}
+      sv.onclick=save;sel.onchange=save;
+      cp.onclick=function(){var done=function(){cp.textContent='Copied';setTimeout(function(){cp.textContent='Copy'},1500)};
+        if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t.value).then(done,function(){t.select();document.execCommand('copy');done()});else{t.select();document.execCommand('copy');done()}};
+      row.appendChild(sel);row.appendChild(sv);row.appendChild(cp);row.appendChild(m);c.appendChild(row);g.appendChild(c)});
+    d.appendChild(g);if(skip.length)d.appendChild(el('div','nopost','No post planned today on: '+skip.join(', ')+'.'));return d}
+  function stats(){var all=0,c={Drafted:0,Approved:0,Posted:0};S.rows.forEach(function(r){P.forEach(function(p){if(has(r,p)){all++;var s=st(r[0],p[0]);if(c[s]!=null)c[s]++}})});
+    $('sAll').textContent=all;$('sDraft').textContent=c.Drafted;$('sAppr').textContent=c.Approved;$('sPost').textContent=c.Posted}
+  function todayRow(){var t=iso(new Date());if(t<FIRST)return S.rows[0];for(var i=0;i<S.rows.length;i++)if(S.rows[i][1]===t)return S.rows[i];return null}
+  function renderToday(){var b=$('todayBox');b.textContent='';var r=todayRow(),t=iso(new Date());
+    if(!r){$('todayH').textContent='Today';b.appendChild(el('div','box','The 90-day plan has finished. Use the 90-day plan tab to review it.'));return}
+    $('todayH').textContent=t<FIRST?'Starts '+nice(FIRST,true):'Today, '+nice(r[1],true);b.appendChild(dayCard(r))}
+  function renderWeek(){var b=$('weekBox');b.textContent='';var rows=S.rows.slice(S.week*7,S.week*7+7);if(!rows.length)return;
+    $('wkTitle').textContent='Week '+(S.week+1)+' of '+Math.ceil(S.rows.length/7)+' \u00b7 '+rows[0][2];$('wkPrev').disabled=S.week===0;$('wkNext').disabled=(S.week+1)*7>=S.rows.length;
+    rows.forEach(function(r){b.appendChild(dayCard(r))})}
+  function renderPlan(){var tb=$('planBody');tb.textContent='';S.rows.forEach(function(r){var tr=el('tr','go');
+      [r[0],nice(r[1])].forEach(function(v){tr.appendChild(el('td',null,v))});var th=el('td','hide-s',r[2]);tr.appendChild(th);tr.appendChild(el('td',null,r[3]));tr.appendChild(el('td',null,r[4]));
+      var td=el('td','dots');P.forEach(function(p){if(has(r,p)){var s=el('span','dot '+st(r[0],p[0]));s.title=p[1]+': '+st(r[0],p[0]);td.appendChild(s)}});tr.appendChild(td);
+      tr.onclick=function(){S.week=Math.floor((r[0]-1)/7);show('week');window.scrollTo(0,0)};tb.appendChild(tr)})}
+  var ROLE={linkedin:'Text posts, document carousels and comments for your profile and Page.',youtube:'Long videos, Shorts, titles and descriptions.',instagram:'Reels, carousels, Stories and captions.',facebook:'Page posts, Reels, photo sets and question posts.',tiktok:'Short videos, hooks and captions.'};
+  function renderAgents(){var b=$('agentBox');b.textContent='';P.forEach(function(p){var n=0,done=0;S.rows.forEach(function(r){if(has(r,p)){n++;if(st(r[0],p[0])==='Posted')done++}});
+      var a=el('div','agent');a.appendChild(el('b',null,p[1]+' agent'));a.appendChild(el('span','n',n+' posts planned \u00b7 '+done+' posted'));a.appendChild(el('p',null,ROLE[p[0]]));b.appendChild(a)});
+    var a=el('div','agent');a.appendChild(el('b',null,'Review step'));a.appendChild(el('span','n','You approve every post'));a.appendChild(el('p',null,'Nothing goes out until you mark it Approved and post it. Each day shows what to check first.'));b.appendChild(a)}
+  function show(t){['today','week','plan','agents'].forEach(function(x){$('v-'+x).style.display=x===t?'block':'none'});
+    Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(b){b.className='btn tab'+(b.getAttribute('data-t')===t?' on':'')});
+    if(t==='today')renderToday();if(t==='week')renderWeek();if(t==='plan')renderPlan();if(t==='agents')renderAgents()}
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(b){b.onclick=function(){show(b.getAttribute('data-t'))}});
+  $('wkPrev').onclick=function(){if(S.week>0){S.week--;renderWeek();window.scrollTo(0,0)}};$('wkNext').onclick=function(){if((S.week+1)*7<S.rows.length){S.week++;renderWeek();window.scrollTo(0,0)}};
+  function open(key,quiet){S.key=key;$('open').disabled=true;return api('GET').then(function(d){$('open').disabled=false;
+      if(!d.ok){S.key='';try{localStorage.removeItem(LK)}catch(e){}if(!quiet){$('gmsg').className='msg bad';$('gmsg').textContent=d.status===429?'Too many tries. Wait 15 minutes.':d.status===401?'That key did not work.':'Could not open. Try again.'}return}
+      try{localStorage.setItem(LK,key)}catch(e){}S.rows=d.rows||[];S.saved={};(d.posts||[]).forEach(function(p){S.saved[p.day+'|'+p.platform]={body:p.body,status:p.status}});
+      var t=iso(new Date()),r=todayRow();S.week=r&&t>=FIRST?Math.floor((r[0]-1)/7):0;
+      if(d.admin&&OWNER==='scott'){$('adminBox').style.display='block';$('kkState').textContent=d.kathyKeySet?'A key is set.':'No key is set yet.'}
+      $('gate').style.display='none';$('app').style.display='block';stats();show('today')}).catch(function(){$('open').disabled=false;if(!quiet){$('gmsg').className='msg bad';$('gmsg').textContent='Could not reach the dashboard. Try again.'}})}
+  $('open').onclick=function(){var k=$('k').value;if(k)open(k)};$('k').onkeydown=function(e){if(e.key==='Enter')$('open').click()};
+  $('lock').onclick=function(){try{localStorage.removeItem(LK)}catch(e){}S.key='';location.reload()};
+  $('kkSave').onclick=function(){var v=$('kk').value,m=$('kkMsg');if(v.length<10){m.className='msg bad';m.textContent='Use at least 10 characters.';return}
+    $('kkSave').disabled=true;api('POST',{owner:'kathy',action:'setkey',newKey:v}).then(function(j){$('kkSave').disabled=false;m.className='msg '+(j.ok?'good':'bad');m.textContent=j.ok?'Saved. Share it with Kathy privately.':'Could not save.';if(j.ok){$('kk').value='';$('kkState').textContent='A key is set.'}})};
+  var saved='';try{saved=localStorage.getItem(LK)||''}catch(e){}if(saved)open(saved,true);
+})();
+</script></body></html>
