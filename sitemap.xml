@@ -14,6 +14,31 @@
   </url>
 
   <url>
+    <loc>https://scotttischler.dev/articles/ai-tool-offboarding-checklist-when-an-employee-leaves.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/ai-tool-offboarding-checklist-when-an-employee-leaves.pdf</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/after-hours-ai-chatbot-handoff-to-a-human.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/after-hours-ai-chatbot-handoff-to-a-human.pdf</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
     <loc>https://scotttischler.dev/articles/what-ai-does-with-outdated-pages.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>

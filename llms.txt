@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [When an Employee Leaves: The AI Tool Offboarding Checklist Most Small Businesses Skip](https://scotttischler.dev/articles/ai-tool-offboarding-checklist-when-an-employee-leaves.html): People leave with more than a laptop. AI accounts, shared prompts, connected apps and keys need closing too. A short offboarding checklist.
+- [The After-Hours Handoff: What Your AI Chatbot Should Do When It Does Not Know](https://scotttischler.dev/articles/after-hours-ai-chatbot-handoff-to-a-human.html): A chatbot that guesses at midnight costs more than one that says it will get a person. How to design the handoff so nobody is left with a wrong answer.
 - [Old Pages, Wrong Answers: What Happens When AI Reads Your Outdated Content](https://scotttischler.dev/articles/what-ai-does-with-outdated-pages.html): An old price list or a retired service page can end up in an AI answer about you. How to find stale pages and fix them without losing what they earned.
 - [Are You Open on New Year's Day? Getting Holiday Hours Right in AI Answers](https://scotttischler.dev/articles/holiday-hours-in-ai-answers.html): Customers ask AI whether you are open on a holiday. If your site and listings disagree, the answer can be wrong. A short checklist to fix it this week.
 - [How API Keys Leak From AI Automations, and Five Habits That Prevent It](https://scotttischler.dev/articles/api-keys-in-ai-automations-how-they-leak.html): Vibe-coded tools and automations run on API keys. The common ways keys get exposed, and five habits that keep them out of the wrong hands.

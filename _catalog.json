@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-tool-offboarding-checklist-when-an-employee-leaves",
+"When an Employee Leaves: The AI Tool Offboarding Checklist Most Small Businesses Skip",
+"AI Security",
+"2026-12-23"
+],
+[
+"after-hours-ai-chatbot-handoff-to-a-human",
+"The After-Hours Handoff: What Your AI Chatbot Should Do When It Does Not Know",
+"Playbook",
+"2026-12-23"
+],
+[
 "what-ai-does-with-outdated-pages",
 "Old Pages, Wrong Answers: What Happens When AI Reads Your Outdated Content",
 "Content",
@@ -1652,6 +1664,8 @@
 ]
 ],
 "live": [
+"ai-tool-offboarding-checklist-when-an-employee-leaves",
+"after-hours-ai-chatbot-handoff-to-a-human",
 "what-ai-does-with-outdated-pages",
 "holiday-hours-in-ai-answers",
 "api-keys-in-ai-automations-how-they-leak",
