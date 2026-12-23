@@ -1,0 +1,30 @@
+{
+ "slug": "ai-chatbot-data-retention-questions-for-vendors",
+ "cat": "AI Security",
+ "title": "Seven Questions to Ask an AI Chatbot Vendor About Your Customers' Data",
+ "desc": "Before a chatbot goes on your site, ask where conversations are stored, for how long, and who can read them. Seven plain questions and what a good answer sounds like.",
+ "read": "4 min read",
+ "card": "Where do the conversations go, and for how long? Seven questions to ask before a chatbot touches a customer.",
+ "body": "<p><strong>The short version: if a vendor cannot tell you in writing where your customers' conversations are stored, how long they are kept and who can read them, do not put that chatbot on your site.</strong> Most small businesses I talk to never asked. They looked at the demo, liked it and pasted in the code.</p><h2>The seven questions</h2><ol><li><strong>Where are conversations stored?</strong> A good answer names the country and the provider.</li><li><strong>How long are they kept?</strong> You want a number of days, and the ability to shorten it.</li><li><strong>Are they used to train models?</strong> You want a clear no, or a switch you control.</li><li><strong>Who at the vendor can read them?</strong> Support access should be limited and logged.</li><li><strong>Can I delete one customer's conversation on request?</strong> If a customer asks you to delete their data, you need a way to do it.</li><li><strong>Which other companies touch the data?</strong> Most chatbots pass text to a model provider. Ask for the list.</li><li><strong>How will you tell me about a breach, and how fast?</strong> Get the contact and the commitment in the contract, not in a sales email.</li></ol><h2>What a bad answer sounds like</h2><p>\"We take security very seriously\" is not an answer. Neither is a link to a general privacy page. If the salesperson has to go find out, that is fine. If nobody at the company can find out, that tells you what you need to know.</p><h2>What to do with the answers</h2><p>Save them. Put them in the same folder as the contract. Then tell your customers the truth in your own privacy notice: a chatbot is in use, a vendor processes the conversation, and here is how to ask for deletion. I would rather a client lose a feature than make a promise about data that the vendor cannot keep.</p><h2>One setting to check today</h2><p>Open your chatbot's admin panel and look for a retention or history setting. If it says \"forever\" or has no setting at all, that is your first follow-up email.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Ask where chatbot conversations are stored, for how long, and who can read them.",
+  "Get the answers in writing and keep them with the contract.",
+  "Confirm whether conversations are used for model training.",
+  "Make sure you can delete one customer's data on request.",
+  "Check the retention setting in your admin panel today."
+ ],
+ "faq": [
+  [
+   "What should I ask an AI chatbot vendor about data?",
+   "Ask where conversations are stored, how long they are kept, whether they train models, who can read them, whether you can delete on request, which other companies touch the data, and how breaches are reported."
+  ],
+  [
+   "Is a general privacy policy enough?",
+   "In my view, no. You want specific written answers about your account, kept with your contract."
+  ],
+  [
+   "What is the first thing to check?",
+   "The retention or history setting in the chatbot's admin panel."
+  ]
+ ]
+}

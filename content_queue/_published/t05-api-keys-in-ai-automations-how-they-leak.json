@@ -1,0 +1,30 @@
+{
+ "slug": "api-keys-in-ai-automations-how-they-leak",
+ "cat": "AI Security",
+ "title": "How API Keys Leak From AI Automations, and Five Habits That Prevent It",
+ "desc": "Vibe-coded tools and automations run on API keys. The common ways keys get exposed, and five habits that keep them out of the wrong hands.",
+ "read": "4 min read",
+ "card": "Every automation runs on a key. Here is how keys get exposed, and five habits that prevent it.",
+ "body": "<p><strong>An API key is a password that a program uses. If someone else gets it, they can run up your bill or read your data, and nothing about the key says it is not you.</strong> I build a lot of tools with AI help, and I call myself a vibe coder. Keys are the part I have learned to be careful about.</p><h2>The common ways keys get out</h2><ul><li><strong>Pasted into a chat.</strong> You paste code with the key in it to ask an AI tool for help.</li><li><strong>Saved in the code.</strong> The key is typed straight into a file, and the file ends up in a shared or public repository.</li><li><strong>Shipped to the browser.</strong> The key sits in a web page's code, where anyone can view it.</li><li><strong>Shared in a message.</strong> Sent by email or chat to a contractor and never changed afterward.</li><li><strong>Left in a screenshot.</strong> A dashboard screenshot with the key visible.</li></ul><h2>Five habits</h2><ol><li><strong>Keep keys in the platform's secret store</strong>, not in the code. Every serious hosting platform has one.</li><li><strong>One key per tool.</strong> When one leaks, you replace one, and you know which tool it came from.</li><li><strong>Give each key the narrowest permission</strong> the provider offers, and a spending limit where it exists.</li><li><strong>Rotate on a schedule and whenever someone leaves.</strong> Rotating means making a new key and deleting the old one.</li><li><strong>Turn on usage alerts.</strong> A sudden jump in usage is often the first sign.</li></ol><h2>If a key has leaked</h2><p>Do not investigate first. Delete the key at the provider, create a new one, update the tool, and then look at the usage log for what happened while it was exposed. The order matters: revoke, replace, review.</p><h2>A note for owners who do not code</h2><p>You do not need to understand the code to ask your developer three questions: where are our keys stored, who has them, and when were they last changed? If the answers are vague, that is the work to do first.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An API key is a password for a program.",
+  "Keys leak through chats, code files, browser code, messages and screenshots.",
+  "Store keys in the platform's secret store, one per tool.",
+  "Limit each key's permission and spending, and rotate on a schedule.",
+  "If a key leaks: revoke, replace, then review."
+ ],
+ "faq": [
+  [
+   "What is an API key?",
+   "A secret string a program uses to prove it is allowed to use a service. Anyone who has it can act as that program."
+  ],
+  [
+   "What should I do if an API key is exposed?",
+   "Delete it at the provider right away, create a new one, update the tool, then review the usage log."
+  ],
+  [
+   "Where should API keys be stored?",
+   "In the hosting platform's secret or environment store, not in the code itself."
+  ]
+ ]
+}

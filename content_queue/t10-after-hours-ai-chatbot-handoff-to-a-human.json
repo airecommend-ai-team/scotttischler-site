@@ -1,0 +1,30 @@
+{
+ "slug": "after-hours-ai-chatbot-handoff-to-a-human",
+ "cat": "Playbook",
+ "title": "The After-Hours Handoff: What Your AI Chatbot Should Do When It Does Not Know",
+ "desc": "A chatbot that guesses at midnight costs more than one that says it will get a person. How to design the handoff so nobody is left with a wrong answer.",
+ "read": "4 min read",
+ "card": "At midnight your chatbot is the whole company. Design what it does when it does not know.",
+ "body": "<p><strong>The most important thing a business chatbot can do is know when to stop and get a person.</strong> After hours it is the only one answering. A bot that guesses about price, availability or policy at midnight creates a problem someone has to clean up in the morning.</p><h2>Decide what it may answer</h2><p>Write two lists.</p><ul><li><strong>Answer:</strong> hours, location, services offered, how to book, what to bring. Facts that are published and stable.</li><li><strong>Hand off:</strong> quotes, exceptions, complaints, refunds, anything medical, legal or financial, and anything it is not sure about.</li></ul><h2>What a good handoff looks like</h2><ol><li><strong>It says so plainly.</strong> \"I do not want to give you a wrong answer on that. Let me get this to a person.\"</li><li><strong>It collects what the person will need:</strong> name, best contact, the question in the customer's own words.</li><li><strong>It sets an honest expectation:</strong> \"The office opens at 8am and someone will reply then.\" Only promise what you will do.</li><li><strong>It reaches a real inbox</strong> that someone checks first thing.</li><li><strong>It gives an urgent option</strong> where one exists, such as an emergency line.</li></ol><h2>The morning side</h2><p>The handoff is only half built if nobody owns the inbox. Name the person, and make after-hours handoffs the first task of the day. A customer who was told \"someone will reply at 8\" and hears nothing is worse off than one who got voicemail.</p><h2>Tell customers what they are talking to</h2><p>Say at the start that it is an automated assistant. People are more forgiving of \"I will get a person\" when they knew from the first message.</p><h2>Review the transcripts</h2><p>Once a week, read the conversations where the bot handed off and the ones where it did not but should have. Each one is a fix: a fact to publish, a question to add to the handoff list, or a line to tighten. In my experience this weekly read does more than any setting.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "A chatbot should know when to stop and get a person.",
+  "Write an answer list and a hand-off list.",
+  "Collect contact details and the question in the customer's words.",
+  "Promise only the response time you will keep.",
+  "Read hand-off transcripts weekly and fix what they show."
+ ],
+ "faq": [
+  [
+   "When should an AI chatbot hand off to a human?",
+   "For quotes, exceptions, complaints, refunds, medical, legal or financial questions, and anything it is not sure about."
+  ],
+  [
+   "What should a chatbot say when it does not know?",
+   "That it does not want to give a wrong answer, that it will pass the question to a person, and when the customer can expect a reply."
+  ],
+  [
+   "Should a chatbot say it is automated?",
+   "I recommend saying so at the start of the conversation."
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "ai-meeting-notetakers-privacy-small-business",
+ "cat": "AI Security",
+ "title": "AI Meeting Notetakers: What to Settle Before the Bot Joins the Call",
+ "desc": "AI notetakers record and summarize client calls. Four things to settle first: consent, where recordings live, who gets the summary, and when to switch it off.",
+ "read": "4 min read",
+ "card": "An AI notetaker on a client call is a recording device. Settle four things before it joins.",
+ "body": "<p><strong>An AI notetaker is a recording device with a summary attached. Treat it like one.</strong> I use them and I like them. I also think most teams switch them on without settling four basic things.</p><h2>1. Consent</h2><p>Tell people the call is being recorded and transcribed, and give them a chance to say no. Recording-consent rules vary by place, and some require everyone on the call to agree. I am not a lawyer, so check the rule that applies to you and to your clients' locations. As a matter of plain manners, ask every time.</p><h2>2. Where the recording lives</h2><p>Find out where the audio and transcript are stored, how long they are kept, and whether you can delete them. If the tool keeps everything forever by default, change the default.</p><h2>3. Who gets the summary</h2><p>Many notetakers email the summary to every invitee automatically. That is a problem when the call included a frank internal comment after the client dropped off, or when the invite list included someone who did not attend. Turn automatic sharing off and send summaries yourself.</p><h2>4. When it stays out</h2><p>Decide in advance which calls never get a bot: anything involving health details, legal advice, HR matters, pricing negotiations you would not want quoted back, or a client who has asked not to be recorded.</p><h2>A simple house rule</h2><ul><li>Announce the notetaker at the start of every call.</li><li>Summaries go out by hand, after a person reads them.</li><li>Recordings are deleted on a schedule.</li><li>Any attendee can ask for it to be switched off, and it is switched off without argument.</li></ul><h2>Check the summary</h2><p>Summaries get names, numbers and commitments wrong. Before an AI summary becomes the record of what a client agreed to, a person who was on the call should read it.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Treat an AI notetaker as a recording device.",
+  "Ask for consent every time and check the rule that applies to you.",
+  "Know where recordings are stored and set a deletion schedule.",
+  "Turn off automatic sharing of summaries.",
+  "Decide which calls never get a bot."
+ ],
+ "faq": [
+  [
+   "Do I need consent to use an AI notetaker?",
+   "Recording-consent rules vary by location and some require everyone's agreement. Check the rule that applies to you, and as good practice ask every time."
+  ],
+  [
+   "Should AI meeting summaries be sent automatically?",
+   "I recommend turning automatic sharing off and having a person read and send the summary."
+  ],
+  [
+   "Which meetings should not have an AI notetaker?",
+   "In my view, calls involving health, legal, HR or sensitive negotiation topics, and any call where a participant objects."
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "one-page-ai-use-policy-small-team",
+ "cat": "AI Security",
+ "title": "A One-Page AI Use Policy for a Ten-Person Company",
+ "desc": "You do not need a forty-page document. A one-page AI use policy a small team will actually read: what is allowed, what never goes in, and who to ask.",
+ "read": "4 min read",
+ "card": "A forty-page policy nobody reads protects no one. Here is the one-page version a small team will follow.",
+ "body": "<p><strong>A one-page AI policy that people read beats a long one that nobody opens.</strong> For a small team, five short sections are enough. Here is the outline I would start with. Have your own lawyer look at it before you call it final.</p><h2>1. Tools we use</h2><p>List the approved AI tools by name, and the account each person should use. If a tool is not on the list, the answer is \"ask first\", not \"no\". People route around a flat no.</p><h2>2. What never goes in</h2><ul><li>Customer personal details beyond what the task needs.</li><li>Passwords, keys and login codes.</li><li>Payment and bank details.</li><li>Health, legal or HR records.</li><li>Anything under a confidentiality agreement.</li></ul><h2>3. Check before it goes out</h2><p>A person reads anything an AI tool wrote before a customer sees it. Facts, prices, dates and names get checked against the source. The person who sends it owns it.</p><h2>4. Be straight with customers</h2><p>If a customer is talking to an automated agent, say so. If a call or chat is recorded or processed by a vendor, say so in your notice. Disclosure rules differ by place and industry, which is one reason to have a lawyer review this section.</p><h2>5. Who to ask, and what to do if something goes wrong</h2><p>Name one person. Give a simple instruction: if you pasted something you should not have, or a tool did something odd, tell that person the same day. No blame for reporting. The cost of a mistake goes up with every day nobody knows about it.</p><h2>How to roll it out</h2><p>Read it aloud at a team meeting. It takes five minutes. Ask each person which AI tools they already use, without judgment, and add the sensible ones to the list. Then review the page every quarter, because the tools change faster than the policy will.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "One page that gets read beats forty that do not.",
+  "List approved tools and make unlisted tools an ask-first.",
+  "Spell out what never goes into an AI tool.",
+  "A person checks AI output before a customer sees it.",
+  "Name one person to ask and make same-day reporting blame-free."
+ ],
+ "faq": [
+  [
+   "Does a small business need an AI policy?",
+   "In my view yes, but a single page is enough to start: approved tools, what never goes in, review before sending, honesty with customers, and who to ask."
+  ],
+  [
+   "What should employees never paste into an AI tool?",
+   "Passwords and keys, payment details, sensitive records, confidential material, and customer personal details beyond what the task needs."
+  ],
+  [
+   "How often should the policy be reviewed?",
+   "I suggest every quarter, because the tools change quickly."
+  ]
+ ]
+}

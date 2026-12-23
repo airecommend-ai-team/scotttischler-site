@@ -1,0 +1,30 @@
+{
+ "slug": "holiday-hours-in-ai-answers",
+ "cat": "Local",
+ "title": "Are You Open on New Year's Day? Getting Holiday Hours Right in AI Answers",
+ "desc": "Customers ask AI whether you are open on a holiday. If your site and listings disagree, the answer can be wrong. A short checklist to fix it this week.",
+ "read": "4 min read",
+ "card": "People ask AI if you are open on the holiday. If your listings disagree, it guesses. A short checklist.",
+ "body": "<p><strong>If you want an AI assistant to say correctly whether you are open on a holiday, say it yourself, in plain words, in every place it might look.</strong> When your website says one thing and a listing says another, the assistant has to pick, and it may pick wrong.</p><h2>Why holidays go wrong</h2><p>Regular hours get set once and left alone. Holiday hours are exceptions, and exceptions are exactly what gets missed: the listing still shows normal Friday hours, the website footer says nothing, and last year's holiday post is still online.</p><h2>The checklist</h2><ol><li><strong>Put the holiday hours on your website</strong> in text, not only in an image. Name the date and the day: \"Friday, January 1: closed.\"</li><li><strong>Set special hours on your business listings.</strong> The major listing services have a holiday or special-hours setting. Use it instead of editing your regular hours.</li><li><strong>Update or remove last year's notice.</strong> An old post that says \"open New Year's Day\" with no year on it is a trap.</li><li><strong>Say it the same way everywhere.</strong> Same dates, same times.</li><li><strong>Update the phone greeting and any chatbot or voice agent.</strong> They are part of the answer too.</li></ol><h2>Write it so a machine cannot misread it</h2><ul><li>Include the year.</li><li>Include the day of the week.</li><li>State closed days as clearly as open ones.</li><li>If hours differ by location, list each location.</li></ul><h2>Check your work</h2><p>After you update, ask two or three assistants \"Is [your business] open on New Year's Day?\" Remember that answers vary between runs and that it can take time for changes to be picked up. You are checking for a confident wrong answer, which usually points to a source you forgot.</p><h2>After the holiday</h2><p>Take the notice down or mark it as past. The same care that gets the holiday right keeps next year's answer from being wrong.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "State holiday hours in plain text with the date, day and year.",
+  "Use the special-hours setting on business listings.",
+  "Remove or update last year's holiday notices.",
+  "Keep the same hours everywhere, including phone and chatbot.",
+  "Ask a few assistants afterward to catch a forgotten source."
+ ],
+ "faq": [
+  [
+   "How do I get AI to show my correct holiday hours?",
+   "Publish them in plain text on your site with the date and year, set special hours on your business listings, and make every source agree."
+  ],
+  [
+   "Why does AI get my holiday hours wrong?",
+   "Usually because sources disagree or an old notice is still online, so the assistant has to choose between conflicting information."
+  ],
+  [
+   "Should I remove holiday notices afterward?",
+   "Yes, or clearly mark them as past, so they are not mistaken for current information next year."
+  ]
+ ]
+}

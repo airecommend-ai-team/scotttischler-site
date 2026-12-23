@@ -1,0 +1,30 @@
+{
+ "slug": "why-ai-answers-change-between-runs",
+ "cat": "Measurement",
+ "title": "Why AI Gives a Different Answer Every Time You Ask, and How to Measure Anyway",
+ "desc": "Ask an AI assistant the same question twice and the businesses it names can change. Why that happens and a fair way to track your visibility despite it.",
+ "read": "4 min read",
+ "card": "Same question, different answer. Why AI recommendations vary and a fair way to measure through the noise.",
+ "body": "<p><strong>AI assistants do not look up one stored answer. They write a new one each time, so the same question can name different businesses on different runs.</strong> That is normal. It is also why a single screenshot proves very little, in either direction.</p><h2>Why the answers move</h2><ul><li><strong>The writing has randomness built in.</strong> The same prompt can produce different wording and different picks.</li><li><strong>The sources change.</strong> When an assistant searches the web first, it may pull different pages on different days.</li><li><strong>The wording of the question matters.</strong> \"Best plumber near me\" and \"who should I call for a leaking pipe\" are different questions to a model.</li><li><strong>Location and history can matter.</strong> Two people may not see the same thing.</li></ul><h2>What this means for a business owner</h2><p>If you asked once and saw your name, do not celebrate yet. If you asked once and did not, do not panic. One run is an anecdote.</p><h2>A fair way to measure</h2><ol><li><strong>Write a fixed list of questions</strong> your customers would actually ask. Ten to twenty is plenty.</li><li><strong>Ask each one several times</strong>, on more than one assistant, in a fresh session.</li><li><strong>Record how often you are named</strong>, not whether you were named once.</li><li><strong>Note who else is named</strong> and which sources are cited.</li><li><strong>Repeat on a schedule</strong> with the same list, so you compare like with like.</li></ol><h2>What to report</h2><p>Report a rate and a date: named in so many of so many runs, on this day, for these questions. That is honest. A report that says \"you rank number one on ChatGPT\" from one screenshot is not, and I would be wary of anyone who sells on that basis.</p><h2>What moves the rate</h2><p>In my experience the rate follows the things an assistant can read and cross-check: clear pages that answer real questions, consistent business details across the web, and mentions from sources other than you. None of that is instant, which is why the same list, re-run over time, is the measurement that matters.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "AI answers are written fresh each time, so they vary.",
+  "One screenshot is an anecdote, not a measurement.",
+  "Use a fixed question list and several runs per question.",
+  "Report a rate with a date, not a rank.",
+  "Re-run the same list on a schedule to see real change."
+ ],
+ "faq": [
+  [
+   "Why does ChatGPT give different recommendations each time?",
+   "Assistants generate a new answer on each run, with built-in randomness and sometimes different web sources, so the businesses named can change."
+  ],
+  [
+   "How should I measure whether AI recommends my business?",
+   "Use a fixed list of customer questions, ask each several times across assistants, and record how often you are named."
+  ],
+  [
+   "Is one screenshot proof of AI visibility?",
+   "No. A single run shows what happened once. A rate across many runs is a fairer measure."
+  ]
+ ]
+}

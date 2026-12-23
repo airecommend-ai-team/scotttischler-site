@@ -1,0 +1,30 @@
+{
+ "slug": "what-ai-does-with-outdated-pages",
+ "cat": "Content",
+ "title": "Old Pages, Wrong Answers: What Happens When AI Reads Your Outdated Content",
+ "desc": "An old price list or a retired service page can end up in an AI answer about you. How to find stale pages and fix them without losing what they earned.",
+ "read": "4 min read",
+ "card": "That 2022 price page is still online, and AI can still read it. How to find and fix stale content.",
+ "body": "<p><strong>If an old page is still online, an AI assistant can still read it and repeat it.</strong> It does not know you stopped offering that service or raised that price. It sees a page on your own site and treats it as you speaking.</p><h2>Where stale content hides</h2><ul><li>Old price lists and promotions with no end date.</li><li>Service pages for things you no longer do.</li><li>Staff pages naming people who left.</li><li>Blog posts that state old hours, old addresses or old policies.</li><li>PDFs. Menus, brochures and forms uploaded years ago are easy to forget and easy for a machine to read.</li></ul><h2>How to find it</h2><ol><li>Open your sitemap, or search your own domain, and list every page.</li><li>Sort by last updated, oldest first.</li><li>For each old page ask one question: is every fact on this page still true?</li></ol><h2>Fix, redirect or remove</h2><ul><li><strong>Still useful, facts changed:</strong> update the page and show the date it was updated.</li><li><strong>Replaced by a newer page:</strong> redirect the old address to the new one, so anyone following an old link lands in the right place.</li><li><strong>No longer true and no replacement:</strong> take it down.</li></ul><h2>Date your facts</h2><p>Prices, hours and policies change. Put a visible \"as of\" date next to them. A reader, human or machine, can then tell which of two conflicting pages is the current one. Without dates, you are asking the assistant to guess.</p><h2>Do not forget the rest of the web</h2><p>Your own site is the part you control. Directory listings and old profiles carry stale details too, and assistants read those as well. When you change something important, change it everywhere on the same day.</p><h2>A quarterly habit</h2><p>I suggest a short review every quarter: oldest pages first, facts checked, dates updated. It is dull work, and in my view it does more for how accurately AI describes you than most new content will.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "AI can repeat any page of yours that is still online.",
+  "Check old price lists, retired services, staff pages and PDFs.",
+  "Update, redirect or remove each stale page.",
+  "Put visible as-of dates on prices, hours and policies.",
+  "Review oldest pages first, every quarter."
+ ],
+ "faq": [
+  [
+   "Can AI quote an outdated page from my website?",
+   "Yes. If the page is still online, an assistant can read it and repeat what it says."
+  ],
+  [
+   "Should I delete old pages?",
+   "Update pages that are still useful, redirect pages that have a newer replacement, and remove pages that are no longer true and have no replacement."
+  ],
+  [
+   "How do I show which information is current?",
+   "Add a visible as-of or last-updated date next to facts that change, such as prices, hours and policies."
+  ]
+ ]
+}

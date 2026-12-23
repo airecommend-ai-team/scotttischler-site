@@ -1,0 +1,30 @@
+{
+ "slug": "least-privilege-ai-tools-connected-to-email",
+ "cat": "AI Security",
+ "title": "Your AI Assistant Does Not Need Your Whole Inbox: Least Privilege in Plain English",
+ "desc": "When you connect an AI tool to email, calendar or files, give it the smallest access that gets the job done. A simple way to review what you have already granted.",
+ "read": "4 min read",
+ "card": "Connected an AI tool to your email? Give it the smallest access that does the job, and review what you already granted.",
+ "body": "<p><strong>Give an AI tool the smallest access that lets it do the one job you hired it for.</strong> That is all \"least privilege\" means. It is the cheapest security habit a small business can adopt, because it costs nothing and limits the damage of every other mistake.</p><h2>Why this matters more with AI tools</h2><p>An AI assistant acts on what it reads. If it can read everything and send anything, then one bad instruction hidden in an email or a document can turn into a real action. If it can only read a single folder and draft, not send, the same trick goes nowhere. I am not saying this will happen to you. I am saying the access you grant decides how bad a bad day can get.</p><h2>Three levels to think in</h2><ul><li><strong>Read.</strong> Can it see mail, files or calendar? All of it, or one label or folder?</li><li><strong>Write.</strong> Can it draft, or can it send, delete and share?</li><li><strong>Act.</strong> Can it pay, sign up, or change settings?</li></ul><p>Most jobs need less than people grant. A tool that summarizes your morning needs read access. A tool that schedules meetings needs the calendar, not the file drive.</p><h2>A fifteen-minute review</h2><ol><li>Open the security page of your email or workspace account and find the list of connected apps.</li><li>Remove anything you do not recognize or no longer use.</li><li>For each one you keep, ask: does it need to send, or only to read?</li><li>Where the tool offers a narrower option, choose it.</li><li>Put a reminder on the calendar to do this again in three months.</li></ol><h2>The rule I use</h2><p>Drafts by default. Anything that sends, deletes, shares or spends should need a person to press the button, at least until you have watched the tool work for a while and trust what it does.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Least privilege means the smallest access that does the job.",
+  "Separate read, write and act when you grant access.",
+  "Review connected apps on your account's security page.",
+  "Remove tools you no longer use.",
+  "Default to drafts; keep a person on send, delete, share and spend."
+ ],
+ "faq": [
+  [
+   "What is least privilege for AI tools?",
+   "Granting an AI tool only the access it needs for its specific job, such as read-only access to one folder rather than a whole account."
+  ],
+  [
+   "How do I see which AI tools have access to my email?",
+   "Open your email or workspace account's security settings and look for the list of connected or third-party apps."
+  ],
+  [
+   "Should an AI assistant be able to send email on its own?",
+   "My rule is drafts by default, with a person approving anything that sends, deletes, shares or spends."
+  ]
+ ]
+}

@@ -8,6 +8,78 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>Old Pages, Wrong Answers: What Happens When AI Reads Your Outdated Content</title>
+      <link>https://scotttischler.dev/articles/what-ai-does-with-outdated-pages.html</link>
+      <guid>https://scotttischler.dev/articles/what-ai-does-with-outdated-pages.html</guid>
+      <category>Content</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+      <description>An old price list or a retired service page can end up in an AI answer about you. How to find stale pages and fix them without losing what they earned.</description>
+    </item>
+    <item>
+      <title>Are You Open on New Year&#x27;s Day? Getting Holiday Hours Right in AI Answers</title>
+      <link>https://scotttischler.dev/articles/holiday-hours-in-ai-answers.html</link>
+      <guid>https://scotttischler.dev/articles/holiday-hours-in-ai-answers.html</guid>
+      <category>Local</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Customers ask AI whether you are open on a holiday. If your site and listings disagree, the answer can be wrong. A short checklist to fix it this week.</description>
+    </item>
+    <item>
+      <title>How API Keys Leak From AI Automations, and Five Habits That Prevent It</title>
+      <link>https://scotttischler.dev/articles/api-keys-in-ai-automations-how-they-leak.html</link>
+      <guid>https://scotttischler.dev/articles/api-keys-in-ai-automations-how-they-leak.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Vibe-coded tools and automations run on API keys. The common ways keys get exposed, and five habits that keep them out of the wrong hands.</description>
+    </item>
+    <item>
+      <title>Why AI Gives a Different Answer Every Time You Ask, and How to Measure Anyway</title>
+      <link>https://scotttischler.dev/articles/why-ai-answers-change-between-runs.html</link>
+      <guid>https://scotttischler.dev/articles/why-ai-answers-change-between-runs.html</guid>
+      <category>Measurement</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Ask an AI assistant the same question twice and the businesses it names can change. Why that happens and a fair way to track your visibility despite it.</description>
+    </item>
+    <item>
+      <title>A One-Page AI Use Policy for a Ten-Person Company</title>
+      <link>https://scotttischler.dev/articles/one-page-ai-use-policy-small-team.html</link>
+      <guid>https://scotttischler.dev/articles/one-page-ai-use-policy-small-team.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>You do not need a forty-page document. A one-page AI use policy a small team will actually read: what is allowed, what never goes in, and who to ask.</description>
+    </item>
+    <item>
+      <title>AI Meeting Notetakers: What to Settle Before the Bot Joins the Call</title>
+      <link>https://scotttischler.dev/articles/ai-meeting-notetakers-privacy-small-business.html</link>
+      <guid>https://scotttischler.dev/articles/ai-meeting-notetakers-privacy-small-business.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AI notetakers record and summarize client calls. Four things to settle first: consent, where recordings live, who gets the summary, and when to switch it off.</description>
+    </item>
+    <item>
+      <title>Seven Questions to Ask an AI Chatbot Vendor About Your Customers&#x27; Data</title>
+      <link>https://scotttischler.dev/articles/ai-chatbot-data-retention-questions-for-vendors.html</link>
+      <guid>https://scotttischler.dev/articles/ai-chatbot-data-retention-questions-for-vendors.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Before a chatbot goes on your site, ask where conversations are stored, for how long, and who can read them. Seven plain questions and what a good answer sounds like.</description>
+    </item>
+    <item>
+      <title>Your AI Assistant Does Not Need Your Whole Inbox: Least Privilege in Plain English</title>
+      <link>https://scotttischler.dev/articles/least-privilege-ai-tools-connected-to-email.html</link>
+      <guid>https://scotttischler.dev/articles/least-privilege-ai-tools-connected-to-email.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+      <description>When you connect an AI tool to email, calendar or files, give it the smallest access that gets the job done. A simple way to review what you have already granted.</description>
+    </item>
+    <item>
       <title>Meta AI Is Answering Questions Inside WhatsApp and Instagram. Are You in Those Answers?</title>
       <link>https://scotttischler.dev/articles/meta-ai-visibility-whatsapp-instagram.html</link>
       <guid>https://scotttischler.dev/articles/meta-ai-visibility-whatsapp-instagram.html</guid>

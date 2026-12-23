@@ -1,6 +1,54 @@
 {
 "catalog": [
 [
+"what-ai-does-with-outdated-pages",
+"Old Pages, Wrong Answers: What Happens When AI Reads Your Outdated Content",
+"Content",
+"2026-12-22"
+],
+[
+"holiday-hours-in-ai-answers",
+"Are You Open on New Year's Day? Getting Holiday Hours Right in AI Answers",
+"Local",
+"2026-12-22"
+],
+[
+"api-keys-in-ai-automations-how-they-leak",
+"How API Keys Leak From AI Automations, and Five Habits That Prevent It",
+"AI Security",
+"2026-12-21"
+],
+[
+"why-ai-answers-change-between-runs",
+"Why AI Gives a Different Answer Every Time You Ask, and How to Measure Anyway",
+"Measurement",
+"2026-12-21"
+],
+[
+"one-page-ai-use-policy-small-team",
+"A One-Page AI Use Policy for a Ten-Person Company",
+"AI Security",
+"2026-12-20"
+],
+[
+"ai-meeting-notetakers-privacy-small-business",
+"AI Meeting Notetakers: What to Settle Before the Bot Joins the Call",
+"AI Security",
+"2026-12-20"
+],
+[
+"ai-chatbot-data-retention-questions-for-vendors",
+"Seven Questions to Ask an AI Chatbot Vendor About Your Customers' Data",
+"AI Security",
+"2026-12-19"
+],
+[
+"least-privilege-ai-tools-connected-to-email",
+"Your AI Assistant Does Not Need Your Whole Inbox: Least Privilege in Plain English",
+"AI Security",
+"2026-12-19"
+],
+[
 "meta-ai-visibility-whatsapp-instagram",
 "Meta AI Is Answering Questions Inside WhatsApp and Instagram. Are You in Those Answers?",
 "AI & Search",
@@ -1604,6 +1652,14 @@
 ]
 ],
 "live": [
+"what-ai-does-with-outdated-pages",
+"holiday-hours-in-ai-answers",
+"api-keys-in-ai-automations-how-they-leak",
+"why-ai-answers-change-between-runs",
+"one-page-ai-use-policy-small-team",
+"ai-meeting-notetakers-privacy-small-business",
+"ai-chatbot-data-retention-questions-for-vendors",
+"least-privilege-ai-tools-connected-to-email",
 "meta-ai-visibility-whatsapp-instagram",
 "amazon-rufus-product-visibility",
 "cite-worthy-statistics-ai-answers",

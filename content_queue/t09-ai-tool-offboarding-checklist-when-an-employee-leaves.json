@@ -1,0 +1,30 @@
+{
+ "slug": "ai-tool-offboarding-checklist-when-an-employee-leaves",
+ "cat": "AI Security",
+ "title": "When an Employee Leaves: The AI Tool Offboarding Checklist Most Small Businesses Skip",
+ "desc": "People leave with more than a laptop. AI accounts, shared prompts, connected apps and keys need closing too. A short offboarding checklist.",
+ "read": "4 min read",
+ "card": "The laptop comes back. The AI accounts, connected apps and keys often do not. A short checklist.",
+ "body": "<p><strong>When someone leaves your company, close their AI access the same day you close their email.</strong> Most small businesses collect the laptop and change one password. The AI tools the person used, and the access those tools hold, get forgotten.</p><h2>What gets left open</h2><ul><li><strong>Personal AI accounts used for work.</strong> Conversations with company information sit in an account you do not control.</li><li><strong>Company AI seats.</strong> Still active, still billed, still signed in on a personal phone.</li><li><strong>Connected apps.</strong> An AI tool they connected to shared mail, files or the CRM keeps its access after they go.</li><li><strong>Automations they built.</strong> Running under their login, with their keys.</li><li><strong>Shared keys and passwords</strong> they knew.</li></ul><h2>The checklist</h2><ol><li>Remove the person from every company AI tool and reassign or close the seat.</li><li>On your workspace's security page, revoke apps that were connected under their account.</li><li>List the automations they built. Move each to a company-owned account or switch it off.</li><li>Rotate any key or shared password they had.</li><li>Ask them, plainly and politely, to delete company material from personal AI accounts, and to confirm in writing.</li><li>Save anything the business needs: prompts, templates and instructions they wrote.</li></ol><h2>Make it easier next time</h2><ul><li>Company work happens in company accounts.</li><li>Automations run under a shared service login, not one person's.</li><li>Keep a one-page list of AI tools, who has access and who owns each automation.</li></ul><p>None of this assumes bad intent. The usual problem is not a departing employee doing harm. It is an account nobody is watching any more, and a tool that still has the keys.</p><h2>Contractors count</h2><p>Freelancers and agencies get access too, and their engagements end without an exit meeting. Use the same list when a contract ends.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Close AI access the same day you close email.",
+  "Revoke apps connected under the departing person's account.",
+  "Move or switch off automations they built.",
+  "Rotate keys and shared passwords they knew.",
+  "Keep a one-page list of AI tools, access and owners."
+ ],
+ "faq": [
+  [
+   "What AI access should be removed when an employee leaves?",
+   "Company AI seats, apps connected under their account, automations running under their login, and any keys or shared passwords they knew."
+  ],
+  [
+   "What about company information in personal AI accounts?",
+   "Ask the person to delete it and confirm in writing, and going forward keep company work in company accounts."
+  ],
+  [
+   "Does this apply to contractors?",
+   "Yes. Use the same checklist when a freelancer's or agency's engagement ends."
+  ]
+ ]
+}
