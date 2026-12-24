@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"shared-logins-for-ai-tools-why-small-teams-should-stop",
+"One Login, Five People: Why Small Teams Should Stop Sharing AI Tool Accounts",
+"AI Security",
+"2026-12-24"
+],
+[
+"what-an-ai-assistant-needs-to-recommend-a-local-business",
+"What an AI Assistant Needs Before It Will Name Your Business",
+"How AI Works",
+"2026-12-24"
+],
+[
 "ai-tool-offboarding-checklist-when-an-employee-leaves",
 "When an Employee Leaves: The AI Tool Offboarding Checklist Most Small Businesses Skip",
 "AI Security",
@@ -1664,6 +1676,8 @@
 ]
 ],
 "live": [
+"shared-logins-for-ai-tools-why-small-teams-should-stop",
+"what-an-ai-assistant-needs-to-recommend-a-local-business",
 "ai-tool-offboarding-checklist-when-an-employee-leaves",
 "after-hours-ai-chatbot-handoff-to-a-human",
 "what-ai-does-with-outdated-pages",

@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [One Login, Five People: Why Small Teams Should Stop Sharing AI Tool Accounts](https://scotttischler.dev/articles/shared-logins-for-ai-tools-why-small-teams-should-stop.html): Sharing one AI tool login across a team saves a little money and costs you control. What goes wrong and a simple way to fix it.
+- [What an AI Assistant Needs Before It Will Name Your Business](https://scotttischler.dev/articles/what-an-ai-assistant-needs-to-recommend-a-local-business.html): An assistant has to find you, understand what you do, and trust that the details agree. A plain look at those three steps for a local business.
 - [When an Employee Leaves: The AI Tool Offboarding Checklist Most Small Businesses Skip](https://scotttischler.dev/articles/ai-tool-offboarding-checklist-when-an-employee-leaves.html): People leave with more than a laptop. AI accounts, shared prompts, connected apps and keys need closing too. A short offboarding checklist.
 - [The After-Hours Handoff: What Your AI Chatbot Should Do When It Does Not Know](https://scotttischler.dev/articles/after-hours-ai-chatbot-handoff-to-a-human.html): A chatbot that guesses at midnight costs more than one that says it will get a person. How to design the handoff so nobody is left with a wrong answer.
 - [Old Pages, Wrong Answers: What Happens When AI Reads Your Outdated Content](https://scotttischler.dev/articles/what-ai-does-with-outdated-pages.html): An old price list or a retired service page can end up in an AI answer about you. How to find stale pages and fix them without losing what they earned.

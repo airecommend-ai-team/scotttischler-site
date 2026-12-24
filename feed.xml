@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>One Login, Five People: Why Small Teams Should Stop Sharing AI Tool Accounts</title>
+      <link>https://scotttischler.dev/articles/shared-logins-for-ai-tools-why-small-teams-should-stop.html</link>
+      <guid>https://scotttischler.dev/articles/shared-logins-for-ai-tools-why-small-teams-should-stop.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Sharing one AI tool login across a team saves a little money and costs you control. What goes wrong and a simple way to fix it.</description>
+    </item>
+    <item>
+      <title>What an AI Assistant Needs Before It Will Name Your Business</title>
+      <link>https://scotttischler.dev/articles/what-an-ai-assistant-needs-to-recommend-a-local-business.html</link>
+      <guid>https://scotttischler.dev/articles/what-an-ai-assistant-needs-to-recommend-a-local-business.html</guid>
+      <category>How AI Works</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>An assistant has to find you, understand what you do, and trust that the details agree. A plain look at those three steps for a local business.</description>
+    </item>
+    <item>
       <title>When an Employee Leaves: The AI Tool Offboarding Checklist Most Small Businesses Skip</title>
       <link>https://scotttischler.dev/articles/ai-tool-offboarding-checklist-when-an-employee-leaves.html</link>
       <guid>https://scotttischler.dev/articles/ai-tool-offboarding-checklist-when-an-employee-leaves.html</guid>
