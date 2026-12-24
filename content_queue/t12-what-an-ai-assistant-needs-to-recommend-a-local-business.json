@@ -1,0 +1,30 @@
+{
+ "slug": "what-an-ai-assistant-needs-to-recommend-a-local-business",
+ "cat": "How AI Works",
+ "read": "4 min read",
+ "title": "What an AI Assistant Needs Before It Will Name Your Business",
+ "desc": "An assistant has to find you, understand what you do, and trust that the details agree. A plain look at those three steps for a local business.",
+ "card": "Before an assistant names you, it has to find you, understand you and trust the details. Three steps, in order.",
+ "body": "<p><strong>Before an AI assistant names a business in an answer, three things have to be true: it can find you, it can tell what you do and where, and the details it finds agree with each other.</strong> That is my working model after a lot of testing. It is a way of thinking about the problem, not a formula any assistant has published.</p><h2>Step one: it can find you</h2><p>An assistant can only use what it can read. Pages that sit behind a login, text baked into images, and menus or price lists that exist only as photos are hard or impossible for it to use. So are sites that block automated readers entirely.</p><ul><li>Put the important facts in plain text on a public page.</li><li>Make sure each service has its own page, not one line in a list.</li><li>Check that your site does not block the readers you want.</li></ul><h2>Step two: it can tell what you do</h2><p>Many business sites never say plainly what the business is. The home page has a slogan and a photo. A person works it out. A machine may not.</p><ul><li>Say what you are, who you serve and where, in the first lines of the page.</li><li>Answer the questions customers actually ask, in the words they use.</li><li>Name your service area in text.</li></ul><h2>Step three: the details agree</h2><p>This is where I see the most trouble. The website shows one phone number, a directory shows another, and an old profile shows a third address. A person might shrug. An assistant choosing between sources has less reason to pick you.</p><ul><li>Use the same name, address, phone and hours everywhere.</li><li>Fix or remove old profiles.</li><li>Keep hours current, including holidays.</li></ul><h2>What sits on top</h2><p>Once those three are in place, what other people say about you starts to matter: reviews, mentions on local sites, listings in the places your industry uses. I think of those as confirmation. They help most when the basics already hold.</p><h2>Where to start this week</h2><ol><li>Read your own home page as a stranger. Can you tell what the business is in ten seconds?</li><li>Search your business name and list every place your details appear.</li><li>Fix the mismatches before you write anything new.</li></ol><p>None of this guarantees a mention. It removes the reasons an assistant has to skip you.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An assistant has to find you, understand you and trust the details.",
+  "Put key facts in plain text on public pages.",
+  "Say what you are, who you serve and where, early on the page.",
+  "Make name, address, phone and hours match everywhere.",
+  "Reviews and mentions help most once the basics hold."
+ ],
+ "faq": [
+  [
+   "What does an AI assistant need to recommend a local business?",
+   "In my working model, it needs to be able to find the business, understand what it does and where, and see details that agree across sources."
+  ],
+  [
+   "Why do mismatched business details matter?",
+   "When sources disagree on name, address, phone or hours, an assistant choosing between sources has less reason to pick that business."
+  ],
+  [
+   "Does fixing these guarantee an AI recommendation?",
+   "No. It removes reasons to be skipped, but no one can guarantee a mention."
+  ]
+ ]
+}

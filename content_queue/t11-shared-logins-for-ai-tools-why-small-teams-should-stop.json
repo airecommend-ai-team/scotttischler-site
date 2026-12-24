@@ -1,0 +1,30 @@
+{
+ "slug": "shared-logins-for-ai-tools-why-small-teams-should-stop",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "One Login, Five People: Why Small Teams Should Stop Sharing AI Tool Accounts",
+ "desc": "Sharing one AI tool login across a team saves a little money and costs you control. What goes wrong and a simple way to fix it.",
+ "card": "One shared login feels thrifty. It also means you cannot tell who did what, or shut one person out.",
+ "body": "<p><strong>If five people share one AI tool login, you have one account you cannot control. Give each person their own seat, or at least treat the shared one as a risk you are choosing.</strong> I understand why teams share. Seats cost money. But the saving is small next to what you give up.</p><h2>What you lose with a shared login</h2><ul><li><strong>You cannot tell who did what.</strong> Every prompt, upload and connected app looks like the same person.</li><li><strong>You cannot remove one person.</strong> When someone leaves, the only way to shut them out is to change the password for everyone.</li><li><strong>The password travels.</strong> It ends up in texts, notes and browsers on personal devices.</li><li><strong>History is shared.</strong> Everyone can read everyone else's conversations, including the ones with customer details or payroll questions in them.</li><li><strong>Sign-in protection gets switched off.</strong> A second sign-in step is awkward when five people need the code, so teams turn it off.</li></ul><h2>What to do instead</h2><ol><li><strong>Count who really uses the tool.</strong> It is often fewer people than you think.</li><li><strong>Give those people their own seats</strong> on a team plan, signed in with their work email.</li><li><strong>Turn on the second sign-in step</strong> for every seat.</li><li><strong>Keep a short list</strong> of who has a seat and remove seats the day someone leaves.</li></ol><h2>If you must share for now</h2><p>Some tools make individual seats hard to justify for occasional users. If you share, do it on purpose:</p><ul><li>Keep the password in a password manager, not in a message thread.</li><li>Change it whenever anyone with access leaves.</li><li>Agree that nothing sensitive goes into the shared account.</li><li>Do not connect the shared account to email, files or the CRM.</li></ul><h2>The question I ask owners</h2><p>If this account did something you did not expect tomorrow, could you find out who was using it? If the honest answer is no, that is the reason to stop sharing. The cost of separate seats is known and small. The cost of not knowing is open-ended.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your setup, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "A shared AI login is an account you cannot control.",
+  "You lose the ability to see who did what or remove one person.",
+  "Give regular users their own seat with a second sign-in step.",
+  "Remove seats the day someone leaves.",
+  "If you must share, use a password manager and connect nothing sensitive."
+ ],
+ "faq": [
+  [
+   "Is it a problem to share one AI tool login across a team?",
+   "In my view yes. You cannot tell who did what, you cannot remove one person without changing the password for everyone, and everyone can read the shared history."
+  ],
+  [
+   "What should a small team do instead?",
+   "Give each regular user their own seat under a work email, turn on a second sign-in step, and keep a short list of who has access."
+  ],
+  [
+   "What if we have to share for now?",
+   "Keep the password in a password manager, change it when anyone leaves, keep sensitive material out, and do not connect the shared account to email, files or the CRM."
+  ]
+ ]
+}
