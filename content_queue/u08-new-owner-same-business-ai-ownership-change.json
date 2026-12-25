@@ -1,0 +1,30 @@
+{
+ "slug": "new-owner-same-business-ai-ownership-change",
+ "cat": "Entity Authority",
+ "read": "4 min read",
+ "title": "New Owner, Same Business: Telling AI About a Change of Ownership",
+ "desc": "After a sale, assistants can keep naming the old owner or treat the business as new. How I would publish an ownership change so it sticks.",
+ "card": "After a sale, assistants may keep naming the old owner. Here is how I would publish the change.",
+ "body": "<p><strong>When a business changes hands, AI assistants do not find out on their own. They keep repeating whatever the web still says, and for a long time the web still says the old owner.</strong> There are two ways this goes wrong. In one, the assistant keeps naming a founder who left. In the other, it treats the business as brand new and drops the years of history that made it trustworthy. Both are fixable, and the fix is mostly about saying the change plainly and in the same way everywhere.</p><h2>Why this is hard for a machine</h2><p>An assistant builds its picture of a business from many sources: your site, profiles, directories, old articles, reviews that mention people by name. A sale changes one fact, but those sources update at different speeds or not at all. With no clear statement to anchor on, the assistant has old pages that agree with each other and one new page that does not. In my read, agreement tends to win.</p><h2>Decide what stays the same</h2><p>Before you edit anything, write down what is continuing and what is changing.</p><ul><li><strong>Continuing:</strong> the name, the location, the phone number, the staff, the services, the founding date of the business.</li><li><strong>Changing:</strong> the owner, perhaps the legal entity, perhaps some policies.</li></ul><p>The more you can honestly keep the same, the easier it is for an assistant to see one business with a new chapter, not two businesses.</p><h2>Publish the change in plain words</h2><ol><li><strong>Update the About page.</strong> One clear paragraph: the business was founded by this person, and as of this date it is owned and run by that person. Keep the history. Do not erase the founder.</li><li><strong>Add a short news post.</strong> A dated announcement gives other sites something to link to and gives an assistant a source with a date on it.</li><li><strong>Update the people page.</strong> Add the new owner with a real bio. Move the former owner to a history note if they have left.</li><li><strong>Update structured data,</strong> if your site uses it, so the listed founder and current owner match the text.</li><li><strong>Fix the profiles.</strong> Business profile, main directories, social accounts, industry listings. Same wording each time.</li><li><strong>Ask for corrections.</strong> If a local article or association page names the old owner as current, a polite note often gets it fixed.</li></ol><h2>What not to do</h2><ul><li><strong>Do not wipe the old content.</strong> Deleting every mention of the founder removes the history that supports the business.</li><li><strong>Do not change the name, the number and the address at the same time as the owner</strong> unless you must. Each change is one more thing for the web to catch up on.</li><li><strong>Do not claim the old owner's personal credentials.</strong> Their awards and licenses were theirs. Say what the business holds now.</li></ul><h2>Reviews that name the old owner</h2><p>Leave them. They are real, and they belong to the business. New reviews that mention the current team will, over time, tell the newer story.</p><h2>Check your work</h2><p>Some weeks after the edits, ask a few assistants who owns the business and how long it has been open. Write down what each says. If the old name keeps coming back, look at which source it shows and start there. I would not promise a date to anyone.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on how an ownership change shows up in AI answers, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Assistants keep repeating the old owner until the web says otherwise.",
+  "Keep the name, location, number and history steady where you honestly can.",
+  "State the change in one dated, plain paragraph on the About page.",
+  "Use the same wording across profiles, directories and listings.",
+  "Do not erase the founder or claim their personal credentials."
+ ],
+ "faq": [
+  [
+   "Why does AI still name the previous owner of my business?",
+   "Because many older sources still name them, and an assistant tends to follow what most of its sources agree on until those sources are updated."
+  ],
+  [
+   "Should I delete mentions of the former owner?",
+   "In my view, no. Keep the history and state clearly who owns and runs the business now, with a date."
+  ],
+  [
+   "How long until assistants reflect the new owner?",
+   "It varies and I would not promise a date. Check after some weeks, see which source the old name comes from, and correct that source."
+  ]
+ ]
+}

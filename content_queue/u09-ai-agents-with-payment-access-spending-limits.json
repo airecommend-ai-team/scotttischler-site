@@ -1,0 +1,30 @@
+{
+ "slug": "ai-agents-with-payment-access-spending-limits",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Before an AI Agent Can Spend Your Money: Limits Worth Setting First",
+ "desc": "AI agents can now place orders and pay for things. The limits, approvals and separate card I would set up before giving one any payment access.",
+ "card": "An agent that can pay is an employee with a company card. Set the limits before you hand it over.",
+ "body": "<p><strong>An AI agent with access to a payment method should be treated like a new employee holding a company card: useful, and never without limits.</strong> Agents can now do more than answer. Some can fill in a checkout, renew a subscription, book travel or reorder supplies. That saves time. It also means a mistake is no longer a bad paragraph. It is a charge.</p><h2>Three ways it goes wrong</h2><ul><li><strong>It misunderstands you.</strong> You asked for a quote and it placed the order. You said the usual amount and it guessed.</li><li><strong>It gets tricked.</strong> A web page, an email or a document contains text written to steer the agent. The agent reads it as an instruction. This is the prompt injection problem, and I do not think anyone has fully solved it.</li><li><strong>It repeats.</strong> Something fails halfway, it tries again, and you pay for the same thing more than once.</li></ul><p>None of these need a criminal. Two of them are ordinary error at machine speed.</p><h2>The limits I would set first</h2><ol><li><strong>A separate card.</strong> Not the main business account. Use a card or virtual card with its own low limit, used only by the agent. If something goes wrong, you cancel one card and the damage has a ceiling.</li><li><strong>A per-purchase cap.</strong> Above a small amount you choose, the agent stops and asks.</li><li><strong>A list of approved sellers.</strong> The agent may buy from these vendors and no others. A new vendor needs a person.</li><li><strong>Approval before pay.</strong> For anything beyond routine reorders, the agent prepares the cart and a human presses the button. In my view this one step removes most of the risk while keeping most of the time saved.</li><li><strong>No stored main credentials.</strong> The agent does not get the banking login, and it does not get the ability to add a new payee or change where money is sent.</li><li><strong>Alerts on every charge.</strong> A text or email to a person each time that card is used.</li></ol><h2>What the agent should never do alone</h2><ul><li>Send a wire or bank transfer.</li><li>Change payment details for a vendor or an employee.</li><li>Buy gift cards.</li><li>Sign up for a recurring plan.</li><li>Act on a payment request that arrived by email, however normal it looks.</li></ul><p>Those are the moves that fraud usually runs through. Keeping them human-only costs little.</p><h2>Keep a record</h2><p>Make sure you can see what the agent did: what it was asked, what it looked at, what it bought. If the tool cannot show you that, I would not connect it to money. When something looks off, the record is how you find out whether it was a misunderstanding or something worse.</p><h2>Start small</h2><p>Give the agent one narrow job, such as reordering the same supplies from the same seller, with the cap and the alerts on. Watch it for a few cycles. Widen it only when it has earned that. This is the same way you would trust a person, and for the same reason.</p><h2>Ask the vendor</h2><ul><li>What happens if the agent is given a hidden instruction by a web page?</li><li>Can I require approval above an amount?</li><li>Can I restrict it to named sellers?</li><li>Who is responsible for a purchase made in error?</li></ul><p>That last one is a question for the contract and, where real money is involved, for your own attorney. I am not giving legal advice here.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on how an agent is connected to your payments, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An agent with payment access needs limits like any card holder.",
+  "Misunderstanding, trickery and repeats are the common failures.",
+  "Use a separate low-limit card, a per-purchase cap and approved sellers.",
+  "Keep transfers, payee changes and recurring plans human-only.",
+  "Start with one narrow job and widen only when it has earned it."
+ ],
+ "faq": [
+  [
+   "Is it safe to give an AI agent a payment method?",
+   "It can be reasonable with limits: a separate low-limit card, a per-purchase cap, approved sellers, alerts and human approval for anything beyond routine."
+  ],
+  [
+   "What should an AI agent never do without a person?",
+   "In my view: send transfers, change payment details, buy gift cards, start recurring plans, or act on a payment request that arrived by email."
+  ],
+  [
+   "Who is responsible if an agent buys the wrong thing?",
+   "That depends on your agreement with the vendor and seller. It is a question for the contract and your own attorney, not something I can answer as legal advice."
+  ]
+ ]
+}

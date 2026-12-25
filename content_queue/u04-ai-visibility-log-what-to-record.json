@@ -1,0 +1,30 @@
+{
+ "slug": "ai-visibility-log-what-to-record",
+ "cat": "Measurement",
+ "read": "4 min read",
+ "title": "Keep an AI Visibility Log: What to Write Down Each Time You Check",
+ "desc": "AI answers change and leave no history. A simple log of what you asked, where and what came back turns guesses into a record you can use.",
+ "card": "AI answers leave no history unless you keep one. A plain log turns impressions into evidence.",
+ "body": "<p><strong>If you check how AI assistants describe your business but do not write the results down, you are measuring with memory, and memory is kind to whatever you already believe.</strong> A simple log fixes that. It does not need software. A spreadsheet works. What matters is that you record the same things, the same way, every time.</p><h2>Why a log matters more here than in search</h2><p>With a search ranking, tools keep history for you. With an AI answer, there is no public record of what the assistant said to anyone last month. The answer is written fresh each time and then it is gone. If you do not capture it, nobody did. That is why I treat the log as the base of any measurement work I do.</p><h2>What to record every time</h2><ul><li><strong>The date.</strong></li><li><strong>The assistant.</strong> Which one, and which mode if it has more than one.</li><li><strong>The exact prompt.</strong> Word for word. Small changes in wording change the answer.</li><li><strong>Whether you were named.</strong> Yes or no.</li><li><strong>How you were named.</strong> Recommended, listed among others, or mentioned with a warning.</li><li><strong>Who else was named.</strong> These are your real competitors in that answer.</li><li><strong>The sources shown.</strong> Any links or citations the assistant displayed.</li><li><strong>Anything wrong.</strong> Bad hours, old address, a service you do not offer.</li><li><strong>The full answer.</strong> Paste the text or save a screenshot.</li></ul><h2>Rules that keep the log honest</h2><ol><li><strong>Use a fixed set of prompts.</strong> Pick the questions a real customer would ask and do not change them between checks. New prompts go in as new rows, not replacements.</li><li><strong>Ask each prompt more than once.</strong> Answers vary between runs. One run is an anecdote.</li><li><strong>Use a clean session.</strong> Sign out or use a fresh chat so the assistant is not leaning on what it knows about you.</li><li><strong>Check on a schedule.</strong> Same day each week or each month. Checking only when you feel worried gives you a log of your moods.</li><li><strong>Record the misses.</strong> The rows where you were not named are the most useful ones.</li></ol><h2>The second tab: what you changed</h2><p>Add a second sheet with the dates of anything you did. Rewrote the services page. Fixed the address on a directory. Got mentioned in a local article. Without this, you will see a change in the log and have no idea what might be behind it. Even with it, be careful. A change that follows your edit is not proof your edit caused it. Assistants update on their own schedule. I call it a lead, not a result, until the pattern holds across several checks.</p><h2>What the log gives you after a few months</h2><ul><li>Which prompts you tend to show up for and which you never do.</li><li>Which competitors keep appearing next to you.</li><li>Which sources the assistants lean on in your category.</li><li>Which wrong facts keep coming back, so you know what to correct at the source.</li></ul><p>None of that is a score, and I would be wary of anyone who turns it into a single number too quickly. It is a record. Decisions made from a record are better than decisions made from the last answer you happened to see.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on how you are tracking AI answers, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "AI answers leave no history unless you capture them yourself.",
+  "Record the date, assistant, exact prompt, who was named and the sources.",
+  "Keep a fixed prompt set and ask each prompt more than once.",
+  "Log what you changed on a second tab, with dates.",
+  "Treat a change after an edit as a lead, not proof."
+ ],
+ "faq": [
+  [
+   "What is an AI visibility log?",
+   "A simple record, such as a spreadsheet, of the prompts you asked each assistant, the date, whether your business was named, who else was named and the sources shown."
+  ],
+  [
+   "How often should I check AI answers about my business?",
+   "On a fixed schedule you can keep, such as weekly or monthly, using the same prompts each time."
+  ],
+  [
+   "Can the log prove what caused a change?",
+   "No. A change that follows your edit is a lead, not proof. Assistants update on their own schedule, so look for patterns across several checks."
+  ]
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "what-to-keep-out-of-your-chatbot-knowledge-base",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "What to Keep Out of Your Chatbot's Knowledge Base",
+ "desc": "A customer chatbot can repeat anything you load into it. The documents I would never upload, and how to check what yours already knows.",
+ "card": "A chatbot can repeat anything you load into it. Here is what I would never upload.",
+ "body": "<p><strong>Treat everything you load into a customer-facing chatbot as if it were printed on your website, because a determined visitor may be able to get the bot to repeat it.</strong> The knowledge base is the set of documents the bot draws on to answer. Owners often fill it by dragging in a whole shared folder. That is the mistake. The bot does not know which lines were meant for customers and which were meant for staff.</p><h2>How the leak happens</h2><p>Nobody has to hack anything. A visitor asks an unusual question, or asks the same thing several ways, and the bot reaches for the closest text it has. If that text is your internal pricing notes, that is what comes out. Instructions that tell the bot not to share certain things help, but I would not rely on them alone. People keep finding ways to talk bots past their instructions. The safe design is simple: if the bot must never say it, the bot should never have it.</p><h2>What I would keep out</h2><ul><li><strong>Internal pricing.</strong> Cost, margin, discount limits, what you will accept if a customer pushes.</li><li><strong>Customer records.</strong> Names, orders, notes, messages. A public bot does not need them to answer general questions.</li><li><strong>Staff information.</strong> Personal phone numbers, schedules, pay, anything from a personnel file.</li><li><strong>Passwords and keys.</strong> These turn up in old how-to documents more often than owners expect.</li><li><strong>Contracts and legal letters.</strong></li><li><strong>Complaint handling notes.</strong> The script for what to offer an unhappy customer is a script for getting the most out of you.</li><li><strong>Drafts and old versions.</strong> Last year's policy, a price list you replaced, a service you dropped.</li><li><strong>Anything about another customer or a vendor.</strong></li></ul><h2>What belongs in</h2><ul><li>Public hours, locations and contact routes.</li><li>Services and what is included.</li><li>Published prices, if you publish them.</li><li>Policies you would hand to any customer: returns, cancellations, booking.</li><li>Answers to common questions, written for the customer.</li></ul><p>My test is one question. Would I be fine seeing this sentence quoted in a public review? If not, it stays out.</p><h2>Check what your bot knows today</h2><ol><li><strong>Open the knowledge base and read the file list.</strong> Not the summaries. The actual files.</li><li><strong>Remove whole-folder uploads.</strong> Replace them with documents written for the bot.</li><li><strong>Ask it awkward questions.</strong> What is your lowest price? What do you do when someone complains? Who is the manager and what is their number? Note anything it should not have said.</li><li><strong>Ask about things you no longer offer.</strong> Old content is a common source of wrong answers.</li><li><strong>Repeat after every upload.</strong></li></ol><h2>When the bot needs private data to do its job</h2><p>Some bots look up an order or a booking. That is a different design. The bot should fetch one customer's record after that customer has proved who they are, and nothing more. If your vendor cannot explain how that check works in plain words, I would slow down before turning it on.</p><p>A lean knowledge base also gives better answers. The bot has less to confuse itself with.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on what your chatbot has been given, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "A chatbot may repeat anything in its knowledge base.",
+  "If the bot must never say it, the bot should never have it.",
+  "Keep out internal pricing, customer records, staff details and passwords.",
+  "Load only what you would hand to any customer.",
+  "Test with awkward questions after every upload."
+ ],
+ "faq": [
+  [
+   "Can a customer chatbot leak internal documents?",
+   "It can repeat text from documents loaded into its knowledge base if a visitor's question pulls that text up, so internal material should not be loaded at all."
+  ],
+  [
+   "Are instructions telling the bot not to share something enough?",
+   "I would not rely on them alone. People find ways to talk bots past instructions, so the safer design is to keep sensitive material out."
+  ],
+  [
+   "How do I check what my chatbot knows?",
+   "Read the actual file list in the knowledge base, remove whole-folder uploads, and ask the bot awkward questions about pricing, complaints and staff."
+  ]
+ ]
+}

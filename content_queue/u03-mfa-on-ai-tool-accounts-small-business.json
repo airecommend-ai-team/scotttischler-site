@@ -1,0 +1,30 @@
+{
+ "slug": "mfa-on-ai-tool-accounts-small-business",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Turn On Two-Step Sign-In for Your AI Tools Before Anything Else",
+ "desc": "An AI account holds prompts, files and connections to other systems. Why I put two-step sign-in first on the list for a small business.",
+ "card": "Your AI account holds more than chats. Two-step sign-in is the first thing I would switch on.",
+ "body": "<p><strong>If I could change one setting on a small business's AI tools, it would be two-step sign-in on every account.</strong> A password alone protects an account only until that password is guessed, reused or handed over to a fake login page. A second step means a stolen password is not enough on its own. That is my opinion on where to start, not a promise that it stops every attack.</p><h2>Why an AI account is worth protecting</h2><p>People think of an AI assistant as a chat window. Look at what actually sits behind the login:</p><ul><li><strong>History.</strong> Every prompt your team typed, which may include customer names, contracts, pricing and drafts of sensitive letters.</li><li><strong>Files.</strong> Documents that were uploaded for a summary and never deleted.</li><li><strong>Connections.</strong> Links to email, calendars, shared drives or your customer system, if someone set those up.</li><li><strong>Automations.</strong> Workflows that can send messages or change records on your behalf.</li></ul><p>Someone who gets into that account does not need to break into anything else. The account is already holding the keys.</p><h2>What two-step sign-in does</h2><p>After the password, the service asks for a second proof. It might be a code from an app on your phone, a prompt you approve, or a physical security key. An attacker with your password, sitting somewhere else, does not have that second thing.</p><p>Not all second steps are equal. My read is that an authenticator app or a security key is stronger than a code sent by text message. But a text code is far better than nothing. Do not let the search for the best option delay the good one.</p><h2>How to roll it out in a small team</h2><ol><li><strong>List the AI tools in use.</strong> Include the ones people signed up for on their own.</li><li><strong>Turn it on for the owner and admin accounts first.</strong> Those can change settings, billing and access for everyone else.</li><li><strong>Then everyone.</strong> If the tool lets an admin require it, require it. If not, check each person.</li><li><strong>Save the recovery codes.</strong> Print them or store them in your password manager. A lost phone should not lock you out of your own business.</li><li><strong>Cover the email account too.</strong> Whoever controls the email can reset the passwords for everything else.</li></ol><h2>The objections I hear</h2><p><strong>It is annoying.</strong> For a day or two. Most services remember a trusted device, so the extra step shows up far less often than people fear.</p><p><strong>We are too small to be a target.</strong> As I understand it, a lot of account theft is automated. Nobody chose you. A program tried a leaked password and it worked.</p><p><strong>We share one login.</strong> That is a separate problem, and two-step sign-in makes it obvious. Give each person their own account.</p><h2>One warning</h2><p>A second step can still be talked out of someone. If a caller or a message asks for a sign-in code, the answer is no, every time, no matter who they say they are. Teach that one sentence along with the setting.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on how your AI accounts are set up, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An AI account holds history, files, connections and automations.",
+  "Two-step sign-in means a stolen password is not enough on its own.",
+  "Start with owner and admin accounts, then require it for everyone.",
+  "Save recovery codes and protect the email account as well.",
+  "Never give a sign-in code to a caller or a message."
+ ],
+ "faq": [
+  [
+   "Why does an AI tool account need two-step sign-in?",
+   "Because the account can hold prompt history, uploaded files and connections to email or other systems, so a stolen password alone could expose a lot."
+  ],
+  [
+   "Which second step should a small business use?",
+   "My read is that an authenticator app or security key is stronger than a text code, but a text code is still far better than no second step."
+  ],
+  [
+   "Does two-step sign-in stop every attack?",
+   "No. It makes a stolen password much less useful, but people can still be tricked into handing over a code, so training matters too."
+  ]
+ ]
+}

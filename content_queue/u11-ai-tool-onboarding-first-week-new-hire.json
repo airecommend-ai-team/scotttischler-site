@@ -1,0 +1,30 @@
+{
+ "slug": "ai-tool-onboarding-first-week-new-hire",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "A New Hire's First Week With AI Tools: What to Cover Before They Log In",
+ "desc": "New employees bring their own AI habits. A first-week walkthrough of accounts, data rules and who to ask keeps those habits from becoming risk.",
+ "card": "New hires arrive with their own AI habits. A short first-week walkthrough sets yours.",
+ "body": "<p><strong>The cheapest moment to set safe AI habits is a new hire's first week, before they have built a workflow around tools you never approved.</strong> Most small businesses hand over a laptop and an email address and say nothing about AI. The new person then does what they did at their last job, or at school, or at home. That might be fine. You just do not know, and neither do they.</p><h2>Why the first week matters</h2><p>People are open to rules on day one in a way they are not three months later. Nobody feels accused. It is simply how things are done here. Wait until there is a problem, and the same conversation sounds like a reprimand.</p><h2>What to cover, in order</h2><ol><li><strong>Which tools we use.</strong> Name them. Say what each one is for. If the list is short, good.</li><li><strong>Their own account.</strong> Each person gets their own login on a company email address. No borrowing a coworker's, no using a personal account for company work.</li><li><strong>Two-step sign-in.</strong> Set it up together, on the spot, and save the recovery codes.</li><li><strong>What never goes in.</strong> Give examples from your business, not a general warning. Customer names with account details. Payroll. Health or legal information. Passwords. Unreleased prices.</li><li><strong>What is fine.</strong> People need the yes list as much as the no list. Drafting a reply with the names removed. Summarizing a public article. Brainstorming.</li><li><strong>Checking the output.</strong> The tool can be confidently wrong. Anything that goes to a customer gets read by a person first, and facts get checked.</li><li><strong>New tools.</strong> If they find something useful, they ask before signing up. Tell them who to ask and that the answer is often yes.</li><li><strong>Mistakes.</strong> If something sensitive gets pasted, or a strange link gets clicked, they say so right away. No penalty for speaking up fast.</li></ol><h2>Make it a page, not a speech</h2><p>Put those eight points on one page. Walk through it in person, then have the new hire sign and date it. I do not see that as paperwork for its own sake. It shows the conversation happened, and it gives them something to look at later when they are unsure.</p><h2>Set access to match the job</h2><ul><li>Give the lowest level of access that lets them do the work.</li><li>Do not connect the AI tool to shared drives or email on their behalf until there is a reason.</li><li>Write down what you gave them. That list is what you will use on the day they leave.</li></ul><h2>Ask what they already use</h2><p>This is the part owners skip. Ask the new person which AI tools they like and how they use them. You will learn what is out there, and now and then you will find a better tool than the one you have. It also tells them their experience counts, which makes them more likely to come to you later.</p><h2>Check in after a month</h2><p>A short conversation. What has been useful? What has been confusing? Has anything come up that the page did not cover?</p><p>None of this takes long. The whole walkthrough can fit inside a coffee. What it replaces is finding out, much later, that someone has been doing company work in a personal account since their second day.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on how you bring new staff onto AI tools, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "The first week is the cheapest time to set AI habits.",
+  "Give each new hire their own account with two-step sign-in.",
+  "Use examples from your own business for what never goes in.",
+  "Tell them who to ask about new tools and make mistakes safe to report.",
+  "Write down the access you granted so you can remove it later."
+ ],
+ "faq": [
+  [
+   "What should a new employee be told about AI tools?",
+   "Which tools the business uses, that they get their own account, what data never goes in, that output must be checked, and who to ask about new tools."
+  ],
+  [
+   "Why cover AI rules in the first week?",
+   "Because people accept rules as normal on day one, before they have built habits around tools the business never approved."
+  ],
+  [
+   "Does a signed AI page protect the business legally?",
+   "I cannot give legal advice. In practical terms it shows the conversation happened and gives the employee a reference."
+  ]
+ ]
+}

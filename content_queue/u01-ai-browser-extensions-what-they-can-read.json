@@ -1,0 +1,30 @@
+{
+ "slug": "ai-browser-extensions-what-they-can-read",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "AI Browser Extensions: What They Can Read While Your Team Works",
+ "desc": "An AI helper in the browser may be able to read every page an employee opens. How I decide which extensions a small business should allow.",
+ "card": "An AI extension can often read every page a staff member opens. Here is how I decide what to allow.",
+ "body": "<p><strong>An AI browser extension can often read whatever is on the page in front of it, and that includes your customer records, your banking screen and your email.</strong> That is how these helpers do their job: to summarize or rewrite a page, they have to see it. My read is that most small businesses never decide who gets to install one. Employees add them on their own, one at a time, and nobody keeps a list.</p><h2>Why this is different from a normal app</h2><p>A normal app sees what you put into it. A browser extension sits inside the browser and may see every tab, depending on the permission it was given at install. When that extension sends page content to an outside service for processing, your data has left the building, even though nobody copied or pasted anything.</p><p>I am not saying these tools are bad. Many are useful and run by careful companies. I am saying the permission screen at install is a business decision, and it is usually made in a few seconds by whoever wanted a shortcut that day.</p><h2>What I look at before allowing one</h2><ul><li><strong>Who makes it.</strong> Can I find a real company, a privacy policy and a way to reach support?</li><li><strong>What it asks to read.</strong> All sites, or only the sites where it is needed? Only when clicked, or all the time?</li><li><strong>Where the content goes.</strong> Does the policy say what is stored, for how long, and whether it is used to train anything?</li><li><strong>Whether there is a business plan.</strong> Business plans often come with controls and terms a free personal version does not have.</li></ul><h2>A simple rule set for a small team</h2><ol><li><strong>Keep a short approved list.</strong> A handful of extensions the owner or manager has looked at. Everything else is a request, not a default.</li><li><strong>Limit site access.</strong> Where the browser allows it, set the extension to run only when clicked, or only on named sites.</li><li><strong>Separate the sensitive work.</strong> Do banking, payroll and patient or client records in a browser profile with no extensions at all.</li><li><strong>Review on a schedule.</strong> Look at what is installed on each work computer and remove what nobody uses. Extensions change owners and change behavior after updates.</li></ol><h2>What to tell your team</h2><p>Keep it plain. An extension that can read the page can read the customer on the page. Ask before you add one. If you already added one, tell me which, and nobody is in trouble. The goal is a list, not a punishment. People hide tools when they expect to be scolded, and hidden tools are the ones that hurt you.</p><h2>Where to start this week</h2><p>Open the extensions screen on your own browser first. Count what is there, and ask yourself whether you remember installing each one. If there is one you cannot explain, remove it, then do the same on the computers that handle money and customer data.</p><p>None of this makes a business breach-proof. It closes a door most people do not know is open.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on the AI tools your team uses, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An AI extension can often read every page an employee opens.",
+  "The install permission screen is a business decision, not a shortcut.",
+  "Keep a short approved list and treat everything else as a request.",
+  "Do banking, payroll and client records in a profile with no extensions.",
+  "Review installed extensions on a schedule and remove what nobody uses."
+ ],
+ "faq": [
+  [
+   "Can an AI browser extension read my customer data?",
+   "It may. Many extensions can read the content of pages you open, depending on the permission granted at install, and that can include customer records shown in the browser."
+  ],
+  [
+   "Should a small business ban AI browser extensions?",
+   "In my view a short approved list works better than a ban. People hide tools when they expect to be scolded, and hidden tools carry more risk."
+  ],
+  [
+   "What is the simplest safeguard?",
+   "Do sensitive work such as banking and payroll in a browser profile with no extensions, and limit other extensions to run only when clicked."
+  ]
+ ]
+}

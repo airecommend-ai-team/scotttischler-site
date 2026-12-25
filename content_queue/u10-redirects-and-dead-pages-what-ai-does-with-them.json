@@ -1,0 +1,30 @@
+{
+ "slug": "redirects-and-dead-pages-what-ai-does-with-them",
+ "cat": "Technical",
+ "read": "4 min read",
+ "title": "Dead Links and Redirects: What Happens When AI Follows an Old Address",
+ "desc": "Assistants cite page addresses they learned earlier. If those addresses now fail, the visitor and the citation are lost. How to keep them alive.",
+ "card": "An assistant may send people to an address you deleted. Here is how to keep old addresses working.",
+ "body": "<p><strong>When you delete or rename a page without a redirect, every place that points to the old address now leads to an error, and that can include the links AI assistants show to people.</strong> An assistant may have learned that address some time ago, or found it on another site that still links to it. If the address fails, the visitor lands on nothing. My read is that, over time, a source that keeps failing gives a system less reason to use it.</p><h2>How pages go dead without anyone noticing</h2><ul><li>A redesign changes every address on the site.</li><li>A service page is renamed to something that sounds better.</li><li>Blog posts are cleaned out in bulk.</li><li>The site moves to a new platform that builds addresses differently.</li><li>A file, such as a price sheet or guide, is replaced with a new file name.</li></ul><p>In each case the owner sees a site that works, because they are clicking the new menu. The broken paths are the ones coming in from outside.</p><h2>What a redirect does</h2><p>A redirect tells any visitor, human or machine, that the page has moved and sends them to the new address. A permanent redirect says this is the new home for good. It keeps the old address useful instead of turning it into a dead end.</p><h2>Rules I follow</h2><ol><li><strong>Redirect to the closest match.</strong> The old page about roof repair goes to the new page about roof repair, not to the home page. Sending everything to the home page answers nobody's question.</li><li><strong>One hop.</strong> Old address to new address. Chains of redirects from several redesigns slow things down and sometimes break.</li><li><strong>Keep them in place.</strong> Old links live on other sites for years. I would leave redirects up as long as the site exists.</li><li><strong>If a page is truly gone, say so.</strong> When there is no replacement, a clear not-found page with links to related content is more honest than a redirect to something unrelated.</li><li><strong>Do not show a not-found message on a page that reports success.</strong> Some sites display an error to people while telling machines the page is fine. That sends mixed signals.</li></ol><h2>Find what is already broken</h2><ul><li><strong>Search tools.</strong> The free webmaster tools from the major search engines list addresses that returned errors.</li><li><strong>Server logs or analytics.</strong> Look for visits that ended on the not-found page and note the addresses requested.</li><li><strong>Your own old material.</strong> Email signatures, printed codes, social bios, directory listings, old newsletters.</li><li><strong>Ask the assistants.</strong> Ask a few of them about your business and click every link they show.</li></ul><h2>Before the next redesign</h2><p>Make a list of every current address before anything changes. A spreadsheet with the old address in one column and the new one in the next is enough. Hand it to whoever builds the site and make redirects part of the job, checked before launch. In my read, this is the step that gets skipped.</p><h2>Stop renaming for no reason</h2><p>An address that has been in place for years has links, history and familiarity behind it. Change the words on the page as often as you like. Change the address only when you must.</p><p>Working redirects do not earn you a citation. They keep you from throwing away the ones you already have.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on your redirects before or after a redesign, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Deleted or renamed pages break links that assistants may still show.",
+  "Redirect each old address to its closest matching new page.",
+  "Keep redirects to one hop and leave them in place.",
+  "Check search tools, logs and assistant citations for broken addresses.",
+  "List every address before a redesign and make redirects part of the job."
+ ],
+ "faq": [
+  [
+   "What happens when an AI assistant links to a page I deleted?",
+   "The visitor lands on an error unless a redirect sends them to the new address, so the visit is lost."
+  ],
+  [
+   "Should every old page redirect to the home page?",
+   "No. Redirect to the closest matching page. If nothing matches, a clear not-found page with related links is more honest."
+  ],
+  [
+   "How do I find broken addresses on my site?",
+   "Use the free webmaster tools from the major search engines, check logs or analytics for not-found visits, and click the links assistants show for your business."
+  ]
+ ]
+}

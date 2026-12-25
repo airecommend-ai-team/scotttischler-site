@@ -1,0 +1,30 @@
+{
+ "slug": "fake-ai-tools-and-lookalike-downloads",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Fake AI Tools and Lookalike Downloads: How a Small Team Gets Caught",
+ "desc": "Scammers dress up bad software as popular AI tools. The signs I look for and a simple rule for how a small team should install anything.",
+ "card": "Bad software now wears the costume of a popular AI tool. Here are the signs I look for.",
+ "body": "<p><strong>The easiest way to get bad software onto a work computer right now is to call it an AI tool.</strong> People are curious, the real products change fast, and nobody is sure what the official app is supposed to look like. Scammers use that confusion. They build a page or an ad that looks like a well-known assistant, and the download behind it is something else. This is my read of how the pattern works, not a count of how often it happens.</p><h2>How people land on the fake</h2><ul><li><strong>An ad above the search results.</strong> Someone searches for a tool by name and clicks the first thing they see.</li><li><strong>A social post or video.</strong> It promises a free version, an unlocked version, or early access.</li><li><strong>An email that looks like an invitation.</strong> Your account is ready. Download the desktop app.</li><li><strong>A browser extension with a familiar name.</strong> Close to the real one, not quite the same.</li></ul><h2>What the fake can do</h2><p>It depends on what it is. Some steal the passwords saved in a browser. Some watch what is typed. Some open a door so someone else can come back later. On a small business computer, that same browser is often signed in to the bank, the email and the customer system. One bad install by one curious employee can reach all of it.</p><h2>Signs I look for</h2><ol><li><strong>The address.</strong> Is it the company's real domain, typed by hand or saved from before? Or a near miss with an extra word?</li><li><strong>The offer.</strong> Free access to a paid tool, a version nobody else has, a limited-time unlock. If it sounds like a favor from a stranger, stop.</li><li><strong>The file.</strong> A tool that normally runs in a browser suddenly wants you to install something.</li><li><strong>The pressure.</strong> Download now, spots are limited, your access expires today.</li><li><strong>The permissions.</strong> It asks to turn off security software or to be given admin rights for no clear reason.</li></ol><h2>One rule for a small team</h2><p>Nobody installs a new tool from an ad, an email link or a social post. Ever. If someone wants a tool, they go to the maker's own site by typing the address, or they use the official app store for the device, or they ask the person who handles IT. That one habit removes most of the paths above.</p><p>Back it up with settings where you can:</p><ul><li>Staff accounts on work computers should not have admin rights for daily use.</li><li>Keep the operating system and browser updating on their own.</li><li>Keep security software on. A tool that asks you to turn it off has answered the question.</li><li>Do not save bank and payroll passwords in the browser. Use a password manager.</li></ul><h2>If someone already clicked</h2><p>Make it safe to say so. The person who reports a mistake in the first hour is doing you a favor. Then:</p><ol><li>Disconnect that computer from the network.</li><li>From a different device, change the passwords for email, banking and anything else that computer was signed in to.</li><li>Sign out of all sessions where the service offers that.</li><li>Get someone qualified to check the machine before it goes back into use.</li></ol><p>Curiosity about new tools is a good trait in a team. Give it one safe route and close the others.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on how your team installs new tools, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Bad software is often dressed up as a popular AI tool.",
+  "Ads, social posts and email invitations are the common paths.",
+  "Check the address, the offer, the file, the pressure and the permissions.",
+  "Install only from the maker's own site or an official app store.",
+  "Make it safe for staff to report a bad click right away."
+ ],
+ "faq": [
+  [
+   "How do fake AI tools reach small businesses?",
+   "Commonly through ads above search results, social posts promising free or unlocked versions, invitation emails and lookalike browser extensions."
+  ],
+  [
+   "How can my team avoid a fake AI download?",
+   "Never install from an ad, email link or social post. Go to the maker's own site by typing the address, or use the official app store."
+  ],
+  [
+   "What should we do if someone installed one?",
+   "Disconnect the computer, change passwords from a different device, sign out of all sessions, and have someone qualified check the machine."
+  ]
+ ]
+}

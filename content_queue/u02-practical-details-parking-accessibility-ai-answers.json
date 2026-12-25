@@ -1,0 +1,30 @@
+{
+ "slug": "practical-details-parking-accessibility-ai-answers",
+ "cat": "Local",
+ "read": "4 min read",
+ "title": "Parking, Stairs and Wait Times: The Practical Details AI Gets Asked About",
+ "desc": "People ask assistants where to park and whether there are stairs. If your site never says, the assistant guesses or skips you. How to fix it.",
+ "card": "Customers ask assistants where to park and whether there are stairs. If your site never says, someone else's guess fills the gap.",
+ "body": "<p><strong>If your website does not state the practical details of visiting you, an AI assistant will either leave them out, borrow them from a stranger's review, or describe a competitor who did write them down.</strong> It is a gap I notice on a lot of local business sites. The owner knows where to park and which door to use. It has never occurred to them that it needs to be written anywhere.</p><h2>The questions people really ask</h2><p>When someone asks an assistant about a local business, the follow-up questions are rarely about your mission statement. They sound like this:</p><ul><li>Is there parking, and is it free?</li><li>Can I get in with a wheelchair or a stroller?</li><li>Do I need an appointment or can I walk in?</li><li>How long does a visit usually take?</li><li>Can I bring my kids, or my dog?</li><li>Do they take cards?</li></ul><p>These are the details that decide whether a person actually comes. An assistant that cannot find them has less to say about you, and in my experience it leans toward the business it can describe more fully.</p><h2>Where the answers come from when you stay silent</h2><p>If you do not publish the answer, the assistant may still give one. It can come from an old review, a directory field somebody filled in years ago, or a photo caption. That answer may be wrong, and you will not know it is being repeated. I would rather be the source than be corrected by one.</p><h2>How to write a visit section</h2><p>Add a short section called something like Visiting Us or Before You Come to your location page. Use plain sentences, not icons.</p><ol><li><strong>Parking.</strong> Where it is, whether it costs anything, and what to do when the lot is full.</li><li><strong>Getting in.</strong> Which entrance, whether there are steps, whether there is a ramp or an elevator.</li><li><strong>Booking.</strong> Appointment only, walk-ins welcome, or both, and how to book.</li><li><strong>Timing.</strong> How long a typical first visit takes, in your own honest words.</li><li><strong>Payment.</strong> What you accept.</li><li><strong>Who can come along.</strong> Children, pets, a support person.</li></ol><h2>Keep it true</h2><p>Write what is real today, not what you hope for. If the ramp is around the back, say so. If parking is hard on weekday afternoons, say that too and give the workaround. A plain, slightly unflattering fact earns more trust than a polished line that falls apart when the customer arrives.</p><h2>Match it everywhere</h2><p>Once the section is on your site, carry the same facts into your business profile and the main directories. Many of them have fields for accessibility, parking and payment. When the answers agree across places, an assistant has more reason to repeat them with confidence. When they disagree, it has a reason to hedge.</p><h2>A quick test</h2><p>Ask an assistant the six questions above about your own business. Note where it says it does not know, and where it answers with something you never wrote. Those are your first edits.</p><p>This does not guarantee a recommendation. It gives the assistant true things to say about you, which is where a recommendation starts.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on what assistants say about your location, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "People ask assistants practical visit questions before they choose.",
+  "If you stay silent, old reviews and directory fields answer for you.",
+  "Add a plain-text visit section to your location page.",
+  "Write what is true today, including the awkward parts.",
+  "Carry the same facts into your profile and directories."
+ ],
+ "faq": [
+  [
+   "Why should a local business publish parking and accessibility details?",
+   "Because people ask assistants those questions, and if your site does not answer, the assistant may leave you out or repeat someone else's guess."
+  ],
+  [
+   "Where should practical visit details go?",
+   "In a short plain-text section on your location page, and in the matching fields of your business profile and main directories."
+  ],
+  [
+   "Does adding these details guarantee an AI recommendation?",
+   "No. It gives the assistant accurate things to say about you, which helps, but no one can guarantee a mention."
+  ]
+ ]
+}

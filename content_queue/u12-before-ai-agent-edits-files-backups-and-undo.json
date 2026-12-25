@@ -1,0 +1,30 @@
+{
+ "slug": "before-ai-agent-edits-files-backups-and-undo",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Before an AI Agent Can Edit or Delete Your Files: Backups and an Undo Plan",
+ "desc": "An AI agent with write access can change or remove files faster than anyone notices. The backup and undo steps I would have in place first.",
+ "card": "An agent with write access can change a lot before anyone notices. Have the undo ready first.",
+ "body": "<p><strong>Before you let an AI agent change, move or delete anything in your files, make sure you can put it all back.</strong> Reading is one level of risk. Writing is another. An agent that can only read your shared drive can, at worst, see something it should not. An agent that can write can rename a folder of contracts, overwrite the current price sheet with an old one, or clean up files it decided were duplicates. It will do that quickly and without hesitation, because that is what it was built for.</p><h2>How it tends to go wrong</h2><ul><li><strong>A loose instruction.</strong> Tidy up this folder means one thing to you and something broader to the agent.</li><li><strong>A wrong match.</strong> Two customers with similar names. Two files with the same title.</li><li><strong>A hidden instruction.</strong> Text inside a document or email that the agent reads and treats as a command.</li><li><strong>A loop.</strong> The agent repeats a change across every file when you meant one.</li></ul><p>These are the ordinary ways any automation fails. The difference is how much ground an agent can cover before a person looks.</p><h2>What I would have in place first</h2><ol><li><strong>A backup the agent cannot touch.</strong> If the agent can reach the backup with the same access, one mistake can damage both. Keep a copy somewhere separate, under a different login.</li><li><strong>Version history turned on.</strong> Many file services keep earlier versions of a document. Check that yours does, and for how long.</li><li><strong>A working recycle bin.</strong> Confirm deleted files are held for a period and that you know how to get them back.</li><li><strong>A restore test.</strong> Pick one file. Delete it. Bring it back. If you have never done this, you do not yet know that your backup works.</li><li><strong>A way to stop it.</strong> Know where the off switch is: how to pause the agent and how to revoke its access, and who is allowed to do that.</li></ol><h2>Narrow what it can write to</h2><ul><li>Give it one folder to work in, not the whole drive.</li><li>Let it create and edit before you let it delete. Many tasks never need delete.</li><li>Have it work on copies and put results in a review folder. A person moves them into place.</li><li>Keep finance, legal and personnel folders outside its reach unless there is a specific, agreed reason.</li></ul><h2>Ask for a preview</h2><p>Where the tool allows it, have the agent list what it plans to change before it changes anything. Rename these files. Move those. Delete these. Read the list. This single habit catches most loose-instruction errors, and it takes a minute.</p><h2>Keep the log</h2><p>You want a record of what the agent changed and when. If the tool cannot give you that, you will be reconstructing events from memory on a bad day. I would treat a missing activity log as a reason not to grant write access.</p><h2>When something does go wrong</h2><ol><li>Pause the agent and revoke its access.</li><li>Use the log to find what changed.</li><li>Restore from version history or the separate backup.</li><li>Work out which instruction or input led to it before turning the agent back on.</li></ol><p>Agents that can act on your files are a real help. The point is not to avoid them. It is to make every action one you can reverse.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on what your AI agents are allowed to change, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Write access is a bigger risk than read access.",
+  "Keep a backup the agent cannot reach, under a different login.",
+  "Test a restore before you trust the backup.",
+  "Limit the agent to one folder and hold back delete rights.",
+  "Ask for a preview of planned changes and keep an activity log."
+ ],
+ "faq": [
+  [
+   "What should be in place before an AI agent can edit files?",
+   "A separate backup the agent cannot reach, version history, a working recycle bin, a tested restore and a known way to pause the agent."
+  ],
+  [
+   "Should an AI agent be allowed to delete files?",
+   "In my view, only when a task truly needs it. Many tasks work with create and edit rights alone, with a person handling removal."
+  ],
+  [
+   "What do I do if an agent changes the wrong files?",
+   "Pause it and revoke access, use the activity log to see what changed, restore from version history or backup, and find the cause before turning it back on."
+  ]
+ ]
+}

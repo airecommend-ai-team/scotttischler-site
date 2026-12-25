@@ -1,0 +1,30 @@
+{
+ "slug": "who-this-is-not-for-section-ai-fit",
+ "cat": "Content",
+ "read": "4 min read",
+ "title": "Say Who You Are Not For: The Section That Helps AI Match You Correctly",
+ "desc": "Most sites claim to serve everyone. Stating who you are not a fit for gives an assistant the edges it needs to match you to the right person.",
+ "card": "Sites that claim to serve everyone give an assistant nothing to match on. State your edges.",
+ "body": "<p><strong>A short, honest section on who your business is not a good fit for can do more to help an AI assistant match you to the right customer than another paragraph of praise for yourself.</strong> That sounds backwards. Here is my reasoning. When a person asks an assistant for a recommendation, they describe their situation: their budget, their size, their deadline, their problem. The assistant is trying to match that situation to a business. A site that says we serve everyone gives it nothing to match on.</p><h2>Why edges help</h2><p>Think about how a good referral works between people. Nobody says she is great for everybody. They say she is the one you want for a small kitchen on a tight budget, and not the one for a full rebuild. The limit is what makes the recommendation believable. My read is that assistants lean the same way. Specific claims with clear boundaries are easier to repeat with confidence than broad ones.</p><h2>What it protects you from</h2><ul><li><strong>Bad-fit leads.</strong> People sent to you for work you do not want or cannot do well.</li><li><strong>Wrong descriptions.</strong> An assistant filling in your limits with a guess.</li><li><strong>Disappointed reviews.</strong> Many poor reviews come from a mismatch, not from bad work.</li></ul><h2>How to write it</h2><p>Put it on your main service page and call it something plain, such as Who We Are a Good Fit For, followed by Who We Are Not the Right Fit For. Keep both lists short.</p><ol><li><strong>Name the job size.</strong> We take projects of this kind. We do not take that kind.</li><li><strong>Name the customer type.</strong> Homeowners, not commercial sites. Established firms, not day-one startups. Whatever is true.</li><li><strong>Name the area.</strong> Where you travel and where you do not.</li><li><strong>Name the timing.</strong> If you book weeks out, say rush jobs are not your strength.</li><li><strong>Name the price position without a lecture.</strong> If you are not the lowest-cost option, say so, and say what the customer gets instead.</li><li><strong>Point them somewhere.</strong> If you are not the fit, say what kind of provider is. That one generous line reads as confidence.</li></ol><h2>Mistakes I see</h2><ul><li><strong>The fake limit.</strong> We are not for people who do not care about quality. That is a boast dressed up as a boundary. Readers see through it, and I expect machines pick up nothing useful from it.</li><li><strong>The insult.</strong> Do not describe the people you turn away as cheap or difficult. Describe the need, not the person.</li><li><strong>The contradiction.</strong> If this section says no small jobs and your booking page offers a small job, you have made things worse.</li></ul><h2>Keep it current</h2><p>Limits change. You hire, you add a service, you stop travelling to one town. Put a reminder on your calendar to reread this section when the business changes. An old limit that an assistant keeps repeating will quietly send away work you now want.</p><h2>A quick test</h2><p>Ask an assistant who your business is best for and who should look elsewhere. If the answer is vague, or wrong, your site has not told it. Write the section, give it some weeks, and ask again.</p><p>I cannot promise this changes any one answer. I can say that being clear about your edges costs nothing and helps the humans who read the page too.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want a second set of eyes on how your service pages describe your fit, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Assistants match a person's situation to a business, so edges help.",
+  "A site that claims to serve everyone gives nothing to match on.",
+  "State job size, customer type, area, timing and price position.",
+  "Avoid fake limits, insults and contradictions with other pages.",
+  "Reread the section whenever the business changes."
+ ],
+ "faq": [
+  [
+   "Why would a business say who it is not for?",
+   "Because clear limits make a recommendation easier to match and more believable, for people and, in my read, for AI assistants."
+  ],
+  [
+   "Where should a not-a-fit section go?",
+   "On the main service page, next to a short list of who you are a good fit for."
+  ],
+  [
+   "Will this guarantee better AI recommendations?",
+   "No. It gives assistants clearer information to match on, but no one can guarantee how a given answer comes out."
+  ]
+ ]
+}
