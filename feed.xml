@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>AI Browser Extensions: What They Can Read While Your Team Works</title>
+      <link>https://scotttischler.dev/articles/ai-browser-extensions-what-they-can-read.html</link>
+      <guid>https://scotttischler.dev/articles/ai-browser-extensions-what-they-can-read.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>An AI helper in the browser may be able to read every page an employee opens. How I decide which extensions a small business should allow.</description>
+    </item>
+    <item>
+      <title>Parking, Stairs and Wait Times: The Practical Details AI Gets Asked About</title>
+      <link>https://scotttischler.dev/articles/practical-details-parking-accessibility-ai-answers.html</link>
+      <guid>https://scotttischler.dev/articles/practical-details-parking-accessibility-ai-answers.html</guid>
+      <category>Local</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>People ask assistants where to park and whether there are stairs. If your site never says, the assistant guesses or skips you. How to fix it.</description>
+    </item>
+    <item>
       <title>One Login, Five People: Why Small Teams Should Stop Sharing AI Tool Accounts</title>
       <link>https://scotttischler.dev/articles/shared-logins-for-ai-tools-why-small-teams-should-stop.html</link>
       <guid>https://scotttischler.dev/articles/shared-logins-for-ai-tools-why-small-teams-should-stop.html</guid>

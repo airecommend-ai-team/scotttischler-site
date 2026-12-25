@@ -14,6 +14,31 @@
   </url>
 
   <url>
+    <loc>https://scotttischler.dev/articles/ai-browser-extensions-what-they-can-read.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/ai-browser-extensions-what-they-can-read.pdf</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/practical-details-parking-accessibility-ai-answers.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/practical-details-parking-accessibility-ai-answers.pdf</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
     <loc>https://scotttischler.dev/articles/shared-logins-for-ai-tools-why-small-teams-should-stop.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>

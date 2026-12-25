@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-browser-extensions-what-they-can-read",
+"AI Browser Extensions: What They Can Read While Your Team Works",
+"AI Security",
+"2026-12-25"
+],
+[
+"practical-details-parking-accessibility-ai-answers",
+"Parking, Stairs and Wait Times: The Practical Details AI Gets Asked About",
+"Local",
+"2026-12-25"
+],
+[
 "shared-logins-for-ai-tools-why-small-teams-should-stop",
 "One Login, Five People: Why Small Teams Should Stop Sharing AI Tool Accounts",
 "AI Security",
@@ -1676,6 +1688,8 @@
 ]
 ],
 "live": [
+"ai-browser-extensions-what-they-can-read",
+"practical-details-parking-accessibility-ai-answers",
 "shared-logins-for-ai-tools-why-small-teams-should-stop",
 "what-an-ai-assistant-needs-to-recommend-a-local-business",
 "ai-tool-offboarding-checklist-when-an-employee-leaves",

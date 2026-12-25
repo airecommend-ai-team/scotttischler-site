@@ -24,6 +24,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [AI Browser Extensions: What They Can Read While Your Team Works](https://scotttischler.dev/articles/ai-browser-extensions-what-they-can-read.html): An AI helper in the browser may be able to read every page an employee opens. How I decide which extensions a small business should allow.
+- [Parking, Stairs and Wait Times: The Practical Details AI Gets Asked About](https://scotttischler.dev/articles/practical-details-parking-accessibility-ai-answers.html): People ask assistants where to park and whether there are stairs. If your site never says, the assistant guesses or skips you. How to fix it.
 - [One Login, Five People: Why Small Teams Should Stop Sharing AI Tool Accounts](https://scotttischler.dev/articles/shared-logins-for-ai-tools-why-small-teams-should-stop.html): Sharing one AI tool login across a team saves a little money and costs you control. What goes wrong and a simple way to fix it.
 - [What an AI Assistant Needs Before It Will Name Your Business](https://scotttischler.dev/articles/what-an-ai-assistant-needs-to-recommend-a-local-business.html): An assistant has to find you, understand what you do, and trust that the details agree. A plain look at those three steps for a local business.
 - [When an Employee Leaves: The AI Tool Offboarding Checklist Most Small Businesses Skip](https://scotttischler.dev/articles/ai-tool-offboarding-checklist-when-an-employee-leaves.html): People leave with more than a laptop. AI accounts, shared prompts, connected apps and keys need closing too. A short offboarding checklist.
