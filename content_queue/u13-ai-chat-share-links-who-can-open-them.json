@@ -1,0 +1,30 @@
+{
+ "slug": "ai-chat-share-links-who-can-open-them",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Shared AI Chat Links: Who Can Open the Conversation You Just Sent",
+ "desc": "A share link to an AI chat can carry the whole conversation, not just the answer. What I would check before anyone on a small team sends one.",
+ "card": "A share link can carry the whole conversation, not just the answer. Check what is in it first.",
+ "body": "<p><strong>Before anyone on your team shares a link to an AI chat, assume the link shows the whole conversation to whoever ends up holding it.</strong> Many AI assistants let you turn a conversation into a link. It is handy. The part people miss is what else is in that conversation, and how far a link can travel once it leaves your hands.</p><h2>What a share link usually carries</h2><ul><li><strong>Everything above the answer.</strong> The question you asked, the document you pasted, the customer details you typed to give context.</li><li><strong>Earlier turns you forgot.</strong> A long chat may have started on a different topic entirely.</li><li><strong>Your wording.</strong> How you described a customer, a staff member or a problem, in terms you would never put in an email.</li></ul><p>How these links behave differs from tool to tool, and settings change. Some need a login. Some work for anyone who has the address. I am not going to tell you how a specific product handles it, because you should read that product's own help page rather than take my word for it. My read is simple: until you have checked, treat the link as open.</p><h2>How it tends to go wrong</h2><ol><li><strong>The forward.</strong> You send it to one person. They pass it to a group. Now people you never pictured are reading your prompt.</li><li><strong>The paste in a public place.</strong> A link dropped into a forum post, a support ticket or a social reply to show what the AI said.</li><li><strong>The old link.</strong> A link made months ago that still works long after the project ended.</li><li><strong>The former employee.</strong> Links created under a personal account that leave with the person.</li></ol><h2>What I would do in a small business</h2><ol><li><strong>Read the whole chat before you share it.</strong> Scroll to the top. If there is a name, an account detail, a price you have not published or a private complaint, do not share that chat.</li><li><strong>Share the answer, not the conversation.</strong> Copy the useful part into an email or a document. That is slower by a few seconds and it removes most of the risk.</li><li><strong>Start a clean chat for anything you plan to share.</strong> Ask the question again without the private context, and share that one.</li><li><strong>Find the list of links you have already made.</strong> Many tools show your shared links somewhere in settings. Look for it, and remove the ones nobody needs.</li><li><strong>Check the workspace controls.</strong> If you pay for a business plan, see whether an admin can limit or turn off sharing. If you cannot find the setting, ask the vendor.</li><li><strong>Write one line into your AI rules.</strong> Something like: we do not share chat links outside the company, we copy the answer instead.</li></ol><h2>If a link has already gone out</h2><ol><li>Open the tool and remove or disable the link if the tool allows it.</li><li>Read the chat and list what was in it.</li><li>If it held customer or staff details, tell whoever handles privacy questions for your business and decide together what to do next.</li><li>Change any password, key or code that appeared in the chat.</li></ol><p>None of this is a reason to stop using AI chat. It is a reason to treat a share link like a forwarded email thread: read down to the bottom before you hit send.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "A share link can show the full conversation, including what you pasted in.",
+  "Until you check the tool's own help page, treat a link as open to anyone who has it.",
+  "Copy the answer into an email or document instead of sharing the chat.",
+  "Review and remove old shared links in each tool's settings.",
+  "Add a one-line rule on chat links to your team's AI rules."
+ ],
+ "faq": [
+  [
+   "Can other people see my whole AI conversation from a share link?",
+   "Often the link shows the conversation up to the point you shared it, including your prompts and pasted text. It varies by tool, so check that tool's help page."
+  ],
+  [
+   "What is the safest way to share an AI answer with a customer?",
+   "In my view, copy the useful part into your own email or document and send that, rather than sending a link to the chat."
+  ],
+  [
+   "What should I do if I shared a chat link with private details in it?",
+   "Remove or disable the link if the tool allows it, review what the chat contained, change any password or key that appeared, and involve whoever handles privacy for your business."
+  ]
+ ]
+}

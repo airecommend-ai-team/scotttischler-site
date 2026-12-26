@@ -1,0 +1,30 @@
+{
+ "slug": "licensed-and-insured-where-ai-can-read-it",
+ "cat": "Local",
+ "read": "4 min read",
+ "title": "Licensed and Insured: Say It Where an AI Assistant Can Actually Read It",
+ "desc": "People ask AI for a licensed, insured local pro. If that fact lives only in a badge image or on your truck, an assistant may never see it.",
+ "card": "If your license lives only in a badge image or on the truck, an assistant may never see it.",
+ "body": "<p><strong>If you hold a license or carry insurance, write it out in plain text on your site, with the specifics, because an AI assistant can only repeat what it can read.</strong> People ask assistants for a licensed electrician, an insured tree service, a bonded cleaner. The assistant then has to decide which businesses it can say that about. In my experience, the owners who lose out here are often fully licensed and never wrote it down where a machine reads.</p><h2>Where the fact usually hides</h2><ul><li><strong>In a badge image.</strong> A graphic in the footer with no text behind it.</li><li><strong>On the truck and the invoice.</strong> Real, visible to customers, invisible online.</li><li><strong>In a vague phrase.</strong> Fully licensed and insured, with no detail about what, where or by whom.</li><li><strong>In a PDF.</strong> A certificate uploaded once and never linked from a page.</li></ul><p>I cannot see inside any assistant, and nobody outside those companies can promise how a given answer gets built. My read, from watching how these answers come out, is that a specific, checkable statement gets repeated more readily than a slogan.</p><h2>What to write</h2><ol><li><strong>The type of license.</strong> Use the official name your licensing body uses.</li><li><strong>Who issued it.</strong> The state board, county or city, by name.</li><li><strong>The license number,</strong> if your trade normally displays it.</li><li><strong>Where it applies.</strong> The state or area the license covers.</li><li><strong>The kind of insurance you carry,</strong> in plain words, such as general liability or workers compensation.</li><li><strong>Who holds it.</strong> The business name exactly as it appears on the license, so it matches the rest of your site.</li></ol><p>Only write what is true today. If a license has lapsed or a policy has changed, the page changes the same day. An out-of-date claim is worse than no claim, for your customers and for you.</p><h2>Where to put it</h2><ul><li><strong>The About page.</strong> One short paragraph in full sentences.</li><li><strong>Each service page it applies to.</strong> A single line near the top is enough.</li><li><strong>The footer,</strong> as text, not only as an image. If you keep the badge, give it a text description.</li><li><strong>Your FAQ.</strong> Are you licensed and insured? Answer it the way a customer would ask it.</li><li><strong>Your business listings.</strong> Where a profile has a field for license details, fill it in with the same wording.</li></ul><h2>Make it checkable</h2><p>If your licensing body has a public lookup, link to it and tell people what to search for. A customer can confirm it quickly, and the same fact now exists on a source that is not you, which in my view is what gives a claim weight.</p><h2>Keep it consistent</h2><p>The business name on the license, the name on your site and the name on your listings should match. If the license is under a legal name and you trade under another, say so in one sentence. Mismatched names are an easy way for a true fact to look like it belongs to someone else.</p><h2>Test it</h2><ol><li>Ask an assistant for a licensed provider of your service in your town.</li><li>Ask it directly whether your business is licensed and insured.</li><li>Note what it says and where it seems to get it. Then fix the page that is missing the fact, and ask again in a few weeks.</li></ol><p>You already did the hard part by getting licensed and covered. Writing it down properly is the easy part, and it is the part an assistant can use.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An assistant can only repeat a license or insurance fact it can read as text.",
+  "Replace vague phrases with the license type, issuer, number and area covered.",
+  "Put the statement on the About page, service pages, footer, FAQ and listings.",
+  "Link to the public license lookup so the fact is checkable somewhere other than your site.",
+  "Keep the business name identical across the license, site and listings, and update the page when anything changes."
+ ],
+ "faq": [
+  [
+   "Why does AI not mention that my business is licensed and insured?",
+   "Often because the fact is only in an image, a PDF or a vague phrase. In my experience a specific statement in plain text gives an assistant something it can repeat."
+  ],
+  [
+   "What license details should I put on my website?",
+   "The official license type, the body that issued it, the number if your trade displays it, the area it covers and the business name as it appears on the license. Only state what is current and true."
+  ],
+  [
+   "Where on my site should license and insurance information go?",
+   "The About page, each relevant service page, the footer as text, your FAQ and any business listing that has a field for it."
+  ]
+ ]
+}
