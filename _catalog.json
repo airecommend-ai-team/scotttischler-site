@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"mfa-on-ai-tool-accounts-small-business",
+"Turn On Two-Step Sign-In for Your AI Tools Before Anything Else",
+"AI Security",
+"2026-12-26"
+],
+[
+"ai-visibility-log-what-to-record",
+"Keep an AI Visibility Log: What to Write Down Each Time You Check",
+"Measurement",
+"2026-12-26"
+],
+[
 "ai-browser-extensions-what-they-can-read",
 "AI Browser Extensions: What They Can Read While Your Team Works",
 "AI Security",
@@ -1688,6 +1700,8 @@
 ]
 ],
 "live": [
+"mfa-on-ai-tool-accounts-small-business",
+"ai-visibility-log-what-to-record",
 "ai-browser-extensions-what-they-can-read",
 "practical-details-parking-accessibility-ai-answers",
 "shared-logins-for-ai-tools-why-small-teams-should-stop",

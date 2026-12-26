@@ -14,6 +14,31 @@
   </url>
 
   <url>
+    <loc>https://scotttischler.dev/articles/mfa-on-ai-tool-accounts-small-business.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/mfa-on-ai-tool-accounts-small-business.pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/ai-visibility-log-what-to-record.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/ai-visibility-log-what-to-record.pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
     <loc>https://scotttischler.dev/articles/ai-browser-extensions-what-they-can-read.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
