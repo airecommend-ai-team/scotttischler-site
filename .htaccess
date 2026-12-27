@@ -1,5 +1,5 @@
 # ============================================================
-#  scotttischler.com — canonical, HTTPS, and domain redirects
+#  scotttischler.dev — canonical, HTTPS, and domain redirects
 #  Upload this file to your web root alongside index.html.
 #  (In cPanel File Manager, enable "Show Hidden Files" to see it.)
 # ============================================================
@@ -10,16 +10,16 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# --- Redirect the alternate domains to the primary (scotttischler.com) ---
+# --- Redirect the alternate domains to the primary (scotttischler.dev) ---
 # Works when scottrtischler.com and scottryantischler.com are pointed at
 # this same hosting (added as Alias/Parked domains in cPanel).
 RewriteCond %{HTTP_HOST} ^(www\.)?scottrtischler\.com$ [NC,OR]
 RewriteCond %{HTTP_HOST} ^(www\.)?scottryantischler\.com$ [NC]
-RewriteRule ^ https://scotttischler.com%{REQUEST_URI} [L,R=301]
+RewriteRule ^ https://scotttischler.dev%{REQUEST_URI} [L,R=301]
 
 # --- Canonicalize www -> non-www on the primary domain ---
 RewriteCond %{HTTP_HOST} ^www\.scotttischler\.com$ [NC]
-RewriteRule ^ https://scotttischler.com%{REQUEST_URI} [L,R=301]
+RewriteRule ^ https://scotttischler.dev%{REQUEST_URI} [L,R=301]
 
 # --- Default document ---
 DirectoryIndex index.html
