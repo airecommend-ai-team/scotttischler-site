@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Scott Tischler — Contract AI Engineering &amp; Evaluation</title>
+<meta name="description" content="Scott Tischler builds and ships production AI systems on Cloudflare Workers, D1 and multiple LLM providers. Available for 1099 AI engineering and evaluation work." />
+<meta name="author" content="Scott Tischler" />
+<link rel="canonical" href="https://scotttischler.dev/contract" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Scott Tischler — Contract AI Engineering & Evaluation" />
+<meta property="og:description" content="Production AI systems, shipped. Core stack, live demos and architecture notes." />
+<meta property="og:url" content="https://scotttischler.dev/contract" />
+<meta property="og:image" content="https://scotttischler.dev/scott-tischler-share.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0b0e'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='38' fill='%234f8cff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,ital,wght@9..144,0,400;9..144,0,500;9..144,0,600;9..144,1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{ "@context": "https://schema.org", "@type": "ProfilePage", "url": "https://scotttischler.dev/contract", "name": "Scott Tischler: contract AI engineering and evaluation",
+  "mainEntity": { "@type": "Person", "@id": "https://scotttischler.dev/#scott", "name": "Scott Tischler", "url": "https://scotttischler.dev/", "email": "scott@airecommend.ai",
+    "knowsAbout": ["LLM application development", "LLM evaluation", "Cloudflare Workers", "Cloudflare D1", "API and webhook orchestration", "Voice agents"] } }
+</script>
+<style>
+  :root { --bg:#0a0b0e; --panel:#14171e; --ink:#f3f5f9; --ink-soft:#c4cad6; --ink-mute:#8d95a5; --line:rgba(190,205,230,.12); --line-2:rgba(190,205,230,.2); --accent:#4f8cff; --accent-2:#86b3ff; --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,sans-serif; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; scroll-padding-top:24px; }
+  body { background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.62; -webkit-font-smoothing:antialiased; }
+  a { color:var(--accent-2); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  a:focus-visible { outline:2px solid var(--accent-2); outline-offset:3px; border-radius:4px; }
+  .wrap { max-width:940px; margin:0 auto; padding:0 28px; }
+  header { border-bottom:1px solid var(--line); }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; min-height:70px; gap:16px; }
+  .brand { font-family:var(--serif); font-size:21px; font-weight:500; color:var(--ink); }
+  .brand span { color:var(--accent); }
+  h1, h2, h3 { font-family:var(--serif); font-weight:400; letter-spacing:-.01em; }
+  .wrap.intro { padding-top:72px; padding-bottom:60px; }
+  h1 { font-size:clamp(36px,6vw,58px); line-height:1.06; margin-bottom:20px; max-width:15em; }
+  .intro p { color:var(--ink-soft); font-size:18px; max-width:38em; }
+  .actions { display:flex; flex-wrap:wrap; gap:14px; margin-top:30px; }
+  .btn { padding:13px 24px; border-radius:999px; font-size:15px; font-weight:600; border:1px solid var(--line-2); color:var(--ink); }
+  .btn.main { background:linear-gradient(135deg,var(--accent-2),var(--accent)); color:#08122a; border-color:transparent; }
+  section { padding:56px 0; border-top:1px solid var(--line); }
+  h2 { font-size:clamp(27px,4vw,36px); line-height:1.15; margin-bottom:26px; }
+  dl { display:grid; grid-template-columns:190px 1fr; }
+  dt, dd { padding:14px 0; border-bottom:1px solid var(--line); }
+  dt { color:var(--ink); font-weight:600; font-size:15px; }
+  dd { color:var(--ink-soft); }
+  dt:last-of-type, dd:last-of-type { border-bottom:0; }
+  .sys { padding:30px 0; border-bottom:1px solid var(--line); }
+  .sys:first-of-type { padding-top:0; }
+  .sys:last-child { border-bottom:0; padding-bottom:0; }
+  .sys h3 { font-size:24px; margin-bottom:6px; }
+  .sys p { color:var(--ink-soft); max-width:44em; margin-bottom:12px; }
+  .sys .stack { color:var(--ink-mute); font-size:14px; margin-bottom:10px; }
+  .links { display:flex; flex-wrap:wrap; gap:8px 22px; font-size:15px; font-weight:600; }
+  ul.eval { list-style:none; display:grid; gap:18px; }
+  ul.eval li { color:var(--ink-soft); max-width:46em; }
+  ul.eval b { color:var(--ink); font-weight:600; }
+  .contact p { color:var(--ink-soft); max-width:38em; margin-bottom:20px; }
+  .mail { font-family:var(--serif); font-size:clamp(22px,4vw,30px); }
+  footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--ink-mute); font-size:14px; }
+  @media (max-width:640px) {
+    .wrap.intro { padding-top:48px; padding-bottom:44px; }
+    section { padding:44px 0; }
+    dl { grid-template-columns:1fr; }
+    dt { border-bottom:0; padding-bottom:0; }
+    dd { padding-top:4px; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">Scott <span>Tischler</span></a><a href="/">Main site</a></div></header>
+<main>
+<div class="wrap intro">
+  <h1>I build production AI systems and test how they fail.</h1>
+  <p>I'm Scott Tischler, founder of AIrecommend.ai. I design, ship and maintain AI products end to end, working AI-assisted with current coding models. I'm available for 1099 work in AI engineering, model evaluation and code review.</p>
+  <div class="actions">
+    <a class="btn main" href="mailto:scott@airecommend.ai?subject=Contract%20work">Email me about a contract</a>
+    <a class="btn" href="https://github.com/airecommend-ai-team/scotttischler-site" target="_blank" rel="noopener">View code on GitHub ↗</a>
+  </div>
+</div>
+
+<section><div class="wrap">
+  <h2>Core stack</h2>
+  <dl>
+    <dt>Languages</dt><dd>JavaScript, Python, SQL, HTML and CSS</dd>
+    <dt>Edge and backend</dt><dd>Cloudflare Workers, Pages, D1, Durable Objects and cron triggers; Vercel functions; Supabase</dd>
+    <dt>Models</dt><dd>Claude and Gemini APIs, OpenRouter, Groq, Mistral, and Llama and DeepSeek on Workers AI</dd>
+    <dt>APIs and webhooks</dt><dd>Stripe, Telnyx, HubSpot, Resend, Slack, and Zapier or Make automations</dd>
+    <dt>Delivery</dt><dd>GitHub Actions, deploy on push, pre-deploy checks, Playwright</dd>
+  </dl>
+</div></section>
+
+<section id="systems"><div class="wrap">
+  <h2>Shipped systems</h2>
+  <article class="sys" id="chatbot">
+    <h3>AI chatbot &amp; scheduling bot</h3>
+    <p>Reads a business's website, combines it with facts the owner supplies, and answers from those only. If the first model fails, returns nothing or takes longer than 20 seconds, a second model answers. Leads are stored and visitors are handed the owner's booking link.</p>
+    <div class="stack">Cloudflare Workers, D1, Workers AI, Stripe</div>
+    <div class="links"><a href="https://www.airecommend.ai/callme" target="_blank" rel="noopener">Live product ↗</a><a href="/articles/ai-chatbot-scheduling-bot-small-business.html">Overview</a></div>
+  </article>
+  <article class="sys" id="voice">
+    <h3>AI voice receptionist</h3>
+    <p>A phone agent that says it is an AI, takes messages through a tool call, and can transfer a caller to the owner. It is told not to guess prices or hours, give medical or legal advice, or take card numbers. Each call ends with a logged summary. The sample call and self-serve setup are live; customer phone lines are not switched on yet.</p>
+    <div class="stack">Cloudflare Workers, D1, Telnyx, per-client webhook secrets</div>
+    <div class="links"><a href="https://www.airecommend.ai/callme" target="_blank" rel="noopener">Sample call ↗</a><a href="/articles/ai-voice-agent-receptionist-small-business.html">Overview</a></div>
+  </article>
+  <article class="sys" id="content-engine">
+    <h3>Daily AEO content engine</h3>
+    <p>A scheduled job publishes two articles a day. It uses a prepared queue first, so most days cost nothing in model calls, and falls back to the Claude API when the queue is empty. Then it builds the pages and PDFs, updates the sitemap and feed, and notifies search engines.</p>
+    <div class="stack">Python, Claude API, GitHub Actions, Playwright, IndexNow</div>
+    <div class="links"><a href="/articles/index.html">Live output</a><a href="https://github.com/airecommend-ai-team/scotttischler-site/blob/main/scripts/generate_daily.py" target="_blank" rel="noopener">Source ↗</a><a href="/articles/two-articles-a-day-aeo-content-engine.html">Overview</a></div>
+  </article>
+  <article class="sys" id="whos-there">
+    <h3>Who's There</h3>
+    <p>Visitor analytics that assigns no ID until someone accepts, and honors Global Privacy Control and Do Not Track. Withdrawing consent deletes the stored data. Page activity becomes a simple score, and hot leads trigger alerts to Slack, HubSpot, email or any webhook.</p>
+    <div class="stack">Cloudflare Workers, D1, HubSpot, Resend, webhooks</div>
+    <div class="links"><a href="https://www.airecommend.ai/whosthere/demo" target="_blank" rel="noopener">Live demo ↗</a><a href="/articles/whos-there-consent-based-visitor-identification.html">Overview</a></div>
+  </article>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Evaluation and debugging</h2>
+  <ul class="eval">
+    <li><b>Comparing model answers.</b> I run fixed prompt sets across AI engines, record what each one returns, and compare results over time. The <a href="/study/tischler-ai-index.html">pilot study</a> and its limits are public.</li>
+    <li><b>Checking claims against a source.</b> Much of my work is finding where a model invented a fact, credited the wrong source or missed the question, then fixing the prompt, the data or the guardrail.</li>
+    <li><b>Handling failure and cost.</b> Timeouts, empty answers, provider fallbacks and daily usage caps are part of the design from the start.</li>
+    <li><b>Reviewing AI-written code.</b> I read, run and correct model-generated JavaScript, Python and SQL, and block bad deploys with automated checks.</li>
+    <li><b>Formal study.</b> Microsoft MS-AI-102, AI Agents for Everyone, 2026. <a href="https://courses.edx.org/certificates/ecb20267a600456ea8af54de4c6236f6" target="_blank" rel="noopener">Verify ↗</a></li>
+  </ul>
+</div></section>
+
+<section class="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Based in Wisconsin, U.S. Central time. Some product code is private, and I'm glad to walk through it on a call.</p>
+  <a class="mail" href="mailto:scott@airecommend.ai?subject=Contract%20work">scott@airecommend.ai</a>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Scott Tischler · <a href="/">Main site</a> · <a href="/certificates.html">Certificates</a> · <a href="/privacy.html">Privacy</a></div></footer>
+<script defer src="/track.js"></script>
+</body>
+</html>

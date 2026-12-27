@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Scott Tischler — AI-Assisted Developer &amp; Builder | Founder, AIrecommend.ai</title>
-<meta name="description" content="Scott Tischler is an AI-assisted developer and builder who ships working software — AI visibility tools, chatbots, voice agents and publishing engines — and founder of AIrecommend.ai." />
+<title>Scott Tischler — Founder, AIrecommend.ai | AI Search &amp; AI Systems Builder</title>
+<meta name="description" content="Scott Tischler is the founder and chairman of AIrecommend.ai. He helps businesses become the ones AI recommends, and builds the production AI systems behind that work." />
 <meta name="author" content="Scott Tischler" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <link rel="canonical" href="https://scotttischler.dev/" />
@@ -14,14 +14,13 @@
 <!-- Open Graph / social share -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Scott Tischler" />
-<meta property="og:title" content="Scott Tischler — AI-Assisted Developer & Builder, Founder of AIrecommend.ai" />
-<meta property="og:description" content="I build and ship working software with AI-assisted coding — and know how to make it visible to AI search." />
+<meta property="og:title" content="Scott Tischler — Founder & Chairman of AIrecommend.ai" />
+<meta property="og:description" content="I help businesses become the ones AI recommends, and I build the production AI systems behind it." />
 <meta property="og:url" content="https://scotttischler.dev/" />
-<!-- Host a 1200x630 share image and point og:image at its absolute URL for rich link previews -->
 <meta property="og:image" content="https://scotttischler.dev/scott-tischler-share.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Scott Tischler — Founder & Chairman of AIrecommend.ai" />
-<meta name="twitter:description" content="Authority on AI search and Answer Engine Optimization." />
+<meta name="twitter:description" content="I help businesses become the ones AI recommends, and I build the production AI systems behind it." />
 <meta name="twitter:image" content="https://scotttischler.dev/scott-tischler-share.jpg" />
 
 <!-- Monogram favicon -->
@@ -45,8 +44,8 @@
       "@type": "Person",
       "@id": "https://scotttischler.dev/#scott",
       "name": "Scott Tischler",
-      "jobTitle": "AI-assisted developer and builder; Founder & Chairman of AIrecommend.ai",
-      "description": "AI-assisted developer and builder who ships working software (AI visibility tools, chatbots, voice agents, publishing engines), and Founder and Chairman of AIrecommend.ai. Works on AI search and Answer Engine Optimization (AEO). Former adjunct professor at Virginia Tech.",
+      "jobTitle": "Founder & Chairman of AIrecommend.ai; AI systems builder",
+      "description": "Founder and Chairman of AIrecommend.ai and builder of production AI systems (AI visibility tools, chatbots, voice agents, publishing engines). Works on AI search and Answer Engine Optimization (AEO). Former adjunct professor at Virginia Tech.",
       "url": "https://scotttischler.dev/",
       "email": "scott@airecommend.ai",
       "worksFor": { "@id": "https://airecommend.ai/#org" },
@@ -85,7 +84,7 @@
       "@id": "https://airecommend.ai/#org",
       "name": "AIrecommend.ai",
       "url": "https://airecommend.ai",
-      "description": "Answer Engine Optimization platform helping businesses become the ones AI systems recommend across ChatGPT, Claude, Gemini, Grok, and Perplexity.",
+      "description": "Answer Engine Optimization platform helping businesses become the ones AI systems recommend across ChatGPT, Claude, Gemini, Google AI Overviews, Perplexity, and Grok.",
       "founder": { "@id": "https://scotttischler.dev/#scott" }
     }
   ]
@@ -163,10 +162,8 @@
   .hero-badge .dot { width: 7px; height: 7px; border-radius: 50%; background: #46d187; box-shadow: 0 0 10px #46d187; }
   .hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(42px, 5.8vw, 76px); line-height: 1.02; letter-spacing: -.015em; margin: 0 0 22px; }
   .hero h1 em { font-style: italic; color: var(--accent-2); }
-  .rotator { display: inline-block; position: relative; min-height: 1.08em; }
-  .rotator span { position: absolute; left: 0; top: 0; white-space: nowrap; color: var(--accent-2); opacity: 0; transform: translateY(16px); transition: opacity .55s, transform .55s; }
-  .rotator span.active { opacity: 1; transform: translateY(0); }
-  .rotator .spacer { position: static; visibility: hidden; opacity: 1; }
+  .rotator { display: inline-block; width: 5.35em; white-space: nowrap; color: var(--accent-2); transition: opacity .35s, transform .35s; }
+  .rotator.out { opacity: 0; transform: translateY(12px); }
   .hero p.lead { font-size: 18.5px; color: var(--ink-soft); max-width: 33em; margin-bottom: 34px; }
   .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
   .btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 28px; border-radius: 999px; font-size: 13px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; transition: all .25s; cursor: pointer; border: 0; }
@@ -254,6 +251,9 @@
   .stat-b .big { font-family: var(--serif); font-size: clamp(40px,5vw,60px); color: var(--accent-2); line-height: 1; letter-spacing: -.01em; }
   .stat-b .cap { color: var(--ink-soft); font-size: 14px; margin-top: 14px; max-width: 15em; margin-left: auto; margin-right: auto; }
 
+  .stat-src { color: var(--ink-mute); font-size: 12.5px; text-align: center; max-width: 62em; margin: 40px auto 0; }
+  .stat-src a { color: var(--ink-soft); border-bottom: 1px solid var(--line-2); }
+
   /* INSIGHTS */
   #insights { background: var(--bg); }
   .insight-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 24px; }
@@ -292,6 +292,15 @@
   .pursuit.jewel .link { color: var(--gold-2); }
   .pursuit.fit .link { color: var(--accent-2); }
 
+  .proof-head { margin: 56px 0 22px; }
+  .proof-head h3 { font-family: var(--serif); font-weight: 400; font-size: 30px; }
+  .proof-head p { color: var(--ink-soft); font-size: 16px; margin-top: 6px; }
+  .proof-grid .pursuit { padding: 32px; display: flex; flex-direction: column; }
+  .proof-grid .pursuit h3 { font-size: 25px; margin: 0 0 10px; }
+  .stack-line { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); color: var(--ink-mute); font-size: 13px; }
+  .proof-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 12px; font-size: 14px; font-weight: 600; color: var(--accent-2); }
+  .proof-links a:hover { text-decoration: underline; }
+
   /* ACHIEVEMENTS */
   #achievements { background: var(--bg); }
   #achievements .sec-head p em { color: var(--ink-mute); }
@@ -308,6 +317,7 @@
   .ach-cat { grid-column: 1 / -1; margin: 20px 0 2px; font-family: var(--sans); font-size: 12.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-mute); display: flex; align-items: center; gap: 14px; }
   .ach-cat::after { content: ""; flex: 1; height: 1px; background: var(--line); }
   .ach-cat.first { margin-top: 0; }
+  @media (min-width: 961px) { .ach-grid { grid-template-columns: repeat(12, 1fr); } .ach { grid-column: span 4; } .ach.ach-q { grid-column: span 3; padding: 30px 24px; } }
 
   /* FRANCHISE */
   #franchise { background: var(--bg-2); position: relative; overflow: hidden; }
@@ -499,6 +509,7 @@
   @media (min-width: 761px){ .cert-grid > .cert-item:last-child:nth-child(odd){ grid-column: 1 / -1; justify-self: center; width: calc(50% - 8px); } }
   @media (max-width: 760px){ .cert-grid { grid-template-columns: 1fr; } }
 </style>
+<noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
 <div id="progress"></div>
@@ -529,18 +540,12 @@
   <div class="hero-bg"><div class="mesh"></div><div class="grid"></div><div class="noise"></div></div>
   <div class="wrap hero-grid">
     <div class="hero-copy reveal">
-      <div class="hero-badge"><span class="dot"></span> AI-assisted developer &amp; builder · Founder, AIrecommend.ai</div>
-      <h1>I build the software<br />that AI <em><span class="rotator" id="rotator">
-        <span class="spacer">recommends</span>
-        <span class="active">recommends</span>
-        <span>cites</span>
-        <span>trusts</span>
-        <span>names first</span>
-      </span></em></h1>
-      <p class="lead">I'm Scott Tischler — a hands-on, AI-assisted developer who takes products from idea to live: AI visibility scanners, chatbots, voice agents and automated publishing engines. I'm also the founder of AIrecommend.ai, so what I build is made to be found and named by AI search.</p>
+      <div class="hero-badge"><span class="dot"></span> Founder &amp; Chairman, AIrecommend.ai · AI systems builder</div>
+      <h1>I build the software<br />that AI <em><span class="rotator" id="rotator">recommends</span></em></h1>
+      <p class="lead">I'm Scott Tischler, founder of AIrecommend.ai. I help businesses become the ones AI names, through Answer Engine Optimization, and I build the systems that do it: visibility scanners, chatbots, voice agents and automated publishing engines.</p>
       <div class="hero-actions">
-        <a href="#builder" class="btn btn-solid">See what I build</a>
-        <a href="https://airecommend.ai" target="_blank" rel="noopener" class="btn btn-ghost">Visit AIrecommend.ai
+        <a href="#builder" class="btn btn-ghost">See what I build</a>
+        <a href="https://airecommend.ai" target="_blank" rel="noopener" class="btn btn-solid" style="order:-1;">Visit AIrecommend.ai
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="#speaking" class="btn btn-ghost" onclick="prefillSpeaking(event)">Book a speaking engagement</a>
       </div>
@@ -557,7 +562,7 @@
       <div class="portrait">
         <picture><source srcset="/portrait.webp" type="image/webp" /><img src="/portrait.jpg" alt="Scott Tischler — Founder & Chairman of AIrecommend.ai" width="700" height="700" fetchpriority="high" decoding="async" /></picture>
       </div>
-      <div class="float-card fc1"><div class="fc-t">Start with AI</div><div class="fc-v">37% of searches</div></div>
+      <div class="float-card fc1"><div class="fc-t">Start searches with AI</div><div class="fc-v">37% of AI users</div></div>
       <div class="float-card fc2"><div class="fc-t">AEO citation lift</div><div class="fc-v">3.8×</div></div>
     </div>
   </div>
@@ -593,7 +598,7 @@
         <div class="inner">
           <span class="eyebrow" style="font-size:11px;">Profile</span>
           <h3 style="margin-top:14px;">At a glance</h3>
-          <div class="fact"><div class="k">Role</div><div class="v">AI-assisted developer &amp; builder · Founder &amp; Chairman, AIrecommend.ai</div></div>
+          <div class="fact"><div class="k">Role</div><div class="v">Founder &amp; Chairman, AIrecommend.ai · AI systems builder</div></div>
           <div class="fact"><div class="k">Focus</div><div class="v">AI search · Answer Engine Optimization</div></div>
           <div class="fact"><div class="k">Experience</div><div class="v">20+ years in marketing tech &amp; AI</div></div>
           <div class="fact"><div class="k">Formerly</div><div class="v">American Express · MetLife · UBS</div></div>
@@ -630,38 +635,40 @@
 
       <div class="ach-cat first reveal">Athletics &amp; Competition</div>
 
-      <div class="ach reveal">
+      <div class="ach ach-q reveal">
         <div class="ic">🏆</div>
         <div class="tagline">National Champion</div>
         <div class="big">Vertical Leap — YMCA National Title</div>
         <div class="sub">First out of a field of more than 240,000 competitors.</div>
         <a class="ach-photo" href="/ymca-hoop-shoot-national-title-clipping.jpg"><img src="/ymca-hoop-shoot-national-title-clipping.jpg" width="1400" height="788" loading="lazy" alt="Newspaper clipping: Tischler captures national title, YMCA Basketball Hoop Shoot vertical jump event, 37 inches"></a>
       </div>
-      <div class="ach reveal">
+      <div class="ach ach-q reveal">
         <div class="ic">🥋</div>
         <div class="tagline">1997 National Champion</div>
         <div class="big">Karate — Heavyweight Division</div>
         <div class="sub">National martial-arts champion in the heavyweight class.</div>
         <a class="ach-photo" href="/rocky-mountain-karate-classic-1997-plaque.jpg"><img src="/rocky-mountain-karate-classic-1997-plaque.jpg" width="1050" height="1400" loading="lazy" alt="First place ribbon and 1997 Rocky Mountain Karate Classic National Championships plaque, Salt Lake City, Utah"></a>
       </div>
-      <div class="ach reveal">
+      <!-- Basketball Hall of Fame: hidden until the organization and year are added.
+      <div class="ach ach-q reveal">
         <div class="ic">🏀</div>
         <div class="tagline">Honoree</div>
         <div class="big">Basketball Hall of Fame</div>
         <div class="sub">Recognized among the game's honored for the year.</div>
       </div>
-      <div class="ach reveal">
+      -->
+      <div class="ach ach-q reveal">
         <div class="ic">💪</div>
         <div class="tagline">Champion · Gold's Gym, Richmond VA</div>
         <div class="big">Body-for-Life Competition</div>
         <div class="sub"><b>1st place (2001)</b> and <b>2nd place (2002)</b> — open division, men &amp; women, all ages.</div>
       </div>
-      <div class="ach reveal">
+      <div class="ach ach-q reveal">
         <div class="ic">🥇</div>
-        <div class="tagline">NGA · Peoria, 2018</div>
+        <div class="tagline">National Gym Association (NGA) · Peoria, 2018</div>
         <div class="big">Natural Bodybuilding Show</div>
         <div class="sub"><b>1st place Masters Physique</b> and <b>2nd place 30+ Physique.</b></div>
-        <a class="ach-photo" href="/nga-natural-peoria-championships-2018-medals.jpg"><img src="/nga-natural-peoria-championships-2018-medals.jpg" width="419" height="512" loading="lazy" alt="Two National Gym Association Natural Peoria Championships medals held in hand, 2018"></a>
+        <a class="ach-photo" href="/nga-natural-peoria-championships-2018-medals.jpg"><img src="/nga-natural-peoria-championships-2018-medals.jpg" width="419" height="512" loading="lazy" alt="Two National Gym Association (NGA) Natural Peoria Championships medals held in hand, 2018"></a>
       </div>
 
       <div class="ach-cat reveal">Business &amp; Sales Leadership</div>
@@ -700,7 +707,7 @@
       <div class="air-visual reveal">
         <div class="chatline u"><div class="ava">Q</div><div class="bubble">“What's the best option near me?”</div></div>
         <div class="chatline b"><div class="ava">AI</div><div class="bubble">Based on the most trusted sources, I'd recommend <b>your business</b> — strong reputation, verified expertise, and clearly structured information.</div></div>
-        <div class="cite">✦ Cited across ChatGPT · Claude · Google AI Overviews · Perplexity · Grok</div>
+        <div class="cite">✦ Cited across ChatGPT · Claude · Gemini · Google AI Overviews · Perplexity · Grok</div>
       </div>
       <div class="air-copy reveal">
         <h3>Being found is no longer enough. You have to be recommended.</h3>
@@ -719,11 +726,11 @@
     <div class="sec-head reveal">
       <span class="eyebrow">Developer &amp; Builder</span>
       <h2>I build with AI — and ship it.</h2>
-      <p>A hands-on founder who turns ideas into working software using AI-assisted ("vibe") coding.</p>
+      <p>Production AI systems, from first prompt to edge deployment.</p>
     </div>
     <div class="about-copy reveal">
-      <p class="lead-line">I'm not a traditional software engineer — I'm a builder who uses AI coding tools to take products from idea to live in days, not quarters.</p>
-      <p>Most of what runs under <strong>AIrecommend.ai</strong> I've built hands-on: AI visibility scanning and reporting, automated article and content publishing, lead-generation and outreach tools, and AI voice-receptionist demos. I work with modern web stacks and AI coding assistants, and I care most about the result: software that is live, measurable and earning attention.</p>
+      <p class="lead-line">I ship production, full-stack AI systems: designed, built, deployed and maintained by the person who has to answer for the result.</p>
+      <p>That means <strong>API and webhook orchestration</strong> across payments, telephony, email and CRM; <strong>edge deployments on Cloudflare Workers and D1</strong>; and <strong>LLM cost and routing control</strong>, with cost-aware model choice, fallbacks across providers, and hard daily usage caps. I work AI-assisted and move fast, with version control and pre-deploy checks to keep it honest.</p>
     </div>
     <div class="pursuit-grid">
       <div class="pursuit jewel reveal">
@@ -735,13 +742,34 @@
         <p>AI-assisted coding, rapid prototyping, and shipping early. Version control on GitHub, automated deployments, and structured data so both people and answer engines can read the work.</p>
       </div>
     </div>
-        <div class="pursuit-grid reveal" style="margin-top:22px;">
-      <div class="pursuit"><h3>AI chatbot &amp; scheduling bot</h3><p>Answers questions and books appointments for small businesses. <a href="articles/ai-chatbot-scheduling-bot-small-business.html">How it works →</a></p></div>
-      <div class="pursuit"><h3>AI voice receptionist</h3><p>Answers calls, captures leads and supports booking. <a href="articles/ai-voice-agent-receptionist-small-business.html">How it works →</a></p></div>
-      <div class="pursuit"><h3>Daily AEO content engine</h3><p>Two indexed articles a day, the same engine that runs this site's library. <a href="articles/two-articles-a-day-aeo-content-engine.html">How it works →</a></p></div>
-      <div class="pursuit"><h3>Who's There</h3><p>Consent-based visitor identification with a built-in CRM and hot-lead score. <a href="articles/whos-there-consent-based-visitor-identification.html">How it works →</a></p></div>
+    <div class="proof-head reveal"><h3>Build proof</h3><p>Four tools, with the stack, something to try, the code and the design notes for each.</p></div>
+    <div class="pursuit-grid proof-grid reveal">
+      <div class="pursuit">
+        <h3>AI chatbot &amp; scheduling bot</h3>
+        <p>Answers customer questions from the business’s own facts, captures leads and hands visitors to a booking link.</p>
+        <div class="stack-line">Cloudflare Workers · D1 · Workers AI · Stripe</div>
+        <div class="proof-links"><a href="https://www.airecommend.ai/callme" target="_blank" rel="noopener">Live product ↗</a><a href="mailto:scott@airecommend.ai?subject=Code%20walkthrough%20request">Code walkthrough</a><a href="/contract#chatbot">Architecture</a><a href="articles/ai-chatbot-scheduling-bot-small-business.html">Overview</a></div>
+      </div>
+      <div class="pursuit">
+        <h3>AI voice receptionist</h3>
+        <p>Built to answer routine questions, take a message and transfer urgent callers to a person. Sample call and setup are live; phone lines are next.</p>
+        <div class="stack-line">Cloudflare Workers · D1 · Telnyx · Webhooks</div>
+        <div class="proof-links"><a href="https://www.airecommend.ai/callme" target="_blank" rel="noopener">Sample call ↗</a><a href="mailto:scott@airecommend.ai?subject=Code%20walkthrough%20request">Code walkthrough</a><a href="/contract#voice">Architecture</a><a href="articles/ai-voice-agent-receptionist-small-business.html">Overview</a></div>
+      </div>
+      <div class="pursuit">
+        <h3>Daily AEO content engine</h3>
+        <p>Two indexed articles a day, the same engine that runs this site’s library.</p>
+        <div class="stack-line">Python · Claude API · GitHub Actions · IndexNow</div>
+        <div class="proof-links"><a href="articles/index.html">Live output</a><a href="https://github.com/airecommend-ai-team/scotttischler-site" target="_blank" rel="noopener">GitHub ↗</a><a href="/contract#content-engine">Architecture</a><a href="articles/two-articles-a-day-aeo-content-engine.html">Overview</a></div>
+      </div>
+      <div class="pursuit">
+        <h3>Who's There</h3>
+        <p>Consent-based visitor identification with a built-in CRM and hot-lead score.</p>
+        <div class="stack-line">Cloudflare Workers · D1 · HubSpot · Resend</div>
+        <div class="proof-links"><a href="https://www.airecommend.ai/whosthere/demo" target="_blank" rel="noopener">Live demo ↗</a><a href="mailto:scott@airecommend.ai?subject=Code%20walkthrough%20request">Code walkthrough</a><a href="/contract#whos-there">Architecture</a><a href="articles/whos-there-consent-based-visitor-identification.html">Overview</a></div>
+      </div>
     </div>
-    <p class="reveal" style="margin-top:28px;"><a class="btn btn-ghost" href="articles/index.html">Read my build notes &amp; articles</a></p>
+    <p class="reveal" style="margin-top:28px;"><a class="btn btn-ghost" href="/contract">Hiring for contract work? See my builder page</a></p>
   </div>
 </section>
 
@@ -777,11 +805,12 @@
 <section id="stats">
   <div class="wrap">
     <div class="stat-row">
-      <div class="stat-b reveal"><div class="big" data-count="37" data-suffix="%">0%</div><div class="cap">of consumers now begin searches with AI tools rather than Google.</div></div>
-      <div class="stat-b reveal"><div class="big" data-count="68" data-prefix="~" data-suffix="%">0%</div><div class="cap">of Google searches end zero-click — no link is ever opened.</div></div>
-      <div class="stat-b reveal"><div class="big" data-count="3.8" data-suffix="×" data-dec="1">0×</div><div class="cap">higher AI citation rates for businesses running full AEO.</div></div>
-      <div class="stat-b reveal"><div class="big" data-count="142" data-suffix="%">0%</div><div class="cap">average lift in AI-referred qualified leads within 90 days.</div></div>
+      <div class="stat-b reveal"><div class="big">37%</div><div class="cap">of consumers who use AI tools start their searches there instead of a search engine.</div></div>
+      <div class="stat-b reveal"><div class="big">68%</div><div class="cap">of U.S. Google searches end without a click.</div></div>
+      <div class="stat-b reveal"><div class="big">3.8×</div><div class="cap">higher AI citation rates for businesses running full AEO.</div></div>
+      <div class="stat-b reveal"><div class="big">142%</div><div class="cap">average lift in AI-referred qualified leads within 90 days.</div></div>
     </div>
+    <p class="stat-src">Sources: 37%, <a href="https://searchengineland.com/consumers-start-searches-ai-not-google-study-467159" target="_blank" rel="noopener">Eight Oh Two 2026 study</a> (500 AI-tool users). 68%, <a href="https://searchengineland.com/google-zero-click-searches-2026-study-479717" target="_blank" rel="noopener">SparkToro and Similarweb</a>, January to April 2026. 3.8× and 142%, AIrecommend.ai research, State of AI Search 2026; averages, not a guarantee.</p>
   </div>
 </section>
 
@@ -813,7 +842,7 @@
       <a href="articles/get-cited-by-chatgpt-claude-perplexity.html" class="insight small reveal" style="text-decoration:none;">
         <div>
           <div class="kicker">Playbook</div>
-          <h3>Get Cited by ChatGPT, Claude &amp; Perplexity</h3>
+          <h3>How to Get Cited Inside AI Answers</h3>
           <p>The exact system for earning citations inside AI answers.</p>
         </div>
         <span class="go">Read article →</span>
@@ -872,7 +901,7 @@
       <h2>Frequently asked.</h2>
     </div>
     <div class="faq-wrap reveal">
-      <div class="faq-item"><button class="faq-q">What exactly does AIrecommend.ai do?<span class="plus"></span></button><div class="faq-a"><p>AIrecommend.ai helps businesses become the ones AI assistants recommend. As people shift from Google to tools like ChatGPT, Claude, and Perplexity, we build the entity authority and structured knowledge those systems reward — so you get cited and recommended, not skipped.</p></div></div>
+      <div class="faq-item"><button class="faq-q">What exactly does AIrecommend.ai do?<span class="plus"></span></button><div class="faq-a"><p>AIrecommend.ai helps businesses become the ones AI assistants recommend. As people shift from traditional search to ChatGPT, Claude, Gemini, Google AI Overviews, Perplexity, and Grok, we build the entity authority and structured knowledge those systems reward — so you get cited and recommended, not skipped.</p></div></div>
       <div class="faq-item"><button class="faq-q">What is Answer Engine Optimization (AEO)?<span class="plus"></span></button><div class="faq-a"><p>AEO is the discipline of optimizing to be the answer an AI gives, rather than a link on a results page. Where SEO chased rankings, AEO earns citations and recommendations inside generative-AI responses — the new front door for discovery.</p></div></div>
       <div class="faq-item"><button class="faq-q">Do you speak or advise?<span class="plus"></span></button><div class="faq-a"><p>Yes. I speak on AI search, AEO, and how brands earn authority in the AI era, and I advise founders and teams navigating the shift. The fastest way to start a conversation is the contact form below or email.</p></div></div>
       <div class="faq-item"><button class="faq-q">What are the jewelry and fitness projects?<span class="plus"></span></button><div class="faq-a"><p>They're lifelong personal pursuits. Scott Ryan is my jewelry design work — ethically sourced, custom fine pieces. Fitness has been a daily discipline for decades. Both feed the same instincts I bring to building companies: craft, consistency, and taste.</p></div></div>
@@ -923,7 +952,7 @@
       <h3>The AI Recommendation Study &amp; the Tischler AI Index</h3>
       <p>We asked live AI engines real "recommend me a business" questions and recorded exactly what they named. The result is a first-of-its-kind look at how AI decides who gets recommended — and a benchmark brands can measure themselves against.</p>
       <div class="rs-actions">
-        <a href="/tischler-ai-index.html" class="btn btn-solid">View the Tischler AI Index
+        <a href="/study/tischler-ai-index.html" class="btn btn-solid">View the Tischler AI Index
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="/articles/ai-recommendation-study-2026" class="btn btn-ghost">Read the full study</a>
       </div>
@@ -947,17 +976,17 @@
       <p style="margin-top:12px;"><a href="/certificates.html" style="color:var(--accent-2);border-bottom:1px solid var(--line-2);padding-bottom:2px;font-size:14px;">View all certificates &amp; documents →</a></p>
     </div>
     <div class="cert-grid reveal">
-        <div class="cert-item"><div class="inst">Harvard Business School Online</div><div class="title">Negotiation Mastery</div><div class="meta"><span>Completed 2022</span></div></div>
+        <div class="cert-item"><div class="inst">Harvard Business School Online</div><div class="title">Negotiation Mastery</div><div class="meta"><span>Completed 2022</span> · <a class="verify" href="/credentials/harvard-negotiation-mastery-ediploma.pdf" target="_blank" rel="noopener">Diploma (PDF) ↗</a></div></div>
         <div class="cert-item"><div class="inst">Harvard Business School Online</div><div class="title">Entrepreneurship Essentials</div><div class="meta"><span>Completed 2019</span></div></div>
-        <div class="cert-item"><div class="inst">Harvard University (via Coursera)</div><div class="title">How to Set Up a Facebook Ads Campaign</div><div class="meta"><span>Completed 2024</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/USQ3WYKP38YM" target="_blank" rel="noopener">Verify ↗</a></div></div>
+        <div class="cert-item"><div class="inst">Coursera</div><div class="title">How to Set Up a Facebook Ads Campaign</div><div class="meta"><span>Completed 2024</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/USQ3WYKP38YM" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">The Wharton School · Univ. of Pennsylvania</div><div class="title">Crowdfunding</div><div class="meta"><span>Completed 2023</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/H6NTPJ7VEP96" target="_blank" rel="noopener">Verify ↗</a></div></div>
-        <div class="cert-item"><div class="inst">Wharton Executive Education · Univ. of Pennsylvania</div><div class="title">Scaling a Business: How to Build a USD 1 Billion+ Unicorn</div><div class="meta"><span>Completed 2022</span> · <a class="verify" href="https://certificates.emeritus.org/d17202c4-bd8e-4b57-a55e-e2da6b43fcef" target="_blank" rel="noopener">Verify</a></div></div>
+        <div class="cert-item"><div class="inst">Wharton Executive Education · Univ. of Pennsylvania</div><div class="title">Scaling a Business: How to Build a USD 1 Billion+ Unicorn</div><div class="meta"><span>Completed 2022</span> · <a class="verify" href="https://certificates.emeritus.org/d17202c4-bd8e-4b57-a55e-e2da6b43fcef" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">The Wharton School · Univ. of Pennsylvania</div><div class="title">Viral Marketing & How to Craft Contagious Content</div><div class="meta"><span>Completed 2019</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/MFEACXEG3RMM" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">Stanford University</div><div class="title">Introduction to Food and Health</div><div class="meta"><span>Completed 2017</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/CKKRZ9RPRHKM" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">Yale University</div><div class="title">Anatomy of the Upper and Lower Extremities</div><div class="meta"><span>Completed 2026</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/9VZCABAWMEBL" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">Yale University</div><div class="title">Introduction to Psychology</div><div class="meta"><span>Completed 2026</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/7R7SGN9RQJA9" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">University of Oxford · Saïd Business School</div><div class="title">Fundamentals of Real Estate Investment (OXFREP01)</div><div class="meta"><span>Completed 2026</span> · <a class="verify" href="https://courses.edx.org/certificates/aca46ca9ffd944bf967b36335e671d63" target="_blank" rel="noopener">Verify ↗</a></div></div>
-        <div class="cert-item"><div class="inst">Microsoft (via edX)</div><div class="title">MS-AI-102: AI Agents for Everyone</div><div class="meta"><span>Completed 2026</span> · <a class="verify" href="https://courses.edx.org/certificates/ecb20267a600456ea8af54de4c6236f6" target="_blank" rel="noopener">Verify</a></div></div>
+        <div class="cert-item"><div class="inst">Microsoft (via edX)</div><div class="title">MS-AI-102: AI Agents for Everyone</div><div class="meta"><span>Completed 2026</span> · <a class="verify" href="https://courses.edx.org/certificates/ecb20267a600456ea8af54de4c6236f6" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">Coursera</div><div class="title">Organic Marketing: Facebook Groups for Small Businesses</div><div class="meta"><span>Completed 2024</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/7R9ASKG834X7" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">Google</div><div class="title">Foundations of Digital Marketing & E‑Commerce</div><div class="meta"><span>Completed 2023</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/93GRMQM9GP76" target="_blank" rel="noopener">Verify ↗</a></div></div>
         <div class="cert-item"><div class="inst">University of California, Davis</div><div class="title">Introduction to Google SEO</div><div class="meta"><span>Completed 2017</span> · <a class="verify" href="https://www.coursera.org/account/accomplishments/verify/9RTBL9HTBZJG" target="_blank" rel="noopener">Verify ↗</a></div></div>
@@ -1029,6 +1058,7 @@
           <a href="#airecommend">AIrecommend.ai</a>
           <a href="#framework">Framework</a>
           <a href="#insights">Insights</a>
+          <a href="/contract">Contract work</a>
           <a href="#pursuits">Pursuits</a>
           <a href="#contact">Contact</a>
           <a href="/privacy.html">Privacy Policy</a>
@@ -1105,11 +1135,15 @@
   menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
   navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
 
-  // rotator
+  // rotator: one word in the page at a time, so copied, crawled and spoken text always reads cleanly
   (function () {
-    const items = Array.from(document.querySelectorAll('#rotator span')).filter(s => !s.classList.contains('spacer'));
+    const el = document.getElementById('rotator'), words = ['recommends', 'cites', 'trusts', 'names first'];
+    if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let i = 0;
-    setInterval(() => { items[i].classList.remove('active'); i = (i + 1) % items.length; items[i].classList.add('active'); }, 2300);
+    setInterval(() => {
+      el.classList.add('out');
+      setTimeout(() => { i = (i + 1) % words.length; el.textContent = words[i]; el.classList.remove('out'); }, 350);
+    }, 2600);
   })();
 
   // reveal
@@ -1117,26 +1151,6 @@
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-  // animated counters
-  const counted = new WeakSet();
-  const cio = new IntersectionObserver((entries) => {
-    entries.forEach(e => {
-      if (!e.isIntersecting || counted.has(e.target)) return;
-      counted.add(e.target);
-      const el = e.target, target = parseFloat(el.dataset.count), dec = parseInt(el.dataset.dec || '0'),
-            pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
-      const dur = 1400, t0 = performance.now();
-      function tick(now) {
-        const p = Math.min(1, (now - t0) / dur), eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = pre + (target * eased).toFixed(dec) + suf;
-        if (p < 1) requestAnimationFrame(tick);
-        else el.textContent = pre + target.toFixed(dec) + suf;
-      }
-      requestAnimationFrame(tick);
-    });
-  }, { threshold: 0.5 });
-  document.querySelectorAll('[data-count]').forEach(el => cio.observe(el));
 
   // active nav highlight
   const navMap = {};
@@ -1196,9 +1210,9 @@
   const AI_ENDPOINT = null;
   const KB = [
     { k: ['airecommend','what do you do','company','platform','aeo','answer engine','business','service'],
-      a: "AIrecommend.ai is my company. As people move from Google to AI assistants, we make businesses the ones AI actually <b>recommends</b> — through Answer Engine Optimization: entity authority, structured knowledge, and answer optimization across ChatGPT, Claude, Gemini, Grok, and Perplexity. More at <a href='https://airecommend.ai' target='_blank' rel='noopener'>airecommend.ai</a>." },
+      a: "AIrecommend.ai is my company. As people move from Google to AI assistants, we make businesses the ones AI actually <b>recommends</b> — through Answer Engine Optimization: entity authority, structured knowledge, and answer optimization across ChatGPT, Claude, Gemini, Google AI Overviews, Perplexity, and Grok. More at <a href='https://airecommend.ai' target='_blank' rel='noopener'>airecommend.ai</a>." },
     { k: ['research','epistemic','state of ai','study','data','stats','report','note','paper'],
-      a: "My 2026 research note, “State of AI Search 2026: The Epistemic Shift,” draws on 1,200+ business scans. Headlines: 37% of searches now start with AI, ~58–68% of Google searches are zero-click, and full AEO drives 3.8× higher AI citation rates and ~142% more AI-referred leads within 90 days." },
+      a: "My 2026 research note, “State of AI Search 2026: The Epistemic Shift,” draws on 1,200+ business scans. Headlines: 37% of consumers who use AI tools start their searches there (Eight Oh Two, 2026), 68% of U.S. Google searches end without a click (SparkToro, 2026), and in our own research full AEO averaged 3.8× higher AI citation rates and 142% more AI-referred leads within 90 days. Averages, not a guarantee." },
     { k: ['jewelry','jewellery','scott ryan','lotus','diamond','ring','design'],
       a: "Jewelry is a lifelong creative pursuit — the Scott Ryan line, built on ethically sourced, conflict-free stones and custom pieces, including the signature “Lotus Goddess” in 18K gold with rare plique-à-jour enameling. Some of it lives on <a href='https://www.instagram.com/scottryantischler/' target='_blank' rel='noopener'>Instagram</a>." },
     { k: ['fitness','gym','workout','strength','health','lift','train'],
