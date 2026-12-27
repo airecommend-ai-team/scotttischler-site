@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>What to Keep Out of Your Chatbot&#x27;s Knowledge Base</title>
+      <link>https://scotttischler.dev/articles/what-to-keep-out-of-your-chatbot-knowledge-base.html</link>
+      <guid>https://scotttischler.dev/articles/what-to-keep-out-of-your-chatbot-knowledge-base.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+      <description>A customer chatbot can repeat anything you load into it. The documents I would never upload, and how to check what yours already knows.</description>
+    </item>
+    <item>
+      <title>Say Who You Are Not For: The Section That Helps AI Match You Correctly</title>
+      <link>https://scotttischler.dev/articles/who-this-is-not-for-section-ai-fit.html</link>
+      <guid>https://scotttischler.dev/articles/who-this-is-not-for-section-ai-fit.html</guid>
+      <category>Content</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Most sites claim to serve everyone. Stating who you are not a fit for gives an assistant the edges it needs to match you to the right person.</description>
+    </item>
+    <item>
       <title>Turn On Two-Step Sign-In for Your AI Tools Before Anything Else</title>
       <link>https://scotttischler.dev/articles/mfa-on-ai-tool-accounts-small-business.html</link>
       <guid>https://scotttischler.dev/articles/mfa-on-ai-tool-accounts-small-business.html</guid>

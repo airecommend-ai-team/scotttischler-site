@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"what-to-keep-out-of-your-chatbot-knowledge-base",
+"What to Keep Out of Your Chatbot's Knowledge Base",
+"AI Security",
+"2026-12-27"
+],
+[
+"who-this-is-not-for-section-ai-fit",
+"Say Who You Are Not For: The Section That Helps AI Match You Correctly",
+"Content",
+"2026-12-27"
+],
+[
 "mfa-on-ai-tool-accounts-small-business",
 "Turn On Two-Step Sign-In for Your AI Tools Before Anything Else",
 "AI Security",
@@ -1700,6 +1712,8 @@
 ]
 ],
 "live": [
+"what-to-keep-out-of-your-chatbot-knowledge-base",
+"who-this-is-not-for-section-ai-fit",
 "mfa-on-ai-tool-accounts-small-business",
 "ai-visibility-log-what-to-record",
 "ai-browser-extensions-what-they-can-read",
