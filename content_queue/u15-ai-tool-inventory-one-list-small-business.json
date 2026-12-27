@@ -1,0 +1,30 @@
+{
+ "slug": "ai-tool-inventory-one-list-small-business",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Make One List of Every AI Tool Your Business Uses",
+ "desc": "You cannot protect AI tools you do not know you have. A simple inventory of every tool, its owner and what it can reach is where I would start.",
+ "card": "You cannot protect AI tools you do not know you have. Start with one plain list.",
+ "body": "<p><strong>Before you buy a security product or write a policy, make one list of every AI tool your business uses, who owns each one and what each one can reach.</strong> I start here with small businesses because almost every other safeguard depends on it. You cannot remove a former employee from a tool nobody remembers signing up for, and you cannot limit access you never knew was granted.</p><h2>Why the list comes first</h2><p>In my experience, AI tools arrive in a small business one at a time, and rarely through the owner. Someone tries a writing assistant. Someone adds a notetaker to a call. A feature gets switched on inside software you already pay for. None of it feels like a decision, so none of it gets written down. My read is that the risk in most small teams is less about any single tool and more about nobody having the whole picture.</p><h2>What to write down for each tool</h2><ul><li><strong>The name of the tool</strong> and what the team uses it for, in one line.</li><li><strong>The owner.</strong> One named person who answers for it.</li><li><strong>Who has a login,</strong> and whether each person has their own.</li><li><strong>What it is connected to.</strong> Email, calendar, shared drives, the customer database, the website, a payment account.</li><li><strong>What it is allowed to do there.</strong> Read only, or also send, edit, delete or spend.</li><li><strong>What kind of information goes into it.</strong> Customer details, staff details, financial records, or only public material.</li><li><strong>How it is paid for,</strong> and on whose card.</li><li><strong>How to turn it off,</strong> and who is able to.</li></ul><h2>How to find the tools you forgot</h2><ol><li><strong>Ask the team, without blame.</strong> Say plainly that nobody is in trouble. You want an honest list more than a tidy one.</li><li><strong>Look at the bills.</strong> Card statements and expense claims show subscriptions people have stopped thinking about.</li><li><strong>Check the connected apps pages.</strong> Your email and file storage accounts usually list which outside apps have been granted access.</li><li><strong>Look inside software you already use.</strong> Many business tools now include AI features that may be on by default.</li><li><strong>Check browsers.</strong> Extensions are easy to install and easy to forget.</li><li><strong>Do not skip free and personal accounts.</strong> A free tool used with customer information belongs on the list as much as a paid one.</li></ol><h2>What to do once you can see it</h2><ul><li><strong>Remove what nobody uses.</strong> Close the account and disconnect it, do not just stop opening it.</li><li><strong>Cut access that is wider than the job.</strong> If a tool only drafts replies, question why it can delete files.</li><li><strong>Give every tool an owner.</strong> An unowned tool is the one that gets missed when someone leaves.</li><li><strong>Flag the sensitive ones.</strong> Any tool that touches customer or financial information deserves a closer look at its settings.</li></ul><h2>Keep it alive</h2><p>A list made once goes stale. I would tie it to events you already have: a new hire, a departure, a new subscription, and a regular date on the calendar to read it top to bottom. Keep it somewhere the owner and one other trusted person can open, and keep passwords and keys out of it. The list says what exists, it is not a place to store secrets.</p><p>It does not need special software. A shared sheet with one row per tool is enough, and an honest rough list today beats a perfect one you never finish.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An inventory of AI tools is the base that other safeguards depend on.",
+  "Record the owner, the logins, the connections, the permissions and the kind of information for each tool.",
+  "Find forgotten tools through the team, the bills, connected apps pages, built-in features and browser extensions.",
+  "Use the list to remove unused tools, narrow access and name an owner for each one.",
+  "Review the list whenever someone joins or leaves, when you add a tool, and on a regular date."
+ ],
+ "faq": [
+  [
+   "What is an AI tool inventory?",
+   "It is a single list of every AI tool your business uses, with the owner, who can log in, what it connects to, what it is allowed to do and what information goes into it."
+  ],
+  [
+   "How do I find AI tools my team is using without telling me?",
+   "Ask without blame, then check card statements, the connected apps pages in your email and file storage accounts, AI features inside software you already use, and browser extensions."
+  ],
+  [
+   "How often should a small business review its AI tools?",
+   "My read is that it works best tied to events: when someone joins or leaves, when a tool is added, and on a regular calendar date. There is no single right schedule."
+  ]
+ ]
+}

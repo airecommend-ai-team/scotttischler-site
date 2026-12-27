@@ -1,0 +1,30 @@
+{
+ "slug": "payment-methods-where-ai-can-read-them",
+ "cat": "Local",
+ "read": "4 min read",
+ "title": "Cards, Financing, Payment Plans: Say How People Can Pay Where AI Can Read It",
+ "desc": "People ask AI who takes cards, offers payment plans or accepts their coverage. If your site never says how you get paid, it has nothing to repeat.",
+ "card": "If your site never says how customers can pay, an assistant has nothing to repeat.",
+ "body": "<p><strong>Write down how customers can pay you, in plain text on your own site, because an AI assistant asked to find a business that takes a certain kind of payment can only work with what it can read.</strong> People do not just ask who is good. They ask who offers a payment plan, who takes a card over the phone, who accepts their coverage, who wants a deposit. In my experience, most small business sites answer none of that, even though the owner could answer every one of those questions in a breath.</p><h2>Why this detail gets left out</h2><p>Payment feels like something you sort out at the counter. So it lives on a sticker by the register, in a line on the invoice or in the head of whoever answers the phone. None of those places is readable online. I cannot see inside any assistant, and nobody outside those companies can promise how an answer is put together. My read, from watching these answers, is that when a question includes a condition like a payment plan, a business that states it clearly is easier to name than one that leaves it to a guess.</p><h2>What to state</h2><ul><li><strong>The ways you accept payment.</strong> Cards, cash, checks, bank transfer, online payment, whatever is true.</li><li><strong>When payment is due.</strong> Up front, on completion, on delivery, or by invoice with a set term.</li><li><strong>Deposits.</strong> Whether you take one, when, and what happens to it if the customer cancels.</li><li><strong>Payment plans or financing.</strong> Whether you offer them, for which services, and that terms depend on approval if they do.</li><li><strong>Coverage and benefits.</strong> If your field deals with insurance or benefit programs, say which ones you work with and tell people to confirm their own plan with you.</li><li><strong>What you do not accept.</strong> Saying it saves a wasted trip and is as useful as the yes.</li><li><strong>Extra charges.</strong> If a payment method carries a fee, say so plainly.</li></ul><h2>Where to put it</h2><ol><li><strong>A short payment section</strong> on the page where you describe your services or pricing.</li><li><strong>Your FAQ,</strong> worded the way a customer asks: Do you offer payment plans? Do you take cards?</li><li><strong>Your contact or booking page,</strong> near the point where someone decides to reach out.</li><li><strong>Your business listings.</strong> Where a profile has a field for payment options, fill it in with the same answer.</li></ol><h2>Write it as sentences</h2><p>A row of card logos in the footer is an image. It tells a visitor something and may tell a machine nothing. Keep the logos if you like them, and add a sentence that says the same thing in words.</p><h2>Keep it true</h2><p>Only state what you do today. If you stop offering a plan or change a deposit rule, update the page the same day, and update your listings to match. Be careful with promises about financing, since approval and terms are usually not yours to guarantee. Say what is available and point people to you for the specifics.</p><h2>Test it</h2><ol><li>Ask an assistant for a business like yours that offers the payment option you want to be known for.</li><li>Ask it directly how customers can pay your business.</li><li>Note what it says, fix the page that is missing the answer, and ask again in a few weeks.</li></ol><p>You already know these answers. The work is writing them where someone other than your front desk can find them.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "People ask AI assistants about payment options, not only about quality.",
+  "State accepted payment methods, when payment is due, deposits, plans and what you do not accept.",
+  "Put the answer on your services or pricing page, FAQ, contact page and business listings.",
+  "Write it as sentences, not only as logos or images.",
+  "Keep it current and avoid promising financing terms you do not control."
+ ],
+ "faq": [
+  [
+   "Why should my website say what payment methods I accept?",
+   "People ask AI assistants for businesses that fit a payment need, such as a payment plan or card payments. An assistant can only repeat what it can read, so a clear written statement gives it something to use."
+  ],
+  [
+   "Where should payment information go on a small business website?",
+   "On the services or pricing page, in the FAQ, near the contact or booking form, and in any business listing that has a field for payment options. Use the same answer everywhere."
+  ],
+  [
+   "Should I mention financing on my website?",
+   "If you offer it, say so and say which services it applies to, and make clear that approval and terms vary. This is my read as a practitioner, not legal or financial advice."
+  ]
+ ]
+}
