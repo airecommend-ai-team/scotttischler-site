@@ -14,6 +14,31 @@
   </url>
 
   <url>
+    <loc>https://scotttischler.dev/articles/fake-ai-tools-and-lookalike-downloads.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/fake-ai-tools-and-lookalike-downloads.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/new-owner-same-business-ai-ownership-change.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://scotttischler.dev/articles/pdf/new-owner-same-business-ai-ownership-change.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
     <loc>https://scotttischler.dev/articles/what-to-keep-out-of-your-chatbot-knowledge-base.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>

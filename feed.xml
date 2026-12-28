@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>Fake AI Tools and Lookalike Downloads: How a Small Team Gets Caught</title>
+      <link>https://scotttischler.dev/articles/fake-ai-tools-and-lookalike-downloads.html</link>
+      <guid>https://scotttischler.dev/articles/fake-ai-tools-and-lookalike-downloads.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Scammers dress up bad software as popular AI tools. The signs I look for and a simple rule for how a small team should install anything.</description>
+    </item>
+    <item>
+      <title>New Owner, Same Business: Telling AI About a Change of Ownership</title>
+      <link>https://scotttischler.dev/articles/new-owner-same-business-ai-ownership-change.html</link>
+      <guid>https://scotttischler.dev/articles/new-owner-same-business-ai-ownership-change.html</guid>
+      <category>Entity Authority</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <description>After a sale, assistants can keep naming the old owner or treat the business as new. How I would publish an ownership change so it sticks.</description>
+    </item>
+    <item>
       <title>What to Keep Out of Your Chatbot&#x27;s Knowledge Base</title>
       <link>https://scotttischler.dev/articles/what-to-keep-out-of-your-chatbot-knowledge-base.html</link>
       <guid>https://scotttischler.dev/articles/what-to-keep-out-of-your-chatbot-knowledge-base.html</guid>

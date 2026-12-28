@@ -26,6 +26,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [Fake AI Tools and Lookalike Downloads: How a Small Team Gets Caught](https://scotttischler.dev/articles/fake-ai-tools-and-lookalike-downloads.html): Scammers dress up bad software as popular AI tools. The signs I look for and a simple rule for how a small team should install anything.
+- [New Owner, Same Business: Telling AI About a Change of Ownership](https://scotttischler.dev/articles/new-owner-same-business-ai-ownership-change.html): After a sale, assistants can keep naming the old owner or treat the business as new. How I would publish an ownership change so it sticks.
 - [What to Keep Out of Your Chatbot's Knowledge Base](https://scotttischler.dev/articles/what-to-keep-out-of-your-chatbot-knowledge-base.html): A customer chatbot can repeat anything you load into it. The documents I would never upload, and how to check what yours already knows.
 - [Say Who You Are Not For: The Section That Helps AI Match You Correctly](https://scotttischler.dev/articles/who-this-is-not-for-section-ai-fit.html): Most sites claim to serve everyone. Stating who you are not a fit for gives an assistant the edges it needs to match you to the right person.
 - [Turn On Two-Step Sign-In for Your AI Tools Before Anything Else](https://scotttischler.dev/articles/mfa-on-ai-tool-accounts-small-business.html): An AI account holds prompts, files and connections to other systems. Why I put two-step sign-in first on the list for a small business.
