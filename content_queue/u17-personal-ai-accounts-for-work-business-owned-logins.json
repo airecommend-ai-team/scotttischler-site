@@ -1,0 +1,30 @@
+{
+ "slug": "personal-ai-accounts-for-work-business-owned-logins",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Personal AI Accounts at Work: Why the Business Should Own the Login",
+ "desc": "When staff do company work in AI accounts they opened themselves, the history leaves with them. Here is how I would move that work to accounts you own.",
+ "card": "If the account belongs to the employee, so does everything your business typed into it.",
+ "body": "<p><strong>If your team does company work in AI accounts they opened with their own personal email, move that work to accounts the business owns, because whoever owns the login owns the history, the settings and the way back in.</strong> This is one of the most common things I find when I look at how a small team actually uses AI. Someone signed up on a weekend to try a tool, it turned out to be useful, and it quietly became part of the job.</p><h2>Why it matters</h2><p>A personal account sits outside everything you control. You cannot see what was shared with it, you cannot change its settings, and you cannot close it. When that person moves on, the conversations, uploaded files and saved instructions go with them. That can include customer details, pricing, drafts of contracts and the prompts your process now depends on.</p><p>There is also the plain question of terms. Consumer plans and business plans from the same company can treat your data differently, and the only way to know is to read the terms for the plan you are actually on. I am not going to tell you what any vendor does, because it varies and it changes. My point is that with a personal account, you never got to choose.</p><h2>How to find out what is in use</h2><ul><li><strong>Ask, without blame.</strong> Tell the team you are not looking to punish anyone. You want a list of what people use and which email they signed up with.</li><li><strong>Look at expense claims.</strong> A tool someone pays for and claims back is a tool the business relies on.</li></ul><h2>Moving to accounts the business owns</h2><ol><li><strong>Pick the tools you will keep.</strong> If people found something useful, that is worth knowing. Approve it properly instead of banning it.</li><li><strong>Open the account under a company email</strong> on your own domain, with the business as the account owner and an owner or manager as the administrator.</li><li><strong>Give each person their own seat.</strong> One login per person, so you can remove one without disturbing the rest.</li><li><strong>Turn on the stronger sign-in option</strong> the tool offers, and set the data and sharing settings once, at the account level.</li><li><strong>Bring over what you need.</strong> Ask staff to copy the prompts and working documents the business depends on into the company account or a shared folder.</li><li><strong>Ask them to clear company material</strong> out of the personal account. You are relying on their good faith here, which is exactly why you want to do this while they still work for you.</li></ol><h2>Make the rule easy to follow</h2><p>People use personal accounts when the approved route is slow or missing. If a staff member needs a tool, give them a quick way to ask and a quick answer. A short written line helps: company work happens in company accounts, and if you need a tool we do not have, ask and we will sort it out.</p><h2>What I would not do</h2><p>I would not ask anyone to hand over the password to their personal account, and I would not go looking through it. That account is theirs. The fix is to give the work a proper home, not to take over someone's private one.</p><p>My read is that this is less a technology problem than a housekeeping one. The business should hold the keys to the places where its work lives.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Whoever owns the login owns the history, the settings and the way back in.",
+  "Work done in a personal AI account can leave with the employee.",
+  "Find out what is in use by asking without blame and checking expense claims.",
+  "Open approved tools under a company email, with a seat for each person.",
+  "Make it quick to request a tool so people have no reason to go around you."
+ ],
+ "faq": [
+  [
+   "Is it a problem if employees use personal AI accounts for work?",
+   "In my read, yes. The business cannot see, set up or close an account it does not own, and the work done there can leave with the person. Moving that work to company-owned accounts fixes it."
+  ],
+  [
+   "How do I find out which AI tools my staff signed up for themselves?",
+   "Ask the team directly and make clear nobody is in trouble. Look at expense claims for tool subscriptions, and note which email each person used to sign up."
+  ],
+  [
+   "Should I ask an employee for the password to their personal AI account?",
+   "I would not. That account belongs to them. Open a company account instead, move the work the business needs into it, and ask them to clear company material from the personal one. This is not legal advice."
+  ]
+ ]
+}
