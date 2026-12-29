@@ -1,0 +1,30 @@
+{
+ "slug": "lost-or-stolen-phone-signed-in-ai-apps",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "A Lost Phone With AI Apps Still Signed In: What to Do in the First Hour",
+ "desc": "A phone left in a rideshare is also a signed-in AI account with your chat history and connected tools. Here is the plan to write down before it happens.",
+ "card": "A lost phone is also a signed-in AI account. Decide what you will do about it before it goes missing.",
+ "body": "<p><strong>If a phone or laptop with work AI apps goes missing, sign that device out of every AI account from another device, change the passwords, and review what those accounts were connected to, in that order and without waiting to see if it turns up.</strong> Most owners think about a lost phone in terms of email and banking. The AI apps get forgotten, and they often hold more than people realize.</p><h2>What is actually on that phone</h2><p>An AI app that stays signed in is more than a chat window. Think about what a stranger could open:</p><ul><li><strong>Chat history.</strong> Every question your employee asked, including the ones with customer names, prices, contracts or staff issues pasted in.</li><li><strong>Uploaded files.</strong> Documents and spreadsheets that were shared with the tool and may still be attached to old conversations.</li><li><strong>Connected accounts.</strong> If the AI tool was linked to email, a calendar, a shared drive or a booking system, the app may be a side door into those.</li></ul><p>None of this takes a clever attacker, only an unlocked screen or a weak passcode.</p><h2>The first hour</h2><ol><li><strong>Sign the device out remotely.</strong> Many tools have a setting that lists active sessions or lets you sign out everywhere. Use it from a computer you trust.</li><li><strong>Change the password</strong> on each AI account that was on the device, and on the email account tied to it.</li><li><strong>Disconnect and reconnect integrations.</strong> If the tool was linked to email, files or a calendar, remove those links and add them back fresh once the account is secure.</li><li><strong>Lock or erase the device</strong> using the phone maker's lost-device feature, if you set it up ahead of time.</li><li><strong>Write down what was exposed.</strong> Which accounts, which connections, and roughly what kind of information was in the history.</li></ol><p>Menus differ from tool to tool and they change, so I am not going to pretend one set of clicks covers them all. The point is to know where those settings are before you need them.</p><h2>What to set up today, while nothing is lost</h2><ul><li><strong>A real screen lock</strong> on every device that touches work accounts, with a short auto-lock time.</li><li><strong>Lost-device features turned on,</strong> so a phone can be located, locked or wiped from somewhere else.</li><li><strong>Two-step sign-in</strong> on the AI accounts, with the backup codes stored somewhere that is not the phone.</li><li><strong>A short list</strong> of which AI apps are on which person's devices. You cannot sign out of what you do not know about.</li><li><strong>One sentence in your team rules:</strong> tell the owner the same day a device goes missing, no blame attached.</li></ul><p>That last one matters most, in my experience. People wait a day or two hoping the phone turns up, because they are embarrassed. A team that knows it is safe to speak up gives you that day back.</p><h2>Personal phones count too</h2><p>If your staff use their own phones for work AI tools, the same plan applies, and it is harder because you do not control the device. That is one more reason the business should own the account itself, so you can sign a device out without asking for anyone's personal password.</p><h2>After it is over</h2><p>If customer or employee information may have been exposed, you may have duties to tell people, and those depend on where you are and what field you are in. Talk to someone qualified about that.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "A signed-in AI app holds chat history, uploaded files and sometimes links into email, files and calendars.",
+  "When a device goes missing, sign it out remotely, change passwords and reconnect integrations right away.",
+  "Turn on screen locks, lost-device features and two-step sign-in before anything is lost.",
+  "Keep a list of which AI apps are on which devices so you know what to sign out of.",
+  "Make it safe for staff to report a missing device the same day."
+ ],
+ "faq": [
+  [
+   "What should I do if a phone with work AI apps is lost?",
+   "Sign that device out of each AI account from another device, change the passwords, disconnect and reconnect any linked email, file or calendar access, and use the phone's lost-device feature to lock or erase it. Do it right away instead of waiting to see if the phone turns up."
+  ],
+  [
+   "Why does a lost phone matter for AI tools?",
+   "A signed-in AI app can show chat history, uploaded files and saved notes, and it may be linked to other business accounts. Anyone who gets past the screen lock could read or use those."
+  ],
+  [
+   "How can a small business prepare for a lost device?",
+   "Use screen locks and lost-device features, turn on two-step sign-in for AI accounts, keep a list of which apps are on which devices, and ask staff to report a missing device the same day. This is my read as a practitioner, not legal advice."
+  ]
+ ]
+}
