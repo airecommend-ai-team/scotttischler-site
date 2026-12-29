@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>Before an AI Agent Can Spend Your Money: Limits Worth Setting First</title>
+      <link>https://scotttischler.dev/articles/ai-agents-with-payment-access-spending-limits.html</link>
+      <guid>https://scotttischler.dev/articles/ai-agents-with-payment-access-spending-limits.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AI agents can now place orders and pay for things. The limits, approvals and separate card I would set up before giving one any payment access.</description>
+    </item>
+    <item>
+      <title>Dead Links and Redirects: What Happens When AI Follows an Old Address</title>
+      <link>https://scotttischler.dev/articles/redirects-and-dead-pages-what-ai-does-with-them.html</link>
+      <guid>https://scotttischler.dev/articles/redirects-and-dead-pages-what-ai-does-with-them.html</guid>
+      <category>Technical</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Assistants cite page addresses they learned earlier. If those addresses now fail, the visitor and the citation are lost. How to keep them alive.</description>
+    </item>
+    <item>
       <title>Fake AI Tools and Lookalike Downloads: How a Small Team Gets Caught</title>
       <link>https://scotttischler.dev/articles/fake-ai-tools-and-lookalike-downloads.html</link>
       <guid>https://scotttischler.dev/articles/fake-ai-tools-and-lookalike-downloads.html</guid>

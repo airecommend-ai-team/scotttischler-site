@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-agents-with-payment-access-spending-limits",
+"Before an AI Agent Can Spend Your Money: Limits Worth Setting First",
+"AI Security",
+"2026-12-29"
+],
+[
+"redirects-and-dead-pages-what-ai-does-with-them",
+"Dead Links and Redirects: What Happens When AI Follows an Old Address",
+"Technical",
+"2026-12-29"
+],
+[
 "fake-ai-tools-and-lookalike-downloads",
 "Fake AI Tools and Lookalike Downloads: How a Small Team Gets Caught",
 "AI Security",
@@ -1724,6 +1736,8 @@
 ]
 ],
 "live": [
+"ai-agents-with-payment-access-spending-limits",
+"redirects-and-dead-pages-what-ai-does-with-them",
 "fake-ai-tools-and-lookalike-downloads",
 "new-owner-same-business-ai-ownership-change",
 "what-to-keep-out-of-your-chatbot-knowledge-base",
