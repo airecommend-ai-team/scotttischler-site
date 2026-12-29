@@ -106,14 +106,14 @@ footer a{{color:var(--soft)}}
 <div class="hero"><div class="wrap">
 <span class="cat">{ihtml.escape(a["cat"])}</span>
 <h1 class="title">{ihtml.escape(a["title"])}</h1>
-<div class="byline"><img src="data:image/jpeg;base64,{PORTRAIT}" alt="Scott Tischler"><div class="who">Scott Tischler<small>Founder &amp; Chairman, AIrecommend.ai · {a["pretty"]} · {a["read"]}</small></div></div>
+<div class="byline"><img src="{PORTRAIT}" alt="Scott Tischler"><div class="who">Scott Tischler<small>Founder &amp; Chairman, AIrecommend.ai · {a["pretty"]} · {a["read"]}</small></div></div>
 <div class="actions"><a class="btn solid" href="pdf/{a['slug']}.pdf" download>⤓ Download PDF</a><a class="btn ghost" href="https://airecommend.ai" target="_blank" rel="noopener">Visit AIrecommend.ai</a></div>
 </div></div>
 <div class="wrap"><article>
 {a["body"]}
 <div class="takeaways"><h3>Key takeaways</h3><ul>{tk}</ul></div>
 <div class="faq"><h2>Frequently asked questions</h2>{fq}</div>
-<div class="authorbox"><img src="data:image/jpeg;base64,{PORTRAIT}" alt="Scott Tischler"><div><h3>About the author</h3><p>Scott Tischler is the Founder &amp; Chairman of AIrecommend.ai and a practitioner-authority on AI search and Answer Engine Optimization. With 20+ years in marketing technology — including American Express, MetLife, and UBS — and executive and professional study at Wharton, Harvard, and Oxford, he helps businesses become the ones AI recommends.</p></div></div>
+<div class="authorbox"><img src="{PORTRAIT}" alt="Scott Tischler"><div><h3>About the author</h3><p>Scott Tischler is the Founder &amp; Chairman of AIrecommend.ai and a practitioner-authority on AI search and Answer Engine Optimization. With 20+ years in marketing technology — including American Express, MetLife, and UBS — and executive and professional study at Wharton, Harvard, and Oxford, he helps businesses become the ones AI recommends.</p></div></div>
 {SECURITY_CTA_HTML if a.get('cta')=='security' else CTA_HTML}
 </article></div>
 <footer><div class="in"><div>© 2026 Scott Tischler. All rights reserved.</div><div><a href="../index.html">Home</a> · <a href="index.html">Articles</a> · <a href="/privacy.html">Privacy</a> · <a href="mailto:scott@airecommend.ai">Contact</a></div></div></footer>
@@ -159,7 +159,7 @@ code{{background:#eef1f6;padding:1px 4px;border-radius:4px;font-size:.9em}}
 .author b{{color:#0a0b0e}}
 </style></head><body>
 <div class="cover">
-<div class="brandrow"><img src="data:image/jpeg;base64,{PORTRAIT}" alt="Scott Tischler"><div class="n">Scott Tischler<small>FOUNDER &amp; CHAIRMAN · AIRECOMMEND.AI</small></div></div>
+<div class="brandrow"><img src="{PORTRAIT}" alt="Scott Tischler"><div class="n">Scott Tischler<small>FOUNDER &amp; CHAIRMAN · AIRECOMMEND.AI</small></div></div>
 <div class="cat">{ihtml.escape(a["cat"])}</div>
 <h1>{ihtml.escape(a["title"])}</h1>
 <div class="meta">By Scott Tischler · {a["pretty"]} · {a["read"]}</div>
