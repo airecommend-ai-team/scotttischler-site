@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-tool-onboarding-first-week-new-hire",
+"A New Hire's First Week With AI Tools: What to Cover Before They Log In",
+"AI Security",
+"2026-12-30"
+],
+[
+"before-ai-agent-edits-files-backups-and-undo",
+"Before an AI Agent Can Edit or Delete Your Files: Backups and an Undo Plan",
+"AI Security",
+"2026-12-30"
+],
+[
 "ai-agents-with-payment-access-spending-limits",
 "Before an AI Agent Can Spend Your Money: Limits Worth Setting First",
 "AI Security",
@@ -1736,6 +1748,8 @@
 ]
 ],
 "live": [
+"ai-tool-onboarding-first-week-new-hire",
+"before-ai-agent-edits-files-backups-and-undo",
 "ai-agents-with-payment-access-spending-limits",
 "redirects-and-dead-pages-what-ai-does-with-them",
 "fake-ai-tools-and-lookalike-downloads",

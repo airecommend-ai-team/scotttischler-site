@@ -26,6 +26,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [A New Hire's First Week With AI Tools: What to Cover Before They Log In](https://scotttischler.dev/articles/ai-tool-onboarding-first-week-new-hire.html): New employees bring their own AI habits. A first-week walkthrough of accounts, data rules and who to ask keeps those habits from becoming risk.
+- [Before an AI Agent Can Edit or Delete Your Files: Backups and an Undo Plan](https://scotttischler.dev/articles/before-ai-agent-edits-files-backups-and-undo.html): An AI agent with write access can change or remove files faster than anyone notices. The backup and undo steps I would have in place first.
 - [Before an AI Agent Can Spend Your Money: Limits Worth Setting First](https://scotttischler.dev/articles/ai-agents-with-payment-access-spending-limits.html): AI agents can now place orders and pay for things. The limits, approvals and separate card I would set up before giving one any payment access.
 - [Dead Links and Redirects: What Happens When AI Follows an Old Address](https://scotttischler.dev/articles/redirects-and-dead-pages-what-ai-does-with-them.html): Assistants cite page addresses they learned earlier. If those addresses now fail, the visitor and the citation are lost. How to keep them alive.
 - [Fake AI Tools and Lookalike Downloads: How a Small Team Gets Caught](https://scotttischler.dev/articles/fake-ai-tools-and-lookalike-downloads.html): Scammers dress up bad software as popular AI tools. The signs I look for and a simple rule for how a small team should install anything.

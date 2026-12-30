@@ -8,6 +8,24 @@
     <language>en-us</language>
     <lastBuildDate>Mon, 28 Jul 2026 09:00:00 +0000</lastBuildDate>
     <item>
+      <title>A New Hire&#x27;s First Week With AI Tools: What to Cover Before They Log In</title>
+      <link>https://scotttischler.dev/articles/ai-tool-onboarding-first-week-new-hire.html</link>
+      <guid>https://scotttischler.dev/articles/ai-tool-onboarding-first-week-new-hire.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+      <description>New employees bring their own AI habits. A first-week walkthrough of accounts, data rules and who to ask keeps those habits from becoming risk.</description>
+    </item>
+    <item>
+      <title>Before an AI Agent Can Edit or Delete Your Files: Backups and an Undo Plan</title>
+      <link>https://scotttischler.dev/articles/before-ai-agent-edits-files-backups-and-undo.html</link>
+      <guid>https://scotttischler.dev/articles/before-ai-agent-edits-files-backups-and-undo.html</guid>
+      <category>AI Security</category>
+      <dc:creator>Scott Tischler</dc:creator>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+      <description>An AI agent with write access can change or remove files faster than anyone notices. The backup and undo steps I would have in place first.</description>
+    </item>
+    <item>
       <title>Before an AI Agent Can Spend Your Money: Limits Worth Setting First</title>
       <link>https://scotttischler.dev/articles/ai-agents-with-payment-access-spending-limits.html</link>
       <guid>https://scotttischler.dev/articles/ai-agents-with-payment-access-spending-limits.html</guid>
