@@ -1,0 +1,30 @@
+{
+ "slug": "walk-ins-or-appointments-where-ai-can-read-it",
+ "cat": "Local",
+ "read": "4 min read",
+ "title": "Walk-Ins or Appointment Only: Say It Where AI Can Read It",
+ "desc": "People ask AI whether they can just show up. If your site never says walk-ins welcome or appointment only, the assistant has to guess or hedge.",
+ "card": "Can I just walk in? It is one of the plainest questions a customer asks, and most sites never answer it.",
+ "body": "<p><strong>State on your own website, in a plain sentence, whether you take walk-ins, appointments or both, and how each one works, because an AI assistant asked \"can I just show up\" can only repeat what it is able to read.</strong> If the answer is nowhere in writing, the assistant either hedges, guesses from an old review, or names a business that did write it down.</p><h2>Why this small detail matters</h2><p>Think about how people actually ask. Not \"best barber near me\" but \"a barber I can walk into this afternoon.\" Not \"vet in my town\" but \"a vet that takes new patients without a long wait for an appointment.\" The way of getting in the door is part of the question. I cannot see inside any assistant, and nobody outside those companies can promise how an answer gets built. My read, from watching these answers, is that when a question includes a condition like this, the assistant looks for a business that has clearly said it meets the condition.</p><p>Most small business sites have a \"Book now\" button and nothing else. A button tells a person something. It does not tell a machine whether walking in is also fine, or whether showing up unannounced means being turned away.</p><h2>What to state</h2><ul><li><strong>Which one you are.</strong> Walk-ins welcome, appointment only, or both. Use those words.</li><li><strong>If both, how they mix.</strong> Whether booked customers go first, and whether walk-ins are taken only at certain times.</li><li><strong>How to book.</strong> Phone, text, online form or in person, and which one you prefer.</li><li><strong>How far ahead.</strong> If you are usually booked out, say roughly what to expect, in words you can stand behind.</li><li><strong>New customers.</strong> Whether you are taking them, and whether a first visit works differently.</li><li><strong>Exceptions.</strong> Services that always need a booking even if most do not, or the reverse.</li><li><strong>What to bring or do first.</strong> Anything that would cause you to turn someone away at the door.</li></ul><h2>Where to put it</h2><ol><li><strong>Your contact or visit page,</strong> next to your hours.</li><li><strong>Each main service page,</strong> if the answer differs by service.</li><li><strong>Your FAQ,</strong> as the direct question \"Do you take walk-ins?\" with a direct answer.</li><li><strong>Your business listings,</strong> wherever a field or description lets you say it.</li></ol><p>Write it as real text. A photo of the sign on your door is not something an assistant can reliably read.</p><h2>Keep it true</h2><p>The risk here is the same as with any claim: saying walk-ins are welcome and then turning people away. A customer who drove over because an assistant said they could walk in will blame you, not the assistant. Write the policy you keep on a busy day. If it changes with the season or with staffing, update every place it appears, at the same time.</p><h2>If old information is floating around</h2><p>If you used to take walk-ins and stopped, old reviews and old listings may still say otherwise. You cannot edit a review, but you can state the current policy clearly on your own site with wording like \"we are now appointment only,\" and correct every listing you control.</p><h2>Test it</h2><ol><li>Ask an assistant whether your business takes walk-ins, using your name and town.</li><li>Ask for a business in your trade and town that takes walk-ins, and see who is named.</li><li>Write down what it says, fix the page that is missing the answer, and ask again in a few weeks.</li></ol><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Customers ask AI whether they can just show up, and the assistant can only repeat what is written.",
+  "Say in plain words whether you take walk-ins, appointments or both, and how each works.",
+  "Put it on your contact page, service pages, FAQ and listings as real text.",
+  "Only state a policy you keep on a busy day, and update every place when it changes.",
+  "Test by asking an assistant, then fix the page that is missing the answer."
+ ],
+ "faq": [
+  [
+   "How does AI know if a business takes walk-ins?",
+   "It can only work from what it is able to read: your website, your listings and what others have written. I cannot see inside any assistant, but my read is that a plain written statement on your own site is the most dependable thing you can give it."
+  ],
+  [
+   "Where should I say walk-ins welcome or appointment only?",
+   "On your contact or visit page next to your hours, on service pages where the answer differs, in your FAQ as a direct question and answer, and in your business listings. Use written text, not only an image or a button."
+  ],
+  [
+   "What if old reviews say I take walk-ins and I no longer do?",
+   "You cannot edit the reviews, but you can state the current policy clearly on your own site and correct every listing you control. Nobody can guarantee what an assistant will say, but a clear current statement gives it something better to use."
+  ]
+ ]
+}

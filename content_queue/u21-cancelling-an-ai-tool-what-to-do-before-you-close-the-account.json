@@ -1,0 +1,30 @@
+{
+ "slug": "cancelling-an-ai-tool-what-to-do-before-you-close-the-account",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Cancelling an AI Tool: What to Do Before You Close the Account",
+ "desc": "Stopping the payment is not the same as closing the door. Before you cancel an AI tool, export, disconnect, delete and write down what you did.",
+ "card": "Cancelling the subscription stops the bill. It does not, by itself, remove your data or the access you gave.",
+ "body": "<p><strong>Before you cancel an AI tool, do four things in order: export what you need, disconnect everything it was connected to, delete what it holds, and write down what you did.</strong> Stopping the payment only stops the payment. The account, the files inside it and the access you granted along the way can all outlive the subscription if nobody closes them on purpose.</p><h2>Why this gets skipped</h2><p>Small businesses try a lot of AI tools. A notetaker for a month, a chatbot for a season, a writing assistant someone liked for a while. When the tool stops being useful, the owner cancels the card charge and moves on. That feels finished. My read is that it rarely is. The tool was given things while it was in use: uploaded documents, customer conversations, a connection to an inbox or a calendar, maybe a key to another system. None of that is undone by a billing page.</p><p>I cannot tell you what any particular vendor does with a lapsed account. That is exactly the point. If you do not know, find out before you leave, while you can still sign in.</p><h2>Step one: export what you need</h2><ul><li><strong>Your own work.</strong> Prompts, templates, saved instructions and anything your team built inside the tool.</li><li><strong>Records you may need later.</strong> Transcripts, chat histories with customers, or summaries you would want if a customer came back with a question.</li><li><strong>Settings worth keeping.</strong> A screenshot of how it was set up saves time if you move to a similar tool.</li></ul><p>Store the export somewhere the business owns, not in one person's downloads folder.</p><h2>Step two: disconnect it</h2><ol><li><strong>Remove its access from the other side.</strong> Go into your email, calendar, file storage and any other connected system, and revoke the tool's access there. Do not rely on the tool to let go.</li><li><strong>Retire any keys you created for it.</strong> If you made a key or password so the tool could reach another system, turn that key off.</li><li><strong>Take it off your website.</strong> Remove any chat widget, script or form that still points at the tool, so customers are not typing into something nobody is watching.</li><li><strong>Remove browser extensions and phone apps</strong> that came with it, on every device your team uses.</li></ol><h2>Step three: delete what it holds</h2><p>Look for the tool's own delete options: uploaded files, conversation history, knowledge base content, team members. Delete those first, then look for a way to close the account itself, which is often a separate step from cancelling the plan. If the tool held customer information, ask the vendor in writing what happens to that data after the account closes, and keep the reply.</p><h2>Step four: write it down</h2><p>One short note is enough: the tool, the date, what you exported and where it lives, what you disconnected, what you deleted, and who did it. Add it to whatever list you keep of the AI tools your business uses, and mark the tool as closed. If a question comes up a year from now, you will not be guessing.</p><h2>What about free trials?</h2><p>Treat a trial like a paid account. If someone on your team uploaded real customer information to try a tool, the trial ending does not clean that up. Run the same four steps, even if it only takes a few minutes.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Cancelling the subscription stops the bill, not the access or the stored data.",
+  "Export your own work and any records you may need before you lose the login.",
+  "Revoke the tool's access from your email, calendar, storage and website, and retire any keys made for it.",
+  "Delete what the tool holds, then close the account itself as a separate step.",
+  "Write down what you exported, disconnected and deleted, and treat free trials the same way."
+ ],
+ "faq": [
+  [
+   "Does cancelling an AI tool subscription delete my data?",
+   "Not necessarily, and I cannot speak for any specific vendor. Cancelling usually stops the billing. Deleting your files and history, and closing the account, are often separate steps you have to take yourself. Ask the vendor in writing if you are unsure."
+  ],
+  [
+   "How do I remove an AI tool's access to my email or files?",
+   "Go into the email, calendar or file storage account itself, find the list of connected apps, and revoke the tool there. Do this from your side, not only from inside the tool, and turn off any keys you created for it."
+  ],
+  [
+   "Do I need to do this for a free trial I never paid for?",
+   "Yes, in my view. If anyone uploaded real business or customer information or connected an account during the trial, export what you need, disconnect it, delete what it holds and note what you did."
+  ]
+ ]
+}
