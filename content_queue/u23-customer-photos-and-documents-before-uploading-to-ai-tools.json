@@ -1,0 +1,30 @@
+{
+ "slug": "customer-photos-and-documents-before-uploading-to-ai-tools",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Before Your Team Uploads a Customer's Photo or Document to an AI Tool",
+ "desc": "Uploading a customer's ID, invoice or photo to an AI tool is quick and easy to forget. Here is the plain rule I would set before anyone on your team does it.",
+ "card": "A file holds more than the one line you wanted read. Decide what can be uploaded before somebody is in a hurry.",
+ "body": "<p><strong>Before anyone on your team uploads a customer's photo, form or document to an AI tool, decide in writing which kinds of files are allowed, which tool they go into, and what gets removed from the file first, because a file carries far more than the one detail you wanted help with.</strong> The upload takes a few seconds. Undoing it, if it went somewhere it should not have, may not be possible at all.</p><h2>Why files are different from typed questions</h2><p>When someone types a question into an AI tool, they choose every word that goes in. When they attach a file, they send everything in it. A photo of a signed work order has a name, an address, a signature and maybe a card detail scribbled in the corner. A screenshot of a text thread shows a phone number and whatever else was on the screen. A photo taken on a phone can carry hidden details about where and when it was taken.</p><p>I see this in small businesses all the time, and it is never malicious. Someone wants a messy handwritten form turned into clean text, or wants a summary of a long document a customer sent. The tool is good at it, so the habit forms. Nobody stopped to ask where the file goes afterward.</p><h2>The questions to settle first</h2><ul><li><strong>Which tool.</strong> A business account your company controls, or somebody's personal account on their own phone? My view is that customer files belong only in an account the business owns.</li><li><strong>What the tool keeps.</strong> Read the tool's own settings and terms for how long uploads are stored and whether they can be used to improve the product. This differs by tool and by plan, so check yours and do not assume.</li><li><strong>Who else can see it.</strong> In a shared workspace, an uploaded file may be visible to every member.</li><li><strong>Whether you can delete it.</strong> Find the delete option before you need it.</li></ul><h2>A simple file rule for a small team</h2><ol><li><strong>Name the never list.</strong> Identity documents, payment card images, medical or financial records, signatures, and anything about a child. These do not get uploaded.</li><li><strong>Crop or cover first.</strong> If the tool only needs the part number on an invoice, send only the part number. Cover names and addresses before uploading.</li><li><strong>Type it when you can.</strong> If the question can be asked in a sentence without the file, ask it that way.</li><li><strong>One approved tool.</strong> Pick it, write it down, and tell everyone.</li><li><strong>Clean up.</strong> Delete uploads and chats that held customer files once the job is done.</li></ol><h2>What you told your customers</h2><p>Look at your own privacy notice and any agreement you have with customers. If you said their information stays with you, uploading it to an outside tool may not match that. I am not a lawyer and this is not legal advice. If you handle regulated information, ask a qualified professional what applies to your business before you set the rule.</p><h2>If it already happened</h2><p>Do not panic and do not hide it. Find out which tool and which account, delete the file and the chat if the tool allows it, write down what was in it, and then set the rule so it does not repeat. A calm correction is worth more than blame.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An uploaded file carries everything in it, not only the detail you wanted read.",
+  "Customer files belong only in an account the business owns and controls.",
+  "Write a short never list: identity documents, card images, records, signatures, anything about a child.",
+  "Crop or cover a file first, or type the question without the file when you can.",
+  "Check what you promised customers about their information before you set the rule."
+ ],
+ "faq": [
+  [
+   "Is it safe to upload a customer's document to an AI tool?",
+   "It depends on the tool, the account and the file. Check the tool's own settings and terms for what it stores and who can see it. My read is that sensitive files such as identity documents and card images should stay out entirely. This is not legal advice."
+  ],
+  [
+   "What should a small business never upload to an AI tool?",
+   "My own never list is identity documents, payment card images, medical or financial records, signatures and anything about a child. Your list may need to be longer depending on your trade, so ask a qualified professional if you handle regulated information."
+  ],
+  [
+   "What should I do if an employee already uploaded a customer file?",
+   "Find out which tool and account, delete the file and chat if the tool allows it, write down what was in the file, and set a clear rule going forward. If the information is regulated, ask a qualified professional what steps apply."
+  ]
+ ]
+}
