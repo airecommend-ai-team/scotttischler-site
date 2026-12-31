@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-chat-share-links-who-can-open-them",
+"Shared AI Chat Links: Who Can Open the Conversation You Just Sent",
+"AI Security",
+"2026-12-31"
+],
+[
+"licensed-and-insured-where-ai-can-read-it",
+"Licensed and Insured: Say It Where an AI Assistant Can Actually Read It",
+"Local",
+"2026-12-31"
+],
+[
 "ai-tool-onboarding-first-week-new-hire",
 "A New Hire's First Week With AI Tools: What to Cover Before They Log In",
 "AI Security",
@@ -1748,6 +1760,8 @@
 ]
 ],
 "live": [
+"ai-chat-share-links-who-can-open-them",
+"licensed-and-insured-where-ai-can-read-it",
 "ai-tool-onboarding-first-week-new-hire",
 "before-ai-agent-edits-files-backups-and-undo",
 "ai-agents-with-payment-access-spending-limits",
