@@ -1,6 +1,18 @@
 {
 "catalog": [
 [
+"ai-tool-inventory-one-list-small-business",
+"Make One List of Every AI Tool Your Business Uses",
+"AI Security",
+"2027-01-01"
+],
+[
+"payment-methods-where-ai-can-read-them",
+"Cards, Financing, Payment Plans: Say How People Can Pay Where AI Can Read It",
+"Local",
+"2027-01-01"
+],
+[
 "ai-chat-share-links-who-can-open-them",
 "Shared AI Chat Links: Who Can Open the Conversation You Just Sent",
 "AI Security",
@@ -1760,6 +1772,8 @@
 ]
 ],
 "live": [
+"ai-tool-inventory-one-list-small-business",
+"payment-methods-where-ai-can-read-them",
 "ai-chat-share-links-who-can-open-them",
 "licensed-and-insured-where-ai-can-read-it",
 "ai-tool-onboarding-first-week-new-hire",

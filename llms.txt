@@ -26,6 +26,8 @@ Verified executive and professional certificate programs completed by Scott Tisc
 Also: law study at Concord Law School; former adjunct professor at Virginia Tech.
 
 ## The AEO Library (Articles)
+- [Make One List of Every AI Tool Your Business Uses](https://scotttischler.dev/articles/ai-tool-inventory-one-list-small-business.html): You cannot protect AI tools you do not know you have. A simple inventory of every tool, its owner and what it can reach is where I would start.
+- [Cards, Financing, Payment Plans: Say How People Can Pay Where AI Can Read It](https://scotttischler.dev/articles/payment-methods-where-ai-can-read-them.html): People ask AI who takes cards, offers payment plans or accepts their coverage. If your site never says how you get paid, it has nothing to repeat.
 - [Shared AI Chat Links: Who Can Open the Conversation You Just Sent](https://scotttischler.dev/articles/ai-chat-share-links-who-can-open-them.html): A share link to an AI chat can carry the whole conversation, not just the answer. What I would check before anyone on a small team sends one.
 - [Licensed and Insured: Say It Where an AI Assistant Can Actually Read It](https://scotttischler.dev/articles/licensed-and-insured-where-ai-can-read-it.html): People ask AI for a licensed, insured local pro. If that fact lives only in a badge image or on your truck, an assistant may never see it.
 - [A New Hire's First Week With AI Tools: What to Cover Before They Log In](https://scotttischler.dev/articles/ai-tool-onboarding-first-week-new-hire.html): New employees bring their own AI habits. A first-week walkthrough of accounts, data rules and who to ask keeps those habits from becoming risk.
