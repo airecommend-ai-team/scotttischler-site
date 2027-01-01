@@ -1,0 +1,30 @@
+{
+ "slug": "delivery-pickup-or-on-site-where-ai-can-read-it",
+ "cat": "Local",
+ "read": "4 min read",
+ "title": "Delivery, Pickup or On-Site Only: Say How Customers Get It Where AI Can Read It",
+ "desc": "People ask AI assistants who delivers, who offers pickup and who comes to them. Here is how I would state your options so an assistant can repeat them.",
+ "card": "If an assistant cannot tell whether you deliver, it will name the business that said so plainly.",
+ "body": "<p><strong>State in plain text, on a page an AI assistant can read, exactly how customers receive what you sell: delivery, pickup, shipping, mobile service at their location, or in person at yours, along with where each option applies.</strong> When someone asks an assistant for a business that delivers or comes to them, the assistant can only work with what it can find written down.</p><h2>Why this gets missed</h2><p>Owners know how their own business works so well that they forget to say it. The florist knows she delivers across town. The mobile mechanic knows he comes to the driveway. The bakery knows orders are pickup only. On the website, though, that fact often lives in a photo caption, a banner image, or nowhere at all.</p><p>People ask assistants very specific things: who can bring it to me, who will come to my office, where can I pick it up on the way home. In my experience, an assistant answering that kind of question leans toward businesses where the answer is stated clearly, and it tends to hedge or skip the ones where it has to guess. That is my read from watching these answers, not a rule anyone has published.</p><h2>What to write down</h2><ul><li><strong>Each way a customer can get it.</strong> Delivery, curbside or counter pickup, shipping, mobile or on-site service, in-store only. Name every one you offer.</li><li><strong>Where it applies.</strong> The towns or neighborhoods you deliver to or travel to, written as words, not only drawn on a map image.</li><li><strong>What it does not cover.</strong> If large items are pickup only, or you do not ship certain products, say so.</li><li><strong>How to arrange it.</strong> Order online, call ahead, book a time window.</li><li><strong>Any conditions.</strong> A minimum order, a delivery fee, someone needing to be home. State that a condition exists and where to find the current details, and keep those details current.</li></ul><h2>Where to put it</h2><ol><li><strong>A short section on your main service or shop page.</strong> A heading such as How to get your order, followed by a few plain sentences.</li><li><strong>Your FAQ.</strong> One question per option: Do you deliver? Can I pick up? Do you come to my location?</li><li><strong>Your business listings.</strong> Many listing services have fields for delivery, pickup and on-site service. Fill them in and make them match your site.</li><li><strong>Your contact or location page.</strong> Pickup instructions belong next to the address.</li></ol><h2>Write it so it can be quoted</h2><p>Use full sentences that make sense on their own. We deliver within the city and the surrounding towns listed below is something an assistant can lift and repeat. A truck icon with the word Available is not.</p><h2>Say no clearly too</h2><p>If you do not deliver, say that. It feels like turning business away, but I think it does the opposite. A customer who needs delivery and shows up expecting it is a bad review waiting to happen. A clear no lets an assistant match you with the people you can serve well, and it saves you the phone calls from the ones you cannot.</p><h2>Keep it in step</h2><p>Delivery areas and pickup hours change. When they do, update the site, the FAQ and the listings together. Mixed answers across sources give an assistant a reason to doubt all of them.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "An assistant can only repeat how customers get your product if you wrote it down in plain text.",
+  "Name every option you offer: delivery, pickup, shipping, on-site service or in-store only.",
+  "Write your delivery or travel area in words, not only as a map image.",
+  "If you do not deliver or travel, say so clearly. My read is that it helps the right customers find you.",
+  "Keep your site, FAQ and listings saying the same thing when options change."
+ ],
+ "faq": [
+  [
+   "How do I get AI assistants to say that my business delivers?",
+   "Write it in plain sentences on your service page and FAQ, name the areas you deliver to, and make your business listings match. No one can guarantee what an assistant will say, but clear text gives it something to work with."
+  ],
+  [
+   "Should I list my delivery area on my website?",
+   "Yes, in my view. Write the towns or neighborhoods as text. A map image alone is hard for an assistant to read and repeat."
+  ],
+  [
+   "Is it a mistake to say I do not offer delivery?",
+   "I do not think so. A clear no helps an assistant send you customers you can actually serve and avoids disappointed ones. That is my opinion, not a guarantee."
+  ]
+ ]
+}

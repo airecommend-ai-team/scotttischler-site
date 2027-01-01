@@ -1,0 +1,30 @@
+{
+ "slug": "ai-assistant-saved-memory-what-it-has-stored-about-your-business",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Saved Memory in AI Assistants: Check What Yours Has Stored About Your Business",
+ "desc": "Many AI assistants can remember things between chats. Here is how I would review what yours has saved about your business, your customers and your team.",
+ "card": "An assistant that remembers is handy until you forget what it remembers. Open the list and read it.",
+ "body": "<p><strong>If your AI assistant has a memory or saved-instructions feature turned on, open it and read what is stored, because it may be holding details about your customers, your pricing or your staff that nobody meant to keep, and those details can surface in later chats for anyone using that account.</strong></p><h2>What memory means here</h2><p>A number of AI assistants now offer some way to carry information from one conversation into the next. Sometimes it is a list of saved facts. Sometimes it is a box of standing instructions you filled in once. Sometimes it is a project or workspace that keeps files and notes around. Look in your own tool's settings for words like memory, personalization, custom instructions or saved context.</p><p>The feature is useful. You stop repeating who you are and how you like things written. The trouble is that it fills up quietly. Someone mentions a customer's name while asking for help with an awkward email, and the assistant may decide that is worth remembering.</p><h2>Why I would check it</h2><ul><li><strong>Shared accounts.</strong> If more than one person uses the same login, what one person told the assistant can shape what another person sees.</li><li><strong>Old facts.</strong> A saved note about last year's pricing or a staff member who has left can leak into new drafts without anyone noticing.</li><li><strong>Private details.</strong> Customer names, health or money matters, a dispute you were venting about. None of that needs to sit in a list.</li></ul><h2>How I would review it</h2><ol><li><strong>Find the setting.</strong> In each AI tool the business uses, look for the memory or personalization area and see whether it is on.</li><li><strong>Read every saved item.</strong> Do not skim. Ask of each one: would I be comfortable if a new employee or a customer saw this on screen?</li><li><strong>Delete what does not belong.</strong> Customer details, staff matters, passwords or account numbers, anything you would not write on a whiteboard.</li><li><strong>Fix what is out of date.</strong> Old hours, old prices, old service lists.</li><li><strong>Decide on or off.</strong> For a shared account, my read is that memory is usually better off, or limited to plain business facts. For a single-user business account, keeping it on with a tidy list can be fine.</li><li><strong>Put it on the calendar.</strong> Recheck on a schedule you will keep, and whenever someone leaves the team.</li></ol><h2>What is worth keeping</h2><p>Plain, public facts are good candidates: your business name, what you do, the tone you want in customer emails, the towns you serve. If it is something you would only say behind a closed door, keep it out.</p><h2>A rule for the team</h2><p>Tell everyone who uses the tool two things. First, the assistant may keep what you tell it, so do not tell it what you would not want kept. Second, many tools offer a temporary or private chat mode that does not save to memory. Check whether yours does, read how the tool itself describes it, and use it for one-off sensitive questions if you must ask them at all.</p><p>Deleting a memory entry removes it from the list you can see. What the vendor retains behind that is set by their own terms, so read those and do not assume.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Many AI assistants can carry details between chats, and the list fills up quietly.",
+  "Open the memory or personalization setting in each tool and read every saved item.",
+  "Delete customer details, staff matters and anything you would not want shown on a shared screen.",
+  "On a shared account, my read is that memory is usually better off or kept to plain business facts.",
+  "Recheck on a schedule and whenever someone leaves the team."
+ ],
+ "faq": [
+  [
+   "Does my AI assistant remember what I tell it?",
+   "Some do, if a memory or personalization feature is turned on. It varies by tool and plan, so look in your own tool's settings and read how the vendor describes it."
+  ],
+  [
+   "What should I delete from an AI assistant's memory?",
+   "My read is anything about a named customer or employee, any password or account detail, and any fact that is out of date. Plain public facts about the business are usually fine to keep."
+  ],
+  [
+   "Should a small business turn AI memory off?",
+   "It depends on who uses the account. For a login shared by several people, I would lean toward off or a short list of plain facts. This is my opinion as a practitioner, not a guarantee and not legal advice."
+  ]
+ ]
+}
