@@ -1,0 +1,30 @@
+{
+ "slug": "ai-drafts-human-approval-before-sending",
+ "cat": "AI Security",
+ "read": "4 min read",
+ "title": "Draft First, Send Second: Keep a Person Between Your AI Tool and Your Customers",
+ "desc": "AI tools can now send emails and replies on their own. Here is why I keep a human approval step before anything reaches a customer, and how to set it up.",
+ "card": "An AI tool that writes is helpful. One that sends without anyone looking is a risk you chose.",
+ "body": "<p><strong>Set every AI tool that writes to customers so it creates a draft and a named person approves it before it goes out.</strong> Writing and sending are two different permissions. In my view a small business should hand over the first freely and keep the second for a human until it has a good reason to do otherwise.</p><h2>Why sending is the risky part</h2><p>When an AI tool drafts a reply and gets something wrong, you lose a minute fixing it. When it sends that same reply on its own, the mistake is now in a customer's inbox with your name on it. It might quote a price you do not offer, promise a date you cannot meet, answer the wrong person, or include a detail from another customer's thread. You cannot pull it back.</p><p>There is a security side too. An assistant connected to your inbox reads whatever arrives, including messages written to trick it. If it can only draft, a bad instruction hidden in an incoming email ends up as a strange draft that a person deletes. If it can send, that same instruction can become an outgoing message. Keeping a person in the middle is a simple brake on that whole category of problem.</p><h2>Where to look for auto-send</h2><ul><li><strong>Email assistants.</strong> Check whether replies are saved as drafts or sent automatically.</li><li><strong>Review responders.</strong> Tools that answer public reviews often have a post-automatically switch.</li><li><strong>Social and direct message tools.</strong> Look at scheduled posts and automatic replies.</li><li><strong>Text message and follow-up sequences.</strong> Anything that fires on a trigger without a person looking.</li><li><strong>Website chat.</strong> Live chat is automatic by nature, so the control there is limiting what it may say and when it hands off to a person.</li></ul><h2>How I would set it up</h2><ol><li><strong>Turn on draft mode.</strong> In each tool, find the setting that controls sending and choose draft, review or approval.</li><li><strong>Name the approver.</strong> One person per channel, with a backup for days off. If everyone can approve, no one does.</li><li><strong>Give the approver a short checklist.</strong> Right recipient, right facts, right tone, nothing private, no promise the business cannot keep.</li><li><strong>Keep the sent record.</strong> Make sure approved messages land in a sent folder or log the owner can read.</li><li><strong>Decide what never goes automatic.</strong> Refunds, complaints, pricing, legal or health topics, and anything involving money moving.</li></ol><h2>When automatic is reasonable</h2><p>I am not against automation. An instant acknowledgment that says we received your message and a person will reply is low risk, because the wording is fixed and it promises little. Appointment reminders built from your calendar are similar. My test is simple: if the tool composes new wording about a specific customer's situation, a person reads it first. If it sends fixed wording you wrote and approved once, it can run on its own.</p><h2>Revisit it as you learn</h2><p>After a while you will see which drafts you approve without changes every time. Those are candidates for loosening, one narrow category at a time. The ones you keep editing are telling you the tool is not ready for that job. Let your own record make the call, not the vendor's sales page.</p><p><em>This is my read as a practitioner, not legal advice and not a guarantee. If you want help with this, use the contact form on this site.</em></p>",
+ "takeaways": [
+  "Writing and sending are separate permissions. Give an AI tool the first and keep the second for a person.",
+  "A wrong draft costs a minute. A wrong sent message is in a customer's inbox under your name.",
+  "Check email assistants, review responders, social tools and follow-up sequences for auto-send switches.",
+  "Name one approver per channel and give them a short checklist.",
+  "Fixed wording you approved once can run on its own. New wording about a specific customer gets read first. That is my rule of thumb, not a guarantee."
+ ],
+ "faq": [
+  [
+   "Should I let an AI tool send emails to customers automatically?",
+   "In my view, not by default. Have it create drafts and let a named person approve them. Fixed messages such as an acknowledgment or a reminder are lower risk and can reasonably run on their own."
+  ],
+  [
+   "How do I stop my AI assistant from sending messages on its own?",
+   "Look in each tool's settings for the option that controls sending and choose draft, review or approval mode. If a tool has no such option, I would think hard about connecting it to a customer channel."
+  ],
+  [
+   "Does a human approval step slow the business down too much?",
+   "It adds a short step, and I think that is a fair trade for catching a wrong price, a wrong recipient or a private detail before it leaves. You can loosen it later for narrow categories your own record shows are safe."
+  ]
+ ]
+}
